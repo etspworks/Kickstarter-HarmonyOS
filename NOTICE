@@ -1,0 +1,30 @@
+Kickstarter for HarmonyOS
+Unofficial HarmonyOS port of Kickstarter for iOS by Kickstarter, PBC (https://github.com/kickstarter/ios-oss),
+based on upstream tag 5.38.0 (commit 2eb9d42428). Licensed under the Apache License 2.0, the same as
+upstream; LICENSE is the upstream file, unchanged.
+
+  Kickstarter for iOS is Kickstarter's open source iOS app.
+  Copyright (C) 2016-present Kickstarter, PBC
+
+This port is not affiliated with, endorsed by, or supported by Kickstarter, PBC. Kickstarter, the
+Kickstarter logo and wordmark are trademarks of Kickstarter, PBC. The Apache License does not grant
+permission to use them (section 6); they are used here only to say what this is a port of.
+
+Taken from upstream, unchanged in content:
+  Strings and translations (English, German, Spanish, French, Japanese), the onboarding Lottie animations
+  in entry/src/main/resources/rawfile/lottie/, the GraphQL queries in entry/src/main/resources/rawfile/graphql/,
+  and the colors, icons and images of the Kickstarter Design System (converted to SVG or PNG where HarmonyOS needed it).
+
+Third-party material included in this app:
+
+Inter typeface (Inter-VariableFont.ttf, Inter-Italic-VariableFont.ttf), SIL Open Font License 1.1,
+  Copyright (c) 2016 The Inter Project Authors. Source: https://github.com/rsms/inter
+  Shipped by upstream in KDS/Sources/KDS/Fonts/Resources/; bundled here in entry/src/main/resources/rawfile/fonts/.
+
+The third-party libraries listed in upstream's NOTICE.md (AlamofireImage, Braze, Facebook, Firebase,
+ios-snapshot-test-case, ReactiveSwift, Segment, Stripe) are not part of this port. Their jobs are done by
+code written for HarmonyOS and by HarmonyOS system kits. The Lottie player in entry/src/main/ets/lottie/ was
+written for this port.
+
+Project names, images, videos, campaign text and comments shown in the app are loaded at run time from
+Kickstarter and belong to their creators.

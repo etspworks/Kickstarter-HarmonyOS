@@ -1,0 +1,8272 @@
+{
+ "string": [
+  {
+   "name": "A_little_extra_to_help",
+   "value": "プロジェクトを実現させるための追加支援。"
+  },
+  {
+   "name": "A_monthly_pep_talk_to_boost_your_creative_practice_for_creat",
+   "value": "あらゆるタイプのクリエイターの皆さまに、応援ニュースレターを毎月お届け。クリエイティブな取り組みに向けてやる気を高めましょう！"
+  },
+  {
+   "name": "A_project_is_infringing",
+   "value": "プロジェクトが著作権や商標権を侵害してはなりません。"
+  },
+  {
+   "name": "A_successfully_funded_project_will_collect_your_pledge_in_it",
+   "value": "プロジェクトのファンディングが成功した際には、プレッジ額はプロジェクトをローンチした国の通貨で集められます。表示されている金額はおおよその換算額ですのでご注意ください。"
+  },
+  {
+   "name": "A_weekly_mix_of_handpicked_projects",
+   "value": "Kickstarter イチオシのプロジェクトを毎週紹介するニュースレター (Kickstarter ニュースも随時送信)"
+  },
+  {
+   "name": "A_weekly_roundup_of_the_best_and_brightest",
+   "value": "Kickstarter スタッフがセレクトした今週のおすすめプロジェクト総まとめ。"
+  },
+  {
+   "name": "About_reward_amount",
+   "value": "約 %{reward_amount}　"
+  },
+  {
+   "name": "Abuse",
+   "value": "嫌がらせ・不正行為"
+  },
+  {
+   "name": "Accessibility_statement",
+   "value": "アクセシビリティ・ステートメント"
+  },
+  {
+   "name": "Account",
+   "value": "アカウント"
+  },
+  {
+   "name": "Add",
+   "value": "追加"
+  },
+  {
+   "name": "Add_attachments",
+   "value": "添付ファイルを追加..."
+  },
+  {
+   "name": "Add_new_card",
+   "value": "新しいカードを追加"
+  },
+  {
+   "name": "Add_ons",
+   "value": "アドオン (追加リワード)"
+  },
+  {
+   "name": "Add_ons_unavailable",
+   "value": "アドオン (追加リワード) は利用できません"
+  },
+  {
+   "name": "Address_confirmed_need_to_change_your_address_before_it_lock",
+   "value": "住所が確認されました。住所がロックされる前に変更する必要がある場合は、Kickstarter ウェブサイトのバック (支援) 詳細にアクセスしてください。"
+  },
+  {
+   "name": "After_September_5_2023_this_Dashboard_feature_will_only_be_a",
+   "value": "2023年9月5日以降、このダッシュボード機能は Kickstarter ウェブサイトでのみご利用いただけます。"
+  },
+  {
+   "name": "Alert",
+   "value": "個の警告"
+  },
+  {
+   "name": "Alerts_count",
+   "value": "アラート（%{count}）"
+  },
+  {
+   "name": "All_Art_Projects",
+   "value": "全てのアートプロジェクト"
+  },
+  {
+   "name": "All_Comics_Projects",
+   "value": "全てのコミックプロジェクト"
+  },
+  {
+   "name": "All_Crafts_Projects",
+   "value": "全ての工芸プロジェクト"
+  },
+  {
+   "name": "All_Dance_Projects",
+   "value": "全てのダンスプロジェクト"
+  },
+  {
+   "name": "All_Design_Projects",
+   "value": "全てのデザインプロジェクト"
+  },
+  {
+   "name": "All_Fashion_Projects",
+   "value": "全てのファッションプロジェクト"
+  },
+  {
+   "name": "All_Film_Projects",
+   "value": "全ての映画と動画プロジェクト"
+  },
+  {
+   "name": "All_Food_Projects",
+   "value": "全てのフードプロジェクト"
+  },
+  {
+   "name": "All_Games_Projects",
+   "value": "全てのゲームプロジェクト"
+  },
+  {
+   "name": "All_Journalism_Projects",
+   "value": "全てのジャーナリズムプロジェクト"
+  },
+  {
+   "name": "All_Music_Projects",
+   "value": "全てのミュージックプロジェクト"
+  },
+  {
+   "name": "All_Photography_Projects",
+   "value": "全てのフォトグラフィープロジェクト"
+  },
+  {
+   "name": "All_Projects",
+   "value": "全てのプロジェクト"
+  },
+  {
+   "name": "All_Publishing_Projects",
+   "value": "全ての出版プロジェクト"
+  },
+  {
+   "name": "All_Tech_Projects",
+   "value": "全てのテクノロジープロジェクト"
+  },
+  {
+   "name": "All_Theater_Projects",
+   "value": "全ての演劇プロジェクト"
+  },
+  {
+   "name": "All_category_name_Projects",
+   "value": "%{category_name} の全プロジェクト"
+  },
+  {
+   "name": "All_gone",
+   "value": "終了"
+  },
+  {
+   "name": "All_or_nothing",
+   "value": "All-or-nothing 方式"
+  },
+  {
+   "name": "Allow",
+   "value": "許可する"
+  },
+  {
+   "name": "Allow_app_to_track",
+   "value": "アプリによる追跡を許可しますか？"
+  },
+  {
+   "name": "Allow_tracking",
+   "value": "追跡を許可"
+  },
+  {
+   "name": "Almost_there",
+   "value": "もう少しです!"
+  },
+  {
+   "name": "Amount_previous_amount",
+   "value": "金額: %{amount}, 以前の金額: %{previous_amount}"
+  },
+  {
+   "name": "Amount_raised",
+   "value": "達成額"
+  },
+  {
+   "name": "Amount_raised_bucket_0",
+   "value": "$1,000 未満"
+  },
+  {
+   "name": "Amount_raised_bucket_1",
+   "value": "$1,000 ～ $10,000"
+  },
+  {
+   "name": "Amount_raised_bucket_2",
+   "value": "$10,000 ～ $100,000"
+  },
+  {
+   "name": "Amount_raised_bucket_3",
+   "value": "$100,000 ～ $1,000,000"
+  },
+  {
+   "name": "Amount_raised_bucket_4",
+   "value": "$1,000,000 以上"
+  },
+  {
+   "name": "Amount_raised_pill_bucket_0",
+   "value": "資金調達額：$1,000 未満"
+  },
+  {
+   "name": "Amount_raised_pill_bucket_1",
+   "value": "資金調達額：$1,000 ～ $10,000"
+  },
+  {
+   "name": "Amount_raised_pill_bucket_2",
+   "value": "資金調達額：$10,000 ～ $100,000"
+  },
+  {
+   "name": "Amount_raised_pill_bucket_3",
+   "value": "資金調達額：$100,000 ～ $1,000,000"
+  },
+  {
+   "name": "Amount_raised_pill_bucket_4",
+   "value": "資金調達額：$1,000,000 以上"
+  },
+  {
+   "name": "Amount_reward",
+   "value": "金額：%{amount}、%{reward}"
+  },
+  {
+   "name": "Amounts_shown",
+   "value": "表示されている金額は、おおよその換算金額ですのでご注意ください。プロジェクトが成功した場合、プレッジはプロジェクトをローンチした国の通貨で集められ、その換算額も表示されます。"
+  },
+  {
+   "name": "Announcements",
+   "value": "お知らせ"
+  },
+  {
+   "name": "Any_payment_methods_you_saved_to_Kickstarter",
+   "value": "Kickstarter に保存されたお支払い方法は、こちらに (安全に) リストアップされます。"
+  },
+  {
+   "name": "App_version",
+   "value": "アプリ版"
+  },
+  {
+   "name": "Apple_ID",
+   "value": "Apple ID"
+  },
+  {
+   "name": "Are_you_sure",
+   "value": "オフにしてもよろしいですか？"
+  },
+  {
+   "name": "Are_you_sure_you_wish_to_cancel_your_amount_pledge_to_projec",
+   "value": "本当に%{project_name}への%{amount}のプレッジを取り消しますか？"
+  },
+  {
+   "name": "Are_you_sure_you_wish_to_remove_this_card",
+   "value": "このカードをお支払い方法から削除してもよろしいですか？"
+  },
+  {
+   "name": "As_of_pledge_date",
+   "value": "%{pledge_date} 日現在"
+  },
+  {
+   "name": "Ask_a_question",
+   "value": "質問する"
+  },
+  {
+   "name": "Ask_me_anything",
+   "value": "お問い合わせ"
+  },
+  {
+   "name": "Ask_the_project_creator_directly",
+   "value": "プロジェクトのクリエイターに直接お問い合わせください。"
+  },
+  {
+   "name": "Authenticate_card",
+   "value": "カードの認証手続き"
+  },
+  {
+   "name": "Authentication_failed_please_try_again",
+   "value": "認証に失敗しました。もう一度お試しください。"
+  },
+  {
+   "name": "Authentication_required",
+   "value": "認証手続きが必要です"
+  },
+  {
+   "name": "Authentication_success_please_pull_to_refresh",
+   "value": "認証が成功しました。画面をプルダウンして、更新してください。"
+  },
+  {
+   "name": "Available_for_pledges_over",
+   "value": "%{amount} 以上のプレッジで利用可能"
+  },
+  {
+   "name": "Available_to_watch_for_time_more_units",
+   "value": "さらに%{time} の%{units} を見ることができます"
+  },
+  {
+   "name": "Back",
+   "value": "バック"
+  },
+  {
+   "name": "Back_it_because_you_believe_in_it",
+   "value": "このプロジェクトの可能性を信じてバックしよう。"
+  },
+  {
+   "name": "Back_this_project",
+   "value": "このプロジェクトをバックする"
+  },
+  {
+   "name": "Back_this_project_below",
+   "value": "このプロジェクトをバックする"
+  },
+  {
+   "name": "Backed_by_Friends",
+   "value": "友達がバックしたプロジェクト"
+  },
+  {
+   "name": "Backed_by_people_you_follow",
+   "value": "フォロー中の友達がバック"
+  },
+  {
+   "name": "Backed_projects_projects_count",
+   "value": "%{project_count} 件のバック済プロジェクト"
+  },
+  {
+   "name": "Backer_has_pledged_to_this_project",
+   "value": "バッカーはこのプロジェクトにプレッジしました"
+  },
+  {
+   "name": "Backers_count_separator_backers_few",
+   "value": "%{backers_count}\nバッカー"
+  },
+  {
+   "name": "Backers_count_separator_backers_many",
+   "value": "%{backers_count}\nバッカー"
+  },
+  {
+   "name": "Backers_count_separator_backers_one",
+   "value": "%{backers_count}\nバッカー"
+  },
+  {
+   "name": "Backers_count_separator_backers_other",
+   "value": "%{backers_count} バッカー"
+  },
+  {
+   "name": "Backers_count_separator_backers_two",
+   "value": "%{backers_count}\nバッカー"
+  },
+  {
+   "name": "Backers_count_separator_backers_zero",
+   "value": "%{backers_count} バッカー"
+  },
+  {
+   "name": "Backers_have_signed_up_to_help_kickstarter_creators_bring_th",
+   "value": "ものバッカーが Kickstarter クリエイター達のアイデア実現を支援すべく Kickstarter にサインアップしています。"
+  },
+  {
+   "name": "Backing_details",
+   "value": "バック (支援) 詳細"
+  },
+  {
+   "name": "Backing_means_supporting",
+   "value": "「バッキング」、つまりバックすることとは、クリエイティブなプロジェクトを、その結果に関係なく支援することを意味します。"
+  },
+  {
+   "name": "Backings",
+   "value": "支援"
+  },
+  {
+   "name": "Become_a_backer_to_leave_a_comment",
+   "value": "コメントを残すためにバッカーになる。"
+  },
+  {
+   "name": "Beta",
+   "value": "ベータ"
+  },
+  {
+   "name": "Big_Kickstarter_news_and_events_near_you",
+   "value": "Kickstarter に関するビッグニュースやお近くのイベントについて、年に数回お届け。"
+  },
+  {
+   "name": "Big_Kickstarter_news_plus_occasional_projects_and_events_cho",
+   "value": "Kickstarter のニュースに加え、あなたにピッタリのおすすめプロジェクトやイベントを随時お送りします."
+  },
+  {
+   "name": "Biography",
+   "value": "自己紹介"
+  },
+  {
+   "name": "Block",
+   "value": "ブロック"
+  },
+  {
+   "name": "Block_this_user",
+   "value": "このユーザーをブロックする"
+  },
+  {
+   "name": "Block_user_fail",
+   "value": "リクエストを処理できませんでした。もう一度お試しください。"
+  },
+  {
+   "name": "Block_user_success",
+   "value": "このユーザーをブロックしました"
+  },
+  {
+   "name": "Block_username",
+   "value": "%{username} をブロックしますか？"
+  },
+  {
+   "name": "Blocked_user",
+   "value": "ブロックされたユーザー"
+  },
+  {
+   "name": "Blocked_user_confirmation",
+   "value": "このユーザーをブロックすると、その後はこのユーザーのコメントやコンテンツを閲覧することができなくなります。このユーザーのプロジェクトを保存またはバックしたことがある場合は、ブロックする前にプレッジを取り消す必要があります。今後ユーザーのブロックを解除するには、ヘルプセンターをご参照ください。"
+  },
+  {
+   "name": "Bonus",
+   "value": "ボーナス"
+  },
+  {
+   "name": "Bonus_support",
+   "value": "ボーナスサポート"
+  },
+  {
+   "name": "Bookmark",
+   "value": "ブックマーク"
+  },
+  {
+   "name": "Bookmark_this_project",
+   "value": "このプロジェクトをブックマーク"
+  },
+  {
+   "name": "Bookmarks",
+   "value": "ブックマーク"
+  },
+  {
+   "name": "Bring_creative_projects_to_life",
+   "value": "クリエイティブなプロジェクトに生命を。"
+  },
+  {
+   "name": "By_a_superbacker",
+   "value": "スーパーバッカー"
+  },
+  {
+   "name": "By_creating_an_account_you_agree_to_Kickstarters_Terms_of_Us",
+   "value": "アカウントを作成することで、Kickstarter の <a href=\"%{terms_of_use_link}\">利用規約</a> と<a href=\"%{privacy_policy_link}\">プライバシーポリシー</a>に同意したことになります。"
+  },
+  {
+   "name": "By_pledging_you_acknowledge",
+   "value": "プレッジすると、リワードや払い戻しが Kickstarter またはクリエイターによって保証されていないことを理解したものとみなされます。"
+  },
+  {
+   "name": "By_pledging_you_agree_to_Kickstarters_Terms_of_Use_Privacy_P",
+   "value": "プレッジをすることにより、Kickstarter の <a href=\"%{terms_of_use_link}\">利用規約</a>、<a href=\"%{privacy_policy_link}\">プライバシーポリシー</a>、<a href=\"%{cookie_policy_link}\">Cookie ポリシー</a>に同意したとみなされます。"
+  },
+  {
+   "name": "By_signing_up_you_agree_to_our_Terms_of_Use_Privacy_Policy_a",
+   "value": "サインアップすることで、Kickstarter の利用規約、プライバシーポリシー、Cookie ポリシーに同意するものとみなされます。当社のポリシーでは、Kickstarter のサービスとサイトを配信、改善、促進するために、同社がお客様のデータをどのように使用しているか、そしてそのようなデータ使用を管理するためのお客様の権利について説明しています。"
+  },
+  {
+   "name": "By_signing_up_youll_log_in_to_Kickstarter_using_your_Faceboo",
+   "value": "サインアップすることで、Kickstarter に Facebook アカウントを使ってログインすることになります。Facebook を使用したくない場合は、このアプリを再起動して別のオプションをお選びください。"
+  },
+  {
+   "name": "By_submitting_your_pledge_you_agree_that_Stripe_may_charge_y",
+   "value": "プレッジを送信することで、Kickstarter の決済サービスプロバイダー、Stripe がご利用のお支払い方法へ請求を行うことに同意するものとみなされます。"
+  },
+  {
+   "name": "CVC",
+   "value": "CVC"
+  },
+  {
+   "name": "Campaign",
+   "value": "プロジェクト"
+  },
+  {
+   "name": "Campaign_goal_reached",
+   "value": "キャンペーン目標達成"
+  },
+  {
+   "name": "Cancel",
+   "value": "キャンセル"
+  },
+  {
+   "name": "Cancel_pledge",
+   "value": "プレッジを取り消す"
+  },
+  {
+   "name": "Cancel_your_pledge",
+   "value": "プレッジを取り消す"
+  },
+  {
+   "name": "Cancellation_reason",
+   "value": "キャンセルの理由"
+  },
+  {
+   "name": "Cant_find_it",
+   "value": "メールが見つからない？"
+  },
+  {
+   "name": "Card_ending_in_last_four",
+   "value": "下4桁が %{last_four} のカード"
+  },
+  {
+   "name": "Card_number",
+   "value": "カード番号"
+  },
+  {
+   "name": "Cardholder_name",
+   "value": "カード名義"
+  },
+  {
+   "name": "Category",
+   "value": "カテゴリー選択"
+  },
+  {
+   "name": "Change_currency",
+   "value": "通貨の変更"
+  },
+  {
+   "name": "Change_email",
+   "value": "メールアドレスを変更"
+  },
+  {
+   "name": "Change_password",
+   "value": "パスワードを変更"
+  },
+  {
+   "name": "Change_payment_method",
+   "value": "支払方法の変更"
+  },
+  {
+   "name": "Change_your_shipping_location_or_skip_add_ons_to_continue",
+   "value": "配送先を変更するか、アドオン (追加リワード) をスキップして続行してください。"
+  },
+  {
+   "name": "Charge_number",
+   "value": "請求 %{number}"
+  },
+  {
+   "name": "Charged_as_number_of_payments",
+   "value": "%{number}回に分けて請求"
+  },
+  {
+   "name": "Chat",
+   "value": "チャット"
+  },
+  {
+   "name": "Check_back_later_for_an_update_on_your_export",
+   "value": "しばらくしてからエクスポートの進捗状況を確認してください。"
+  },
+  {
+   "name": "Check_out_these_handpicked_projects",
+   "value": "あなたにピッタリの Kickstarter イチオシのプロジェクトをご覧ください。"
+  },
+  {
+   "name": "Check_your_inbox_to_complete_this_simple_step",
+   "value": "メールの受信箱をチェックしてこの簡単手続きを完了してください。"
+  },
+  {
+   "name": "Check_your_payment_details",
+   "value": "お支払い情報をご確認ください"
+  },
+  {
+   "name": "Checkout",
+   "value": "チェックアウト"
+  },
+  {
+   "name": "Choose_another_reward",
+   "value": "他のリワードを選択"
+  },
+  {
+   "name": "Chooses_location_for_shipping",
+   "value": "配送先%{location} を選択"
+  },
+  {
+   "name": "Chosen_just_for_you",
+   "value": "あなたのために選びました"
+  },
+  {
+   "name": "Close_live_stream",
+   "value": "ライブ配信を閉じる"
+  },
+  {
+   "name": "Close_project",
+   "value": "プロジェクトを閉じる"
+  },
+  {
+   "name": "Closes_filters",
+   "value": "フィルターを閉じる"
+  },
+  {
+   "name": "Closes_live_stream",
+   "value": "ライブ配信を閉じる"
+  },
+  {
+   "name": "Closes_project",
+   "value": "プロジェクトを閉じる"
+  },
+  {
+   "name": "Collaborator",
+   "value": "コラボレーター（協力者）"
+  },
+  {
+   "name": "Collapses_subcategories",
+   "value": "サブカテゴリーを閉じる"
+  },
+  {
+   "name": "Collected_adjusted",
+   "value": "請求済み（調整済み）"
+  },
+  {
+   "name": "Collection_plan",
+   "value": "資金回収プラン"
+  },
+  {
+   "name": "Collections",
+   "value": "コレクション"
+  },
+  {
+   "name": "Coming_soon",
+   "value": "近日公開"
+  },
+  {
+   "name": "Coming_soon_with_colon",
+   "value": "近日公開:"
+  },
+  {
+   "name": "Comment_reply_digest",
+   "value": "コメント返信のダイジェスト"
+  },
+  {
+   "name": "Complete_payment",
+   "value": "支払いを完了"
+  },
+  {
+   "name": "Confirm",
+   "value": "確定する"
+  },
+  {
+   "name": "Confirm_password",
+   "value": "新しいパスワードの確認"
+  },
+  {
+   "name": "Confirm_your_address",
+   "value": "住所確認"
+  },
+  {
+   "name": "Confirm_your_pledge_details",
+   "value": "プレッジの詳細を確認"
+  },
+  {
+   "name": "Connect_with_Facebook_to_follow_friends_and_get_notified",
+   "value": "Facebookとリンクさせ、友達がプロジェクトを作成したりバックしたりした際に通知を受け取る"
+  },
+  {
+   "name": "Contact_backer",
+   "value": "バッカーに連絡する"
+  },
+  {
+   "name": "Contact_creator",
+   "value": "クリエイターに連絡"
+  },
+  {
+   "name": "Content_isnt_loading_right_now",
+   "value": "現在、コンテンツを読み込めません。"
+  },
+  {
+   "name": "Content_isnt_loading_right_now_Please_tap_to_retry",
+   "value": "コンテンツが読み込めません。\nタップして再試行してください。"
+  },
+  {
+   "name": "Continue",
+   "value": "次へ"
+  },
+  {
+   "name": "Continue_to_payment",
+   "value": "支払いを続ける"
+  },
+  {
+   "name": "Continue_to_update_pledge",
+   "value": "プレッジの更新へ"
+  },
+  {
+   "name": "Continue_with_Facebook",
+   "value": "Facebook で続行する"
+  },
+  {
+   "name": "Continue_with_quantity_count_add_ons_few",
+   "value": "%{quantity_count} 個のアドオンで続行する"
+  },
+  {
+   "name": "Continue_with_quantity_count_add_ons_many",
+   "value": "%{quantity_count} 個のアドオンで続行する"
+  },
+  {
+   "name": "Continue_with_quantity_count_add_ons_one",
+   "value": "%{quantity_count} 個のアドオンで続行する"
+  },
+  {
+   "name": "Continue_with_quantity_count_add_ons_other",
+   "value": "%{quantity_count} 個のアドオンで続行する"
+  },
+  {
+   "name": "Continue_with_quantity_count_add_ons_two",
+   "value": "%{quantity_count} 個のアドオンで続行する"
+  },
+  {
+   "name": "Continue_with_quantity_count_add_ons_zero",
+   "value": "%{quantity_count} 個のアドオンで続行する"
+  },
+  {
+   "name": "Continue_with_this_reward",
+   "value": "このリワードで続けますか？"
+  },
+  {
+   "name": "Copy_link",
+   "value": "リンクをコピー"
+  },
+  {
+   "name": "Copying_reselling",
+   "value": "複製、再販、または盗作"
+  },
+  {
+   "name": "Couldnt_add_attachment",
+   "value": "添付ファイルを追加できませんでした"
+  },
+  {
+   "name": "Couldnt_load_more_comments_Tap_to_retry",
+   "value": "他のコメントを読み込めませんでした。\nタップして再試行してください"
+  },
+  {
+   "name": "Couldnt_load_video",
+   "value": "動画を読み込めませんでした"
+  },
+  {
+   "name": "Couldnt_open_live_stream_Try_again_later",
+   "value": "ライブ配信を開けませんでした。後ほどお試しください。"
+  },
+  {
+   "name": "Couldnt_post",
+   "value": "投稿できませんでした。タップして再試行してください。"
+  },
+  {
+   "name": "Couldnt_remove_attachment",
+   "value": "添付ファイルを削除できませんでした"
+  },
+  {
+   "name": "Create_password",
+   "value": "パスワードを作成"
+  },
+  {
+   "name": "Created_projects_projects_count",
+   "value": "%{projects_count} のプロジェクト作成済"
+  },
+  {
+   "name": "Creator",
+   "value": "クリエイター"
+  },
+  {
+   "name": "Creator_dashboard_removal_warning",
+   "value": "%{expiration_date}以降、ダッシュボード機能とアップデート投稿機能は Kickstarter ウェブサイトでのみご利用いただけます。"
+  },
+  {
+   "name": "Creator_name_is_live_now",
+   "value": "<b>%{creator_name}</b>が進行中"
+  },
+  {
+   "name": "Creator_name_is_streaming_live_on_Kickstarter",
+   "value": "%{creator_name} がKickstarterでライブ配信中"
+  },
+  {
+   "name": "Creator_name_live_streamed_time_ago",
+   "value": "<b>%{creator_name}</b>は%{time_ago} 前にライブ配信を行いました"
+  },
+  {
+   "name": "Creator_name_needs_some_information_to_deliver_your_reward_f",
+   "value": "<b>%{project_name}</b>のリワード発送のため、<b>%{creator_name}</b>が情報を求めています。"
+  },
+  {
+   "name": "Creator_name_was_live_time_ago",
+   "value": "<b>%{creator_name}</b>は%{time_ago} まで進行中でした"
+  },
+  {
+   "name": "Creator_name_was_streaming_live_on_Kickstarter",
+   "value": "%{creator_name} はライブ配信を行いました"
+  },
+  {
+   "name": "Creator_name_will_be_streaming_live_on_Kickstarter_in_durati",
+   "value": "%{creator_name} は%{in_duration} にライブ配信を行います"
+  },
+  {
+   "name": "Creator_tips",
+   "value": "アドバイス"
+  },
+  {
+   "name": "Creators_must_be_transparent",
+   "value": "クリエイターはプロトタイプについて透明性の高い正直な説明を行う必要があります。フォトリアリスティックレンダリング (写実的レンダリング：実写と区別がつかないような写実的な画像の生成) は禁止されています。"
+  },
+  {
+   "name": "Credit_card_expiration",
+   "value": "有効期限 %{expiration_date}"
+  },
+  {
+   "name": "Currency",
+   "value": "通貨"
+  },
+  {
+   "name": "Currency_AUD",
+   "value": "$ オーストラリアドル (AUD)"
+  },
+  {
+   "name": "Currency_CAD",
+   "value": "$ カナダドル (CAD)"
+  },
+  {
+   "name": "Currency_CHF",
+   "value": "Fr スイスフラン (CHF)"
+  },
+  {
+   "name": "Currency_DKK",
+   "value": "kr デンマーククローネ (DKK)"
+  },
+  {
+   "name": "Currency_EUR",
+   "value": "€ ユーロ (EUR)"
+  },
+  {
+   "name": "Currency_GBP",
+   "value": "£ ポンド (GBP)"
+  },
+  {
+   "name": "Currency_HKD",
+   "value": "$ 香港ドル (HKD)"
+  },
+  {
+   "name": "Currency_JPY",
+   "value": "¥ 円 (JPY)"
+  },
+  {
+   "name": "Currency_MXN",
+   "value": "$ メキシコペソ (MXN)"
+  },
+  {
+   "name": "Currency_NOK",
+   "value": "kr ノルウェークローネ (NOK)"
+  },
+  {
+   "name": "Currency_NZD",
+   "value": "$ ニュージーランドドル (NZD)"
+  },
+  {
+   "name": "Currency_PLN",
+   "value": "zł ポーランド通貨ズウォティ(PLN)"
+  },
+  {
+   "name": "Currency_SEK",
+   "value": "kr スウェーデンクローナ (SEK)"
+  },
+  {
+   "name": "Currency_SGD",
+   "value": "$ シンガポールドル (SGD)"
+  },
+  {
+   "name": "Currency_USD",
+   "value": "$ 米ドル (USD)"
+  },
+  {
+   "name": "Current_email",
+   "value": "現在のメールアドレス"
+  },
+  {
+   "name": "Current_password",
+   "value": "現在のパスワード"
+  },
+  {
+   "name": "Currently_supported",
+   "value": "すでにサポートされている機能："
+  },
+  {
+   "name": "Customize_your_reward",
+   "value": "リワードをカスタマイズ"
+  },
+  {
+   "name": "Customize_your_reward_with_optional_addons",
+   "value": "オプションとしてアドオン (追加リワード) を追加しリワードをカスタマイズしましょう。"
+  },
+  {
+   "name": "Daily_digest",
+   "value": "デイリーダイジェスト"
+  },
+  {
+   "name": "Daily_summary",
+   "value": "1日1回の概要"
+  },
+  {
+   "name": "Data_will_appear_here_once",
+   "value": "誰かがプロジェクトをバック（支援）すると、ここにデータが表示されます。"
+  },
+  {
+   "name": "Decline",
+   "value": "拒否する"
+  },
+  {
+   "name": "Decrease_pledge",
+   "value": "プレッジ額を下げる"
+  },
+  {
+   "name": "Delays_or_changes_are_possible",
+   "value": "遅延や変更が発生することもあります。"
+  },
+  {
+   "name": "Delete_my_Kickstarter_Account",
+   "value": "Kickstarter アカウントを削除"
+  },
+  {
+   "name": "Delivered",
+   "value": "発送済"
+  },
+  {
+   "name": "Description",
+   "value": "説明"
+  },
+  {
+   "name": "Developer",
+   "value": "開発者"
+  },
+  {
+   "name": "Discover_arts_news",
+   "value": "Kickstarter の「デザイン＆テクノロジー」チーム選りすぐりの革新的なプロジェクトを毎月2回お届けします。"
+  },
+  {
+   "name": "Discover_creative_projects",
+   "value": "クリエイティブなプロジェクトをさがそう"
+  },
+  {
+   "name": "Discover_more_projects",
+   "value": "プロジェクトをさがす"
+  },
+  {
+   "name": "Discover_the_future_of_Design_and_Tech",
+   "value": "デザインとテクノロジーの未来を覗いてみよう。"
+  },
+  {
+   "name": "Dismiss",
+   "value": "破棄"
+  },
+  {
+   "name": "Do_you_have_the_consent_of_the_owners_of_the_works_used_for_",
+   "value": "プロジェクトの AI 生成部分に使われた（または使われる予定の）作品について、その所有者からは同意を得ていますか？以下に詳しく説明してください。"
+  },
+  {
+   "name": "Done",
+   "value": "完了"
+  },
+  {
+   "name": "Double_tap_to_toggle_setting",
+   "value": "ダブルタップして設定を切り替える"
+  },
+  {
+   "name": "Download_your_personal_data",
+   "value": "自分の個人データをダウンロード"
+  },
+  {
+   "name": "Earth",
+   "value": "全世界"
+  },
+  {
+   "name": "Edit",
+   "value": "編集"
+  },
+  {
+   "name": "Edit_pledge",
+   "value": "プレッジを編集する"
+  },
+  {
+   "name": "Edit_profile",
+   "value": "プロフィールを編集"
+  },
+  {
+   "name": "Edit_reward",
+   "value": "リワードを編集する"
+  },
+  {
+   "name": "Either_the_pledge_or_the_project_was_canceled",
+   "value": "プレッジもプロジェクトも期限前にキャンセル済"
+  },
+  {
+   "name": "Email",
+   "value": "メールアドレス"
+  },
+  {
+   "name": "Email_frequency",
+   "value": "通知頻度"
+  },
+  {
+   "name": "Email_must_be_a_valid_email_address",
+   "value": "有効なメールアドレスを入力してください。"
+  },
+  {
+   "name": "Email_notifications",
+   "value": "メール通知設定"
+  },
+  {
+   "name": "Email_unverified",
+   "value": "このメールアドレスは認証されていません。"
+  },
+  {
+   "name": "End_date",
+   "value": "終了日"
+  },
+  {
+   "name": "Ended",
+   "value": "終了"
+  },
+  {
+   "name": "Ending_in_last_four",
+   "value": "下の桁が%{last_four} の番号"
+  },
+  {
+   "name": "Ending_soon",
+   "value": "まもなく終了"
+  },
+  {
+   "name": "Enter_an_amount_less_than_max_pledge",
+   "value": "%{max_pledge} 以下の額を入力してください。"
+  },
+  {
+   "name": "Environmental_commitments",
+   "value": "環境への取り組み"
+  },
+  {
+   "name": "Environmentally_friendly_factories",
+   "value": "環境に優しい工場"
+  },
+  {
+   "name": "Errored_payment",
+   "value": "エラーが発生したお支払い"
+  },
+  {
+   "name": "Estimated_Shipping",
+   "value": "推定送料"
+  },
+  {
+   "name": "Estimated_delivery",
+   "value": "配達予定"
+  },
+  {
+   "name": "Estimated_delivery_colon",
+   "value": "配達予定:"
+  },
+  {
+   "name": "Estimated_delivery_of",
+   "value": "配送予定日"
+  },
+  {
+   "name": "Ex_posting",
+   "value": "例: ひわいなコメントや攻撃的なコメントを投稿したり、コメントや更新情報内で他人の個人情報を投稿 (ドキシング) したりなど。"
+  },
+  {
+   "name": "Ex_using",
+   "value": "例: 外部ソースからのメールリストを使用したり、宣伝してはいけない場所でプロジェクトの宣伝を行ったり、リンク爆弾を用いたりなど。"
+  },
+  {
+   "name": "Expands_subcategories",
+   "value": "サブカテゴリーを表示"
+  },
+  {
+   "name": "Expiration",
+   "value": "有効期限"
+  },
+  {
+   "name": "Expired_date_at_time",
+   "value": "有効期限: %{date} %{time}"
+  },
+  {
+   "name": "Expires_date_at_time",
+   "value": "有効期限: %{date} %{time}"
+  },
+  {
+   "name": "Explore",
+   "value": "さがす"
+  },
+  {
+   "name": "Explore_and_support_the_latest_creative_ideas",
+   "value": "Kickstarter のグローバルなコミュニティが作成した最新のクリエイティブアイデアを閲覧し、サポートしましょう。"
+  },
+  {
+   "name": "Explore_creative_projects",
+   "value": "クリエイティブなプロジェクトをさがす"
+  },
+  {
+   "name": "Explore_projects",
+   "value": "プロジェクトをさがす"
+  },
+  {
+   "name": "Explore_projects_we_love",
+   "value": "Projects We Love を見る"
+  },
+  {
+   "name": "Explore_the_app",
+   "value": "アプリを使ってみる"
+  },
+  {
+   "name": "Facebook_login_disclaimer",
+   "value": "Facebook でログインすると、あなたの氏名とプロフィール写真がインポートされます。また、あなたが Kickstarter 上で Facebook 友達をフォローすることができるように、友達リストも Kickstarter によってアクセスされます。あなたの許可なしに Kickstarter が Facebook 上に投稿を行うことは決してありません。  "
+  },
+  {
+   "name": "Facebook_login_disclaimer_update",
+   "value": "Facebook を使ってログインすると、お名前とプロフィール写真、友達リストがインポートされます。"
+  },
+  {
+   "name": "Facebook_reconnect",
+   "value": "もう一度接続してください"
+  },
+  {
+   "name": "Facebook_reconnect_description",
+   "value": "申し訳ございません。アカウントの接続が切断されました。もう一度接続しなおして友達をフォローしてください。"
+  },
+  {
+   "name": "Failed_to_retrieve_live_stream_event_details",
+   "value": "ライブ配信の詳細を取得できませんでした"
+  },
+  {
+   "name": "Failed_to_update_subscription",
+   "value": "定期購読の更新に失敗しました"
+  },
+  {
+   "name": "Faq",
+   "value": "FAQ"
+  },
+  {
+   "name": "Featured",
+   "value": "注目"
+  },
+  {
+   "name": "Feed",
+   "value": "フィード"
+  },
+  {
+   "name": "Filter",
+   "value": "絞り込む"
+  },
+  {
+   "name": "Filter_by_all_projects",
+   "value": "全てのプロジェクトに絞る"
+  },
+  {
+   "name": "Filter_by_category_name",
+   "value": "%{category_name} に絞る"
+  },
+  {
+   "name": "Filter_by_projects_backed_by_friends",
+   "value": "友達がバックしてるプロジェクトに絞る"
+  },
+  {
+   "name": "Filter_by_projects_recommended_for_you",
+   "value": "オススメの人気プロジェクトに絞る"
+  },
+  {
+   "name": "Filter_by_projects_we_love",
+   "value": "Project We Love に絞る"
+  },
+  {
+   "name": "Filter_by_saved_projects",
+   "value": "保存済みプロジェクトで絞る"
+  },
+  {
+   "name": "Filter_by_subcategory_name_in_category_name",
+   "value": "%{category_name} の%{subcategory_name} で絞る"
+  },
+  {
+   "name": "Filter_name_project_count_live_projects_few",
+   "value": "%{filter_name}：%{project_count} の進行中プロジェクト"
+  },
+  {
+   "name": "Filter_name_project_count_live_projects_many",
+   "value": "%{filter_name}：%{project_count} の進行中プロジェクト"
+  },
+  {
+   "name": "Filter_name_project_count_live_projects_one",
+   "value": "%{filter_name}：%{project_count} の進行中プロジェクト"
+  },
+  {
+   "name": "Filter_name_project_count_live_projects_other",
+   "value": "%{filter_name}：%{project_count} の進行中プロジェクト"
+  },
+  {
+   "name": "Filter_name_project_count_live_projects_two",
+   "value": "%{filter_name}：%{project_count} の進行中プロジェクト"
+  },
+  {
+   "name": "Filter_name_project_count_live_projects_zero",
+   "value": "%{filter_name}：%{project_count} の進行中プロジェクト"
+  },
+  {
+   "name": "Filters_by_projects_with_upcoming_and_past_live_streams",
+   "value": "近日公開予定、または過去のライブ配信含むプロジェクトに絞る"
+  },
+  {
+   "name": "Finalize_pledge",
+   "value": "プレッジの最終確定"
+  },
+  {
+   "name": "Find_Facebook_Friends",
+   "value": "Facebook の友達を見つける"
+  },
+  {
+   "name": "Find_and_follow_friends",
+   "value": "友達を見つけてフォロー"
+  },
+  {
+   "name": "Find_projects_that_speak_to_you",
+   "value": "あなたの心に訴えかけるプロジェクトを見つけよう"
+  },
+  {
+   "name": "Find_projects_youll_love_and_help_bring",
+   "value": "お気に入りを見つけて、クリエイティブなプロジェクトに生命を吹き込もう。"
+  },
+  {
+   "name": "Find_projects_youll_love_in_art_design_film",
+   "value": "お気に入りを見つけて、クリエイティブなプロジェクトに生命を吹き込もう。"
+  },
+  {
+   "name": "First_created",
+   "value": "1つめのプロジェクト"
+  },
+  {
+   "name": "First_time_creator",
+   "value": "初めてのクリエイター"
+  },
+  {
+   "name": "Fix",
+   "value": "修正する"
+  },
+  {
+   "name": "Fix_payment",
+   "value": "お支払い方法の修正"
+  },
+  {
+   "name": "Fix_payment_method",
+   "value": "お支払い方法を修正"
+  },
+  {
+   "name": "Fix_within_time_remaining",
+   "value": "%{time_remaining} 以内に修正してください"
+  },
+  {
+   "name": "Fix_your_payment_method",
+   "value": "お支払い方法を修正"
+  },
+  {
+   "name": "Follow_friend_name",
+   "value": "%{friend_name} をフォロー"
+  },
+  {
+   "name": "Follow_friends",
+   "value": "友達をフォロー"
+  },
+  {
+   "name": "Follow_more_friends",
+   "value": "もっと友達をフォローする"
+  },
+  {
+   "name": "Follow_your_Facebook_friends_and_get_notified",
+   "value": "Facebookの友達をフォローしよう！"
+  },
+  {
+   "name": "Follow_your_Facebook_friends_and_keep_up_with_the_projects",
+   "value": "Facebookの友達をフォローしよう！"
+  },
+  {
+   "name": "Followed",
+   "value": "フォロー中"
+  },
+  {
+   "name": "Following",
+   "value": "フォロー中の友達"
+  },
+  {
+   "name": "Following_Disabled_Info",
+   "value": "Facebook の友達を見つけるには、フォローをオンにする必要があります。フォローの設定は、「設定 > プライバシー」から変更することができます。"
+  },
+  {
+   "name": "Following_More_Info",
+   "value": "フォロー 詳細"
+  },
+  {
+   "name": "Follows_friend_name",
+   "value": "%{friend_name} をフォロー"
+  },
+  {
+   "name": "For_the_database_or_source_I_will_use",
+   "value": "私が使用する（または作成する）データベースやソースについては、採用される作品や情報の所有者からすでに同意を得ている、または同意を得る予定です。"
+  },
+  {
+   "name": "Frequently_asked_questions",
+   "value": "よくある質問"
+  },
+  {
+   "name": "Friend_backed_art_project",
+   "value": "<b>%{friend_name}</b> は<i>アート</i> プロジェクトをバックしています。"
+  },
+  {
+   "name": "Friend_backed_comics_project",
+   "value": "<b>%{friend_name}</b> は<i>コミック</i> プロジェクトをバックしています。"
+  },
+  {
+   "name": "Friend_backed_crafts_project",
+   "value": "<b>%{friend_name}</b>は<i>クラフト</i>のプロジェクトのバッカーです"
+  },
+  {
+   "name": "Friend_backed_dance_project",
+   "value": "<b>%{friend_name}</b>は<i>ダンス</i>のプロジェクトのバッカーです"
+  },
+  {
+   "name": "Friend_backed_design_project",
+   "value": "<b>%{friend_name}</b>は<i>デザイン</i>のプロジェクトのバッカーです"
+  },
+  {
+   "name": "Friend_backed_fashion_project",
+   "value": "<b>%{friend_name}</b>は<i>ファッション</i>のプロジェクトのバッカーです"
+  },
+  {
+   "name": "Friend_backed_film_project",
+   "value": "<b>%{friend_name}</b>は<i>映画と動画</i>のプロジェクトのバッカーです"
+  },
+  {
+   "name": "Friend_backed_food_project",
+   "value": "<b>%{friend_name}</b>は<i>フード</i>のプロジェクトのバッカーです"
+  },
+  {
+   "name": "Friend_backed_games_project",
+   "value": "<b>%{friend_name}</b>は<i>ゲーム</i>のプロジェクトのバッカーです"
+  },
+  {
+   "name": "Friend_backed_journalism_project",
+   "value": "<b>%{friend_name}</b> は<i>ジャーナリズム</i> プロジェクトをバックしています。"
+  },
+  {
+   "name": "Friend_backed_music_project",
+   "value": "<b>%{friend_name}</b>は<i>ミュージック</i>のプロジェクトのバッカーです"
+  },
+  {
+   "name": "Friend_backed_photography_project",
+   "value": "<b>%{friend_name}</b> は<i>ミュージック</i> プロジェクトをバックしています。"
+  },
+  {
+   "name": "Friend_backed_publishing_project",
+   "value": "<b>%{friend_name}</b> は<i>出版</i> プロジェクトをバックしています。"
+  },
+  {
+   "name": "Friend_backed_tech_project",
+   "value": "<b>%{friend_name}</b> は<i>テクノロジー</i> プロジェクトをバックしています。"
+  },
+  {
+   "name": "Friend_backed_theater_project",
+   "value": "<b>%{friend_name}</b> は<i>演劇</i> プロジェクトをバックしています。"
+  },
+  {
+   "name": "Friend_name_launched_a_project",
+   "value": "%{friend_name} がプロジェクトを発表しました！"
+  },
+  {
+   "name": "Funded_percentage",
+   "value": "ファンディング達成率"
+  },
+  {
+   "name": "Funding_successful",
+   "value": "ファンディング成功"
+  },
+  {
+   "name": "Games_newsletter",
+   "value": "Kickstarter の「ゲーム」チーム選りすぐりの、ゲームに関するあらゆる新プロジェクトや更新情報を毎月2回お届けするニュースレターに登録しましょう。"
+  },
+  {
+   "name": "Get_notified",
+   "value": "通知を希望する"
+  },
+  {
+   "name": "Get_notified_about_new_messages",
+   "value": "新規メッセージについて通知の受信を希望しますか？"
+  },
+  {
+   "name": "Get_notified_about_this_creators_live_streams",
+   "value": "このクリエイターのライブ配信通知を受け取る"
+  },
+  {
+   "name": "Get_notified_when_your_friends_back_and_launch_projects",
+   "value": "友達がプロジェクトをバックしたりローンチしたりした際に通知を受け取りましょう。"
+  },
+  {
+   "name": "Get_reminded_about_this_project",
+   "value": "このプロジェクトについてリマインダーを希望しますか？"
+  },
+  {
+   "name": "Get_started",
+   "value": "はじめよう"
+  },
+  {
+   "name": "Go_to_pledge_manager",
+   "value": "プレッジマネージャーに移動する"
+  },
+  {
+   "name": "Go_to_project_page",
+   "value": "プロジェクトページを見る"
+  },
+  {
+   "name": "Goal",
+   "value": "ファンディングゴール"
+  },
+  {
+   "name": "Goal_bucket_0",
+   "value": "$1,000 未満"
+  },
+  {
+   "name": "Goal_bucket_1",
+   "value": "$1,000 ～ $10,000"
+  },
+  {
+   "name": "Goal_bucket_2",
+   "value": "$10,000 ～ $100,000"
+  },
+  {
+   "name": "Goal_bucket_3",
+   "value": "$100,000 ～ $1,000,000"
+  },
+  {
+   "name": "Goal_bucket_4",
+   "value": "$1,000,000 以上"
+  },
+  {
+   "name": "Goal_met",
+   "value": "目標達成"
+  },
+  {
+   "name": "Goal_pill_bucket_0",
+   "value": "ゴール：$1,000 未満"
+  },
+  {
+   "name": "Goal_pill_bucket_1",
+   "value": "ゴール：$1,000 ～ $10,000"
+  },
+  {
+   "name": "Goal_pill_bucket_2",
+   "value": "ゴール：$10,000 ～ $100,000"
+  },
+  {
+   "name": "Goal_pill_bucket_3",
+   "value": "ゴール：$100,000 ～ $1,000,000"
+  },
+  {
+   "name": "Goal_pill_bucket_4",
+   "value": "ゴール：$1,000,000 以上"
+  },
+  {
+   "name": "Got_it",
+   "value": "完了"
+  },
+  {
+   "name": "Got_it_your_changes_have_been_saved",
+   "value": "変更が保存されました。"
+  },
+  {
+   "name": "Got_it_your_survey_response_has_been_submitted",
+   "value": "サーベイを送信しました！"
+  },
+  {
+   "name": "Guide_creators_to_success",
+   "value": "クリエイターを成功に導こう"
+  },
+  {
+   "name": "Happening_newsletter",
+   "value": "新しいプロジェクトや、感動的なストーリー、視覚的なインスピレーションなどが週に1回 (時には2回) 届くニュースレターにサインアップしましょう。"
+  },
+  {
+   "name": "Help",
+   "value": "ヘルプ"
+  },
+  {
+   "name": "Help_center",
+   "value": "ヘルプセンター"
+  },
+  {
+   "name": "Help_local_businesses_keep_the_lights",
+   "value": "新型コロナウイルス感染症(COVID- 19)の影響により休業を強いられた地元のビジネスを支援しましょう。"
+  },
+  {
+   "name": "Hide_password",
+   "value": "パスワードを非表示にする"
+  },
+  {
+   "name": "Home",
+   "value": "ホーム"
+  },
+  {
+   "name": "Hot_right_now",
+   "value": "人気プロジェクト！"
+  },
+  {
+   "name": "How_backers_found_your_project",
+   "value": "バッカ―があなたのプロジェクトを見つけた経緯"
+  },
+  {
+   "name": "I_am_incorporating_AI_in_my_project",
+   "value": "他の形で自分のプロジェクトに AI を取り入れる予定です。"
+  },
+  {
+   "name": "I_plan_to_use_AI_generated_content",
+   "value": "自分のプロジェクトで AI で生成されたコンテンツを使用する予定です。"
+  },
+  {
+   "name": "I_understand",
+   "value": "理解しました"
+  },
+  {
+   "name": "Id_just_like_to_support_the_project",
+   "value": "プロジェクトをサポートしたい"
+  },
+  {
+   "name": "If_the_project_reaches_its_funding_goal_the_first_charge_wil",
+   "value": "プロジェクトがファンディングゴールに到達すると、バッカーへの最初の請求（%{amount}）が%{project_deadline}に行われます。"
+  },
+  {
+   "name": "If_the_project_reaches_its_funding_goal_you_will_be_charged_",
+   "value": "プロジェクトがファンディングゴールに到達すると、%{project_deadline} に請求されます。"
+  },
+  {
+   "name": "If_the_project_reaches_its_funding_goal_you_will_be_charged__2",
+   "value": "プロジェクトがファンディングゴールに到達すると、%{project_deadline} に %{total} の請求が行われます。"
+  },
+  {
+   "name": "If_the_project_reaches_its_funding_goal_you_will_be_charged__3",
+   "value": "プロジェクトがファンディングゴールに到達すると、%{project_deadline}に%{total}が請求されます。プロジェクトの資金が集まりクリエイターがその取り組み全体に成功した場合に引き換え可能となるプレッジ証明が届きます。"
+  },
+  {
+   "name": "If_you_turn_following_off",
+   "value": "フォローをオフにすると、あなたは誰もフォローすることができなくなり、また他の人があなたをフォローすることもできなくなります。また、既存のフォロワーとのつながりも絶たれます。この操作は後から元に戻すことはできませんのでご注意ください。"
+  },
+  {
+   "name": "If_your_profile_is_private",
+   "value": "プロフィールがプライベート (非公開) 設定の場合、あなたの名前と写真が表示されます。"
+  },
+  {
+   "name": "If_your_profile_is_public",
+   "value": "プロフィールがプライベート (非公開) 設定でない場合は、過去にあなたがバックしたプロジェクトや、あなたの地域情報、あなたの自己紹介欄とウェブサイトも表示されます。"
+  },
+  {
+   "name": "If_your_project_reaches_its_funding_goal_the_backer_will_be_",
+   "value": "プロジェクトがファンディングゴールに到達すると、バッカーは %{project_deadline} に請求されます。"
+  },
+  {
+   "name": "If_your_project_reaches_its_funding_goal_the_backer_will_be__2",
+   "value": "プロジェクトがファンディングゴールに到達すると、%{project_deadline} にバッカーへ %{total} が請求されます。"
+  },
+  {
+   "name": "Ill_do_this_later",
+   "value": "後でする"
+  },
+  {
+   "name": "Important_project_alerts",
+   "value": "プロジェクトに関する重要なアラート"
+  },
+  {
+   "name": "Include_ended_projects",
+   "value": "終了済みのプロジェクトを含む"
+  },
+  {
+   "name": "Increase_pledge",
+   "value": "プレッジ額を上げる"
+  },
+  {
+   "name": "Individual_Emails",
+   "value": "個人メール"
+  },
+  {
+   "name": "Info",
+   "value": "インフォメーション"
+  },
+  {
+   "name": "Intellectual_property_violation",
+   "value": "知的財産権の侵害"
+  },
+  {
+   "name": "Introduce_yourself",
+   "value": "自己紹介"
+  },
+  {
+   "name": "Introducing_Lights_On",
+   "value": "新企画「Lights On」"
+  },
+  {
+   "name": "Introducing_the_backings_tab",
+   "value": "「支援」タブのご紹介"
+  },
+  {
+   "name": "It_looks",
+   "value": "このプロジェクトは既に報告済みです。 Kickstarter の「トラスト＆セーフティ」チームが<a href=\"%{our_rules}\"> Kickstarter のルール</a>と<a href=\"%{community_guidelines}\">コミュニティガイドライン</a>に基づいてご報告内容を確認いたします。貴重なご意見をいただきありがとうございます。"
+  },
+  {
+   "name": "It_may_not_offer_some_or_all_of_your_add_ons",
+   "value": "このリワードでは、アドオン (追加リワード）の一部または全てが提供されない場合があります。"
+  },
+  {
+   "name": "It_may_take_up_to_24_hours_to_collect_your_data",
+   "value": "データの収集には最大で24時間かかる場合があります。ダウンロードの準備が整いましたら、このアカウントに登録されているメールアドレス宛てにデータのダウンロード手順が記載されたメールをお送りします。メールが届かなかった場合には、お手数ですがこちらに戻って再試行してください。"
+  },
+  {
+   "name": "Its_a_way_to_bring_creative_projects_to_life",
+   "value": "クリエイティブなプロジェクトを実現するためのプラットフォームです。"
+  },
+  {
+   "name": "Its_a_way_to_bring_creative_projects_to_life_Learn_more_abou",
+   "value": "クリエイティブなプロジェクトに生命を吹き込む場です。<a href=\"%{trust_link}\">アカウンタビリティについて詳しくみる。</a>"
+  },
+  {
+   "name": "Its_better_with_friends",
+   "value": "友達にとってより良い。"
+  },
+  {
+   "name": "Its_like_the_radio_but_nothing_sucks_and_also_its_a_newslett",
+   "value": "ラジオみたいな (でもつまらない内容をダラダラと語ったりしない) ニュースレター。"
+  },
+  {
+   "name": "Its_our_birthday",
+   "value": "Kickstarter の誕生日です！過去10年の間に、16万以上のクリエイティブなプロジェクトが、1600万人以上のバッカーの支援のもと、Kickstarter で実現化しました。"
+  },
+  {
+   "name": "Join_a_fruitful_community",
+   "value": "活気あるコミュニティに参加しましょう"
+  },
+  {
+   "name": "Join_our_secret_society",
+   "value": "この秘密の世界にあなたも浸ってみませんか。"
+  },
+  {
+   "name": "Joining_the_live_stream",
+   "value": "ライブ配信に参加"
+  },
+  {
+   "name": "Just_for_you",
+   "value": "あなたのために。"
+  },
+  {
+   "name": "Just_launched",
+   "value": "最新"
+  },
+  {
+   "name": "Keep_in_touch_after_your_campaign",
+   "value": "キャンペーン終了後もニュースレターで最新情報をチェックし、次のプロジェクトに備えましょう。"
+  },
+  {
+   "name": "Keep_reading",
+   "value": "続きを読む"
+  },
+  {
+   "name": "Keep_up_with_future_live_streams",
+   "value": "ライブ配信を通知"
+  },
+  {
+   "name": "Kickstarter_Arts",
+   "value": "Kickstarter アート"
+  },
+  {
+   "name": "Kickstarter_Games",
+   "value": "Kickstarter Games"
+  },
+  {
+   "name": "Kickstarter_Invent",
+   "value": "Kickstarter Invent"
+  },
+  {
+   "name": "Kickstarter_Music",
+   "value": "Kickstarter Music"
+  },
+  {
+   "name": "Kickstarter_if_funded",
+   "value": "Kickstarter (達成した時)"
+  },
+  {
+   "name": "Kickstarter_is_not_a_store",
+   "value": "Kickstarterはオンラインストアではありません。"
+  },
+  {
+   "name": "Kickstarter_is_not_a_store_Its_a_way_to_bring_creative_proje",
+   "value": "Kickstarter は普通のお店とは全く違います。クリエイティブなプロジェクトに生命を吹き込む場です。"
+  },
+  {
+   "name": "Kickstarter_is_not_a_store_Its_a_way_to_bring_creative_proje_2",
+   "value": "Kickstarter は普通のお店とは全く違います。クリエイティブなプロジェクトに生命を吹き込む場です。<br/><a href=\"%{trust_link}\">アカウンタビリティについて詳しくみる。</a>"
+  },
+  {
+   "name": "Kickstarter_on_Film",
+   "value": "Kickstarter on Film"
+  },
+  {
+   "name": "Kickstarter_payment_summary",
+   "value": "Kickstarter"
+  },
+  {
+   "name": "Kickstarter_takes_claims",
+   "value": "Kickstarterは、知的財産権侵害の報告をすべて真剣に受け止めています。違反行為の報告手順についてのさらなる情報は、著作権ポリシーおよび商標ポリシーをご参照ください。著作権者または商標権者によって提出された申し立てのみ手続きを進めることができます。"
+  },
+  {
+   "name": "Know_when_creators_and_backers_message_you",
+   "value": "クリエイターやバッカ―からメッセージが届いた場合にすぐ分かるように、通知機能を有効にしましょう。"
+  },
+  {
+   "name": "Late_pledges_active",
+   "value": "遅延プレッジが有効"
+  },
+  {
+   "name": "Launching_soon",
+   "value": "ローンチ間近"
+  },
+  {
+   "name": "Learn_about_AI_policy_on_Kickstarter",
+   "value": "Kickstarter の AI ポリシーについて詳しく見る"
+  },
+  {
+   "name": "Learn_about_accountability_on_Kickstarter",
+   "value": "Kickstarter上の説明責任について詳しく知る"
+  },
+  {
+   "name": "Learn_more_about_accountability",
+   "value": "報告義務に関してさらに詳しく"
+  },
+  {
+   "name": "Learn_more_about_comment_guidelines",
+   "value": "<a href=\"%{community_link}\">コメントのガイドラインについてもっと詳しく</a>"
+  },
+  {
+   "name": "Leave_page",
+   "value": "ページから移動"
+  },
+  {
+   "name": "Left_count_left_few",
+   "value": "残り%{left_count}"
+  },
+  {
+   "name": "Left_count_left_many",
+   "value": "残り%{left_count}"
+  },
+  {
+   "name": "Left_count_left_one",
+   "value": "残り%{left_count}"
+  },
+  {
+   "name": "Left_count_left_other",
+   "value": "残り%{left_count}"
+  },
+  {
+   "name": "Left_count_left_two",
+   "value": "残り%{left_count}"
+  },
+  {
+   "name": "Left_count_left_zero",
+   "value": "残り%{left_count}"
+  },
+  {
+   "name": "Limited_shipping",
+   "value": "限定配送"
+  },
+  {
+   "name": "Link_copied_spread_the_word",
+   "value": "リンクをコピーしました。ぜひシェアしてください！"
+  },
+  {
+   "name": "Live",
+   "value": "ライブ"
+  },
+  {
+   "name": "Live_Stream",
+   "value": "ライブ配信"
+  },
+  {
+   "name": "Live_and_unsuccessful_backings_can_currently_be_viewed_in_th",
+   "value": "進行中の支援とファンディングに成功しなかった支援については［プロフィール］タブから確認できます。"
+  },
+  {
+   "name": "Live_backings",
+   "value": "進行中の支援"
+  },
+  {
+   "name": "Live_now",
+   "value": "ライブ配信中"
+  },
+  {
+   "name": "Live_now_live_stream_event_name_by_creator_name",
+   "value": "%{creator_name} が%{live_stream_event_name} をライブ配信中"
+  },
+  {
+   "name": "Live_stream_countdown",
+   "value": "ライブ配信のカウントダウン"
+  },
+  {
+   "name": "Live_stream_date",
+   "value": "%{date} 日にライブ配信"
+  },
+  {
+   "name": "Live_streaming_now",
+   "value": "ライブ配信中"
+  },
+  {
+   "name": "Live_with_creator_name",
+   "value": "<b>%{creator_name}</b>のライブ配信"
+  },
+  {
+   "name": "Loading",
+   "value": "読み込み中"
+  },
+  {
+   "name": "Location",
+   "value": "地域"
+  },
+  {
+   "name": "Location_anywhere",
+   "value": "すべての場所"
+  },
+  {
+   "name": "Location_searchbox_placeholder",
+   "value": "都市、州、国で検索…"
+  },
+  {
+   "name": "Log_in_or_sign_up_to_save_this_project_and_we_ll_remind_you",
+   "value": "ログインかサインインしてこのプロジェクトを保存してください。終了４８時間前にリマインドします。"
+  },
+  {
+   "name": "Log_in_or_sign_up_to_subscribe",
+   "value": "ログインまたはサインアップしてください"
+  },
+  {
+   "name": "Log_in_to_ask_the_project_creator_directly",
+   "value": "ログインしてプロジェクトのクリエイターに直接お問い合わせください。"
+  },
+  {
+   "name": "Log_in_to_leave_a_comment",
+   "value": "ログインしてコメントを残す。"
+  },
+  {
+   "name": "Log_out",
+   "value": "ログアウト"
+  },
+  {
+   "name": "Long_lasting_design",
+   "value": "長持ちするデザイン"
+  },
+  {
+   "name": "Looks_like_there_arent_any_frequently_asked_questions",
+   "value": "よくある質問はまだ追加されていないようです。"
+  },
+  {
+   "name": "Love_film_We_do_too",
+   "value": "映画ファン？そんなあなたに必須のニュースレター。"
+  },
+  {
+   "name": "MMYY",
+   "value": "月月/年年"
+  },
+  {
+   "name": "Make_a_pledge_without_a_reward",
+   "value": "リワードなしでプレッジ"
+  },
+  {
+   "name": "Making_this_change",
+   "value": "この変更によって、プロジェクトゴールとプレッジ額が選択された通貨で表示されます。"
+  },
+  {
+   "name": "Manage",
+   "value": "プレッジ管理"
+  },
+  {
+   "name": "Manage_this_account",
+   "value": "Apple ID の設定からこのアカウントを管理。"
+  },
+  {
+   "name": "Manage_your_pledge",
+   "value": "プレッジを変更"
+  },
+  {
+   "name": "Manage_your_pledge_below",
+   "value": "以下のプレッジを変更"
+  },
+  {
+   "name": "Manage_your_reward",
+   "value": "リワードの管理"
+  },
+  {
+   "name": "Menu",
+   "value": "メニュー"
+  },
+  {
+   "name": "Message_backer",
+   "value": "バッカーにメッセージする"
+  },
+  {
+   "name": "Message_banner_accessibility_Double_tap_to_dismiss",
+   "value": "却下するにはダブルタップ。"
+  },
+  {
+   "name": "Message_creator",
+   "value": "クリエーターにメッセージする"
+  },
+  {
+   "name": "Message_user_name",
+   "value": "%{user_name} にメッセージ"
+  },
+  {
+   "name": "Messages",
+   "value": "メッセージ"
+  },
+  {
+   "name": "Million_plus",
+   "value": "%{total_amount},000,000 以上"
+  },
+  {
+   "name": "More_options",
+   "value": "その他のオプション"
+  },
+  {
+   "name": "More_than_number_of_items_items",
+   "value": "%{number_of_items} 件以上のアイテム"
+  },
+  {
+   "name": "Most_backed",
+   "value": "バッカー数"
+  },
+  {
+   "name": "Most_funded",
+   "value": "達成額"
+  },
+  {
+   "name": "My_project_seeks_funding_for_AI_technology",
+   "value": "私のプロジェクトの目的は、AI テクノロジーのための資金調達です。"
+  },
+  {
+   "name": "Name",
+   "value": "名前"
+  },
+  {
+   "name": "Near_me",
+   "value": "近辺"
+  },
+  {
+   "name": "Near_you",
+   "value": "近辺"
+  },
+  {
+   "name": "Never",
+   "value": "通知を受けない"
+  },
+  {
+   "name": "New_email",
+   "value": "新しいメールアドレス"
+  },
+  {
+   "name": "New_password",
+   "value": "新しいパスワード"
+  },
+  {
+   "name": "New_payment_method",
+   "value": "新しいお支払い方法"
+  },
+  {
+   "name": "New_pledge_activity",
+   "value": "新しいプレッジ"
+  },
+  {
+   "name": "New_work_and_big_ideas_from_established_and",
+   "value": "新進アーティストや著名アーティストの最新プロジェクトやアイデアをご紹介。"
+  },
+  {
+   "name": "Newest",
+   "value": "最新"
+  },
+  {
+   "name": "News_and_projects",
+   "value": "ニュースとプロジェクト"
+  },
+  {
+   "name": "News_events",
+   "value": "1年に数回だけ、お近くのニュースやイベント情報をお届け。"
+  },
+  {
+   "name": "Newsletters",
+   "value": "ニュースレター"
+  },
+  {
+   "name": "No_Results",
+   "value": "該当結果なし"
+  },
+  {
+   "name": "No_backings",
+   "value": "支援なし"
+  },
+  {
+   "name": "No_comments_yet",
+   "value": "まだコメントはありません。"
+  },
+  {
+   "name": "No_funded_backings",
+   "value": "ファンディング成立済みの支援はありません"
+  },
+  {
+   "name": "No_go_back",
+   "value": "いいえ、戻ります"
+  },
+  {
+   "name": "No_longer_available",
+   "value": "利用できなくなりました"
+  },
+  {
+   "name": "No_messages",
+   "value": "メッセージがありません。"
+  },
+  {
+   "name": "No_nevermind",
+   "value": "いいえ、削除しません"
+  },
+  {
+   "name": "No_one_has_posted_an_update_yet",
+   "value": "まだアップデートの投稿はありません。"
+  },
+  {
+   "name": "No_pledges_from_friends_yet",
+   "value": "友達からのプレッジはありません。"
+  },
+  {
+   "name": "No_replay_is_available_for_this_live_stream",
+   "value": "このライブ配信を再生することはできません"
+  },
+  {
+   "name": "No_results",
+   "value": "結果なし"
+  },
+  {
+   "name": "No_results_for",
+   "value": "「%{query}」の検索結果がありません"
+  },
+  {
+   "name": "No_saved_projects",
+   "value": "保存済みのプロジェクトはありません"
+  },
+  {
+   "name": "No_unread_messages",
+   "value": "未読メッセージはありません"
+  },
+  {
+   "name": "Not_available",
+   "value": "利用できません"
+  },
+  {
+   "name": "Not_available_in_selected_country",
+   "value": "選択された国/地域では利用できません"
+  },
+  {
+   "name": "Not_delivered",
+   "value": "未配送"
+  },
+  {
+   "name": "Not_followed",
+   "value": "フォローしてない"
+  },
+  {
+   "name": "Not_now",
+   "value": "後で"
+  },
+  {
+   "name": "Not_raising_funds",
+   "value": "クリエイティブなプロジェクトのためのファンディングではない"
+  },
+  {
+   "name": "Not_right_now",
+   "value": "後で"
+  },
+  {
+   "name": "Notification_email_notification_off",
+   "value": "%{notification}、メール通知、オフ"
+  },
+  {
+   "name": "Notification_email_notification_on",
+   "value": "%{notification}、メール通知、オン"
+  },
+  {
+   "name": "Notification_push_notification_off",
+   "value": "%{notification}、プッシュ通知、オフ"
+  },
+  {
+   "name": "Notification_push_notification_on",
+   "value": "%{notification}、プッシュ通知、オン"
+  },
+  {
+   "name": "Notifications",
+   "value": "通知"
+  },
+  {
+   "name": "Notify_me_on_launch",
+   "value": "ローンチ通知を受け取る"
+  },
+  {
+   "name": "Once_you_back_a_project_well_share",
+   "value": "プロジェクトをバックするとこのスペースにあなたへのオススメを表示します"
+  },
+  {
+   "name": "Only_amount_of_time_left_to_watch_this",
+   "value": "あと%{amount_of_time} のみ視聴可能"
+  },
+  {
+   "name": "Only_backers_can_post_comments",
+   "value": "バッカーのみコメントできます。"
+  },
+  {
+   "name": "Open_inbox",
+   "value": "受信箱を開く"
+  },
+  {
+   "name": "Opens_comments",
+   "value": "コメントをみる"
+  },
+  {
+   "name": "Opens_creator_profile",
+   "value": "クリエイタープロフィールをみる"
+  },
+  {
+   "name": "Opens_email_composer",
+   "value": "メールの送受信者をみる"
+  },
+  {
+   "name": "Opens_filters",
+   "value": "フィルターをみる"
+  },
+  {
+   "name": "Opens_help_sheet",
+   "value": "ヘルプシートを開く"
+  },
+  {
+   "name": "Opens_message_composer",
+   "value": "メールの送受信者をみる"
+  },
+  {
+   "name": "Opens_pledge_info",
+   "value": "プレッジ情報をみる"
+  },
+  {
+   "name": "Opens_project",
+   "value": "プロジェクトをみる"
+  },
+  {
+   "name": "Opens_rewards",
+   "value": "リワードをみる"
+  },
+  {
+   "name": "Opens_shipping_options",
+   "value": "配送方法をみる"
+  },
+  {
+   "name": "Opens_update",
+   "value": "アップデートをみる"
+  },
+  {
+   "name": "Opens_user_menu",
+   "value": "ユーザーメニューが開きます。"
+  },
+  {
+   "name": "Or_select_a_different_reward_below_colon",
+   "value": "別のリワードをみる："
+  },
+  {
+   "name": "Other_payment_methods",
+   "value": "その他の支払方法"
+  },
+  {
+   "name": "Other_projects_you_might_like",
+   "value": "おすすめをさらに見る"
+  },
+  {
+   "name": "Our",
+   "value": "Kickstarter の<a href=\"%{community_guidelines}\">コミュニティガイドライン</a>では、クリエイターとバッカーの両者によるスパムや不正行為が禁止されています。"
+  },
+  {
+   "name": "Overview",
+   "value": "概要"
+  },
+  {
+   "name": "Password_min_length_message",
+   "value": "パスワードは6文字以上で入力してください。"
+  },
+  {
+   "name": "Password_visibility",
+   "value": "パスワードの表示/非表示"
+  },
+  {
+   "name": "Passwords_matching_message",
+   "value": "新しいパスワードが一致しません。"
+  },
+  {
+   "name": "Past_live_stream",
+   "value": "過去のプロジェクト"
+  },
+  {
+   "name": "Payment",
+   "value": "お支払い方法"
+  },
+  {
+   "name": "Payment_failure",
+   "value": "お支払い手続きに失敗しました"
+  },
+  {
+   "name": "Payment_method",
+   "value": "支払方法"
+  },
+  {
+   "name": "Payment_method_was_successfully_charged",
+   "value": "支払い方法が登録されました。"
+  },
+  {
+   "name": "Payment_methods",
+   "value": "お支払い方法"
+  },
+  {
+   "name": "Payment_schedule",
+   "value": "お支払いのスケジュール"
+  },
+  {
+   "name": "Percentage_raised",
+   "value": "％ 達成"
+  },
+  {
+   "name": "Percentage_raised_bucket_0",
+   "value": "75%未満"
+  },
+  {
+   "name": "Percentage_raised_bucket_1",
+   "value": "75%から100%"
+  },
+  {
+   "name": "Percentage_raised_bucket_2",
+   "value": "100%以上"
+  },
+  {
+   "name": "Percentage_raised_pill_bucket_0",
+   "value": "資金調達達成率：75% 未満"
+  },
+  {
+   "name": "Percentage_raised_pill_bucket_1",
+   "value": "資金調達達成率：75% ～ 100%"
+  },
+  {
+   "name": "Percentage_raised_pill_bucket_2",
+   "value": "資金調達達成率：100%"
+  },
+  {
+   "name": "Play",
+   "value": "動画を再生"
+  },
+  {
+   "name": "Please_enter_a_pledge_amount_between_min_and_max",
+   "value": "%{min} から %{max} までのプレッジ額を入力してください。"
+  },
+  {
+   "name": "Please_enter_an_amount_of_amount_or_less",
+   "value": "%{amount} 以下の金額を入力してくだささい。"
+  },
+  {
+   "name": "Please_enter_an_amount_of_amount_or_more",
+   "value": "%{amount} 以上の金額を入力してください。"
+  },
+  {
+   "name": "Please_log_in_or_sign_up_to_back_this_project",
+   "value": "このプロジェクトにバックするにはログインまたはサインアップをお願いします"
+  },
+  {
+   "name": "Please_log_in_or_sign_up_to_message_this_creator",
+   "value": "クリエイターにメッセージするにはログインまたはサインアップしてください。"
+  },
+  {
+   "name": "Please_log_in_or_sign_up_to_participate_in_this_live_stream_",
+   "value": "ライブ配信でチャットに参加するためにはログインかサインアップしてください。"
+  },
+  {
+   "name": "Please_log_in_or_sign_up_to_subscribe_to_this_live_stream",
+   "value": "ログインまたはサインアップして、ライブ配信を見よう！"
+  },
+  {
+   "name": "Pledge",
+   "value": "プレッジする"
+  },
+  {
+   "name": "Pledge_Over_Time",
+   "value": "分割プレッジ"
+  },
+  {
+   "name": "Pledge_activity",
+   "value": "プレッジ"
+  },
+  {
+   "name": "Pledge_amount",
+   "value": "プレッジする金額"
+  },
+  {
+   "name": "Pledge_amount_pledged",
+   "value": "%{pledge_amount} のプレッジ"
+  },
+  {
+   "name": "Pledge_any_amount_to_help_bring_this_project_to_life",
+   "value": "プレッジでプロジェクトに生命を。"
+  },
+  {
+   "name": "Pledge_details",
+   "value": "プレッジ詳細"
+  },
+  {
+   "name": "Pledge_flow_navigation_bar_titles_Addons",
+   "value": "アドオン"
+  },
+  {
+   "name": "Pledge_flow_navigation_bar_titles_Bonus_support",
+   "value": "ボーナスサポート"
+  },
+  {
+   "name": "Pledge_flow_navigation_bar_titles_Payment",
+   "value": "支払い"
+  },
+  {
+   "name": "Pledge_flow_navigation_bar_titles_Project",
+   "value": "プロジェクト"
+  },
+  {
+   "name": "Pledge_flow_navigation_bar_titles_Rewards",
+   "value": "リワード"
+  },
+  {
+   "name": "Pledge_in_full",
+   "value": "一括払いのプレッジ"
+  },
+  {
+   "name": "Pledge_label",
+   "value": "プレッジ"
+  },
+  {
+   "name": "Pledge_management",
+   "value": "プレッジ管理"
+  },
+  {
+   "name": "Pledge_manager",
+   "value": "プレッジマネージャー"
+  },
+  {
+   "name": "Pledge_to_projects_and_view_all_your_saved_and_backed_projec",
+   "value": "プロジェクトを探す、プロジェクトにプレッジする、プロジェクトを保存する、全て一つの場所で。"
+  },
+  {
+   "name": "Pledge_to_your_favorites_then_view_all_the_projects",
+   "value": "ここにバックした全プロジェクトが表示されます。"
+  },
+  {
+   "name": "Pledge_was_dropped",
+   "value": "プレッジは取り消されました"
+  },
+  {
+   "name": "Pledge_without_a_reward",
+   "value": "リワードなしでプレッジ"
+  },
+  {
+   "name": "Pledged_on_date",
+   "value": "%{pledge_date} に<b>プレッジ</b>"
+  },
+  {
+   "name": "Popular",
+   "value": "人気"
+  },
+  {
+   "name": "Popular_Projects",
+   "value": "人気のプロジェクト"
+  },
+  {
+   "name": "Popularity",
+   "value": "人気"
+  },
+  {
+   "name": "Post",
+   "value": "投稿する"
+  },
+  {
+   "name": "Postal_code",
+   "value": "郵便番号"
+  },
+  {
+   "name": "Postcode",
+   "value": "郵便番号"
+  },
+  {
+   "name": "Posted",
+   "value": "投稿しました"
+  },
+  {
+   "name": "Posting",
+   "value": "投稿中…"
+  },
+  {
+   "name": "Preparing_your_personal_data",
+   "value": "あなたの個人データを準備中…"
+  },
+  {
+   "name": "Privacy",
+   "value": "プライバシー"
+  },
+  {
+   "name": "Private_profile",
+   "value": "プライベート設定のプロフィール"
+  },
+  {
+   "name": "Private_profile_more_info",
+   "value": "プライベート設定のプロフィール詳細"
+  },
+  {
+   "name": "Private_profile_more_info_content",
+   "value": "Kickstarter でのプロフィールはデフォルト設定ではプライベート (非公開) となっています。プロフィールを公開したい場合はこの設定をオフにしてください。"
+  },
+  {
+   "name": "Processing",
+   "value": "アップロード中"
+  },
+  {
+   "name": "Prohibited_items",
+   "value": "禁止事項"
+  },
+  {
+   "name": "Project_Cancelled",
+   "value": "プロジェクトが取り消されました。"
+  },
+  {
+   "name": "Project_Suspended",
+   "value": "プロジェクトは停止されました。"
+  },
+  {
+   "name": "Project_We_Love",
+   "value": "素敵なプロジェクト"
+  },
+  {
+   "name": "Project_activity",
+   "value": "プロジェクトのアクティビティ"
+  },
+  {
+   "name": "Project_alerts",
+   "value": "プロジェクトのアラート"
+  },
+  {
+   "name": "Project_cancelled",
+   "value": "プロジェクトが取り消されました。"
+  },
+  {
+   "name": "Project_creators_and_their",
+   "value": "プロジェクトのクリエイターとコラボレーターは自らに関する情報を偽ったり、第三者の関与やプロジェクトが受ける支援の度合いについて虚偽の情報を提供することはできません。"
+  },
+  {
+   "name": "Project_goal_and_pledge",
+   "value": "プロジェクトのゴール額とプレッジ額はおおよその換算金額で表示されます。プロジェクトが成功した場合、プレッジはプロジェクトをローンチした国の通貨で集められます。"
+  },
+  {
+   "name": "Project_reminders",
+   "value": "プロジェクトのリマインダー"
+  },
+  {
+   "name": "Project_saved",
+   "value": "プロジェクトを保存しました。"
+  },
+  {
+   "name": "Project_status",
+   "value": "プロジェクトのステータス"
+  },
+  {
+   "name": "Project_status_all",
+   "value": "すべて"
+  },
+  {
+   "name": "Project_status_late_pledge",
+   "value": "遅延プレッジ"
+  },
+  {
+   "name": "Project_status_live",
+   "value": "ライブ"
+  },
+  {
+   "name": "Project_status_successful",
+   "value": "成功済"
+  },
+  {
+   "name": "Project_status_upcoming",
+   "value": "今後登場予定"
+  },
+  {
+   "name": "Project_updates",
+   "value": "プロジェクトの更新情報"
+  },
+  {
+   "name": "Project_url",
+   "value": "プロジェクトのURL"
+  },
+  {
+   "name": "Projects_We_Love",
+   "value": "Projects We Love"
+  },
+  {
+   "name": "Projects_cannot_plagiarize",
+   "value": "プロジェクトでは盗作行為は禁止されています。また、クリエイターによるプロデュースではないアイテムを提供したり、新しいものを追加することなく過去の製品を再梱包したりすることはできません。"
+  },
+  {
+   "name": "Projects_may_not_offer",
+   "value": "プロジェクトでは、Kickstarter の<a href=\"%{prohibited_items}\">禁止項目</a>一覧に載っているものを提供してはいけません。"
+  },
+  {
+   "name": "Projects_on",
+   "value": "Kickstarter のプロジェクトでは「人と共有できるもの」を創り上げる必要があります。"
+  },
+  {
+   "name": "Projects_youve_backed",
+   "value": "バック（支援）したプロジェクト"
+  },
+  {
+   "name": "Projects_youve_launched",
+   "value": "ローンチしたプロジェクト"
+  },
+  {
+   "name": "Prototype_misrepresentation",
+   "value": "プロトタイプの不実表示・虚偽表示"
+  },
+  {
+   "name": "Public_comment",
+   "value": "公開コメント"
+  },
+  {
+   "name": "Pursue_daring_ideas",
+   "value": "大胆な\nアイディアを。"
+  },
+  {
+   "name": "Push_notifications",
+   "value": "プッシュ通知設定"
+  },
+  {
+   "name": "Rate_us_in_the_App_Store",
+   "value": "Appストアで評価する"
+  },
+  {
+   "name": "Read_more_about_the_campaign",
+   "value": "キャンペーンの詳細をみる"
+  },
+  {
+   "name": "Read_more_about_the_campaign_arrow",
+   "value": "キャンペーンの詳細をみる  →"
+  },
+  {
+   "name": "Receive_a_reminder_forty_eight_hours_before_this_project_end",
+   "value": "通知を有効にして、このプロジェクトやその他の保存済みプロジェクトが終了する48時間前にリマインダーを受け取ります。"
+  },
+  {
+   "name": "Receive_a_weekly_mix_of_handpicked_projects_plus_occasional_",
+   "value": "毎週送られる Kickstarter イチオシのプロジェクトを紹介するニュースレターを受信する (随時送られる Kickstarter ニュースも)。"
+  },
+  {
+   "name": "Receive_project_updates_and_more",
+   "value": "通知を有効にして、プロジェクトの更新情報等を受け取ります。"
+  },
+  {
+   "name": "Receive_project_updates_messages_and_more",
+   "value": "通知を有効にして、プロジェクトの更新情報、メッセージ等を受け取ります。"
+  },
+  {
+   "name": "Recent_live_stream",
+   "value": "最近のライブ配信"
+  },
+  {
+   "name": "Recommendations",
+   "value": "おすすめ"
+  },
+  {
+   "name": "Recommendations_More_Info",
+   "value": "おすすめ 詳細"
+  },
+  {
+   "name": "Recommended",
+   "value": "おすすめ"
+  },
+  {
+   "name": "Recommended_For_You",
+   "value": "あなたへのおすすめ"
+  },
+  {
+   "name": "Recommended_for_you",
+   "value": "あなたにおすすめ"
+  },
+  {
+   "name": "Recorded_Live",
+   "value": "配信済ライブ"
+  },
+  {
+   "name": "Recorded_live_with_creator_name",
+   "value": "配信された<b>%{creator_name}</b>のライブ"
+  },
+  {
+   "name": "Refunded",
+   "value": "払い戻し"
+  },
+  {
+   "name": "Remember_that_delivery_dates_are_not_guaranteed",
+   "value": "配送日は保証されませんのでご注意ください。"
+  },
+  {
+   "name": "Remember_this_card",
+   "value": "このカードを保存する"
+  },
+  {
+   "name": "Remove_all_filters",
+   "value": "すべてのフィルタを外す"
+  },
+  {
+   "name": "Remove_this_card",
+   "value": "このカードを削除"
+  },
+  {
+   "name": "Replay",
+   "value": "リプレイ"
+  },
+  {
+   "name": "Replay_available_for_time_more_units",
+   "value": "あと%{time}%{units} リプレイ可能"
+  },
+  {
+   "name": "Replay_live_stream_with_creator_name",
+   "value": "<b>%{creator_name}</b>のライブ配信を再生"
+  },
+  {
+   "name": "Replay_past_live_stream",
+   "value": "過去のライブ配信をリプレイ"
+  },
+  {
+   "name": "Replay_past_live_streams",
+   "value": "過去のライブ配信をリプレイ"
+  },
+  {
+   "name": "Replies",
+   "value": "返信"
+  },
+  {
+   "name": "Reply_to_user_name",
+   "value": "%{user_nameに返信"
+  },
+  {
+   "name": "Report_spam",
+   "value": "スパムまたは不正行為を報告する"
+  },
+  {
+   "name": "Report_this_project",
+   "value": "このプロジェクトを報告する"
+  },
+  {
+   "name": "Report_this_project_to",
+   "value": "このプロジェクトを Kickstarter に報告する"
+  },
+  {
+   "name": "Request_my_data",
+   "value": "自分のデータをリクエストする"
+  },
+  {
+   "name": "Request_my_personal_data",
+   "value": "自分の個人データをリクエストする"
+  },
+  {
+   "name": "Resend_email",
+   "value": "メールを再送"
+  },
+  {
+   "name": "Resend_verification_email",
+   "value": "認証メールをもう一度送信"
+  },
+  {
+   "name": "Reset_all_filters",
+   "value": "すべてをリセット"
+  },
+  {
+   "name": "Reset_filters",
+   "value": "リセット"
+  },
+  {
+   "name": "Reset_your_password",
+   "value": "パスワードをリセット"
+  },
+  {
+   "name": "Retry",
+   "value": "もう一度試す"
+  },
+  {
+   "name": "Retry_or_select_another_method",
+   "value": "再試行するか別のお支払い方法を選択してください。"
+  },
+  {
+   "name": "Reusability_and_recyclability",
+   "value": "再利用可能性とリサイクル可能性"
+  },
+  {
+   "name": "Review_edits_made_to_your_order",
+   "value": "ご注文への編集内容を確認してください"
+  },
+  {
+   "name": "Reward_Surveys_few",
+   "value": "%{reward_survey_count} リワードのサーベイ"
+  },
+  {
+   "name": "Reward_Surveys_many",
+   "value": "%{reward_survey_count} リワードのサーベイ"
+  },
+  {
+   "name": "Reward_Surveys_one",
+   "value": "リワードサーベイ"
+  },
+  {
+   "name": "Reward_Surveys_other",
+   "value": "%{reward_survey_count} リワードのサーベイ"
+  },
+  {
+   "name": "Reward_Surveys_two",
+   "value": "%{reward_survey_count} リワードのサーベイ"
+  },
+  {
+   "name": "Reward_Surveys_zero",
+   "value": "%{reward_survey_count} リワードのサーベイ"
+  },
+  {
+   "name": "Reward_delivered",
+   "value": "リワードを受け取りましたか？"
+  },
+  {
+   "name": "Reward_estimated_for_delivery_in_date",
+   "value": "<b>リワード</b>の配達予定日は%{delivery_date}"
+  },
+  {
+   "name": "Reward_location",
+   "value": "リワードの場所"
+  },
+  {
+   "name": "Reward_received",
+   "value": "リワードを受け取りました"
+  },
+  {
+   "name": "Reward_selected",
+   "value": "選択中のリワード"
+  },
+  {
+   "name": "Reward_surveys",
+   "value": "リワードのサーベイ"
+  },
+  {
+   "name": "Rewards_arent_guaranteed",
+   "value": "リワードは保証されていません。"
+  },
+  {
+   "name": "Rewards_count_rewards_few",
+   "value": "%{rewards_count} 種類のリワード"
+  },
+  {
+   "name": "Rewards_count_rewards_many",
+   "value": "%{rewards_count} 種類のリワード"
+  },
+  {
+   "name": "Rewards_count_rewards_one",
+   "value": "%{rewards_count} 種類のリワード"
+  },
+  {
+   "name": "Rewards_count_rewards_other",
+   "value": "%{rewards_count} のリワード"
+  },
+  {
+   "name": "Rewards_count_rewards_two",
+   "value": "%{rewards_count} 種類のリワード"
+  },
+  {
+   "name": "Rewards_count_rewards_zero",
+   "value": "%{rewards_count} 種類のリワード"
+  },
+  {
+   "name": "Rewards_count_rewards_colon_few",
+   "value": "%{rewards_count} 種類のリワード"
+  },
+  {
+   "name": "Rewards_count_rewards_colon_many",
+   "value": "%{rewards_count} 種類のリワード"
+  },
+  {
+   "name": "Rewards_count_rewards_colon_one",
+   "value": "%{rewards_count} 種類のリワード"
+  },
+  {
+   "name": "Rewards_count_rewards_colon_other",
+   "value": "%{rewards_count} のリワード："
+  },
+  {
+   "name": "Rewards_count_rewards_colon_two",
+   "value": "%{rewards_count} 種類のリワード"
+  },
+  {
+   "name": "Rewards_count_rewards_colon_zero",
+   "value": "%{rewards_count} 種類のリワード"
+  },
+  {
+   "name": "Risks",
+   "value": "リスク"
+  },
+  {
+   "name": "Risks_and_challenges",
+   "value": "リスクと課題"
+  },
+  {
+   "name": "Save",
+   "value": "保存"
+  },
+  {
+   "name": "Save_projects",
+   "value": "プロジェクトを保存"
+  },
+  {
+   "name": "Save_this_project",
+   "value": "プロジェクトを保存"
+  },
+  {
+   "name": "Saved",
+   "value": "保存済み"
+  },
+  {
+   "name": "Saved_projects",
+   "value": "保存済みのプロジェクト"
+  },
+  {
+   "name": "Saves_project",
+   "value": "プロジェクトを保存"
+  },
+  {
+   "name": "Say_something_kind",
+   "value": "言葉に注意"
+  },
+  {
+   "name": "Scheduled",
+   "value": "スケジュール設定済み"
+  },
+  {
+   "name": "Search_results_few",
+   "value": "%{search_results_count} 件の結果"
+  },
+  {
+   "name": "Search_results_many",
+   "value": "%{search_results_count} 件の結果"
+  },
+  {
+   "name": "Search_results_one",
+   "value": "%{search_results_count} 件の結果"
+  },
+  {
+   "name": "Search_results_other",
+   "value": "%{search_results_count} 件の結果"
+  },
+  {
+   "name": "Search_results_two",
+   "value": "%{search_results_count} 件の結果"
+  },
+  {
+   "name": "Search_results_zero",
+   "value": "結果なし"
+  },
+  {
+   "name": "Secret_reward",
+   "value": "シークレットリワード"
+  },
+  {
+   "name": "Security_code",
+   "value": "セキュリティーコード"
+  },
+  {
+   "name": "See_all_backed_projects",
+   "value": "バック済みのプロジェクトすべてを見る"
+  },
+  {
+   "name": "See_all_category_name_projects",
+   "value": "%{category_name} プロジェクトをすべて見る"
+  },
+  {
+   "name": "See_our_suggestions",
+   "value": "おすすめを見る ▸"
+  },
+  {
+   "name": "See_our_terms_of_use",
+   "value": "利用規約を見る"
+  },
+  {
+   "name": "See_results",
+   "value": "結果を表示"
+  },
+  {
+   "name": "See_rewards",
+   "value": "リワードを見る"
+  },
+  {
+   "name": "See_the_rewards",
+   "value": "リワードを保存"
+  },
+  {
+   "name": "Select",
+   "value": "選択"
+  },
+  {
+   "name": "Select_an_option",
+   "value": "選択してください"
+  },
+  {
+   "name": "Select_another_project",
+   "value": "他のプロジェクトを選ぶ"
+  },
+  {
+   "name": "Select_fewer_categories",
+   "value": "選択カテゴリー数が多すぎます"
+  },
+  {
+   "name": "Select_this_card",
+   "value": "このカードを選択する"
+  },
+  {
+   "name": "Select_this_instead",
+   "value": "代わりにこちらを選択"
+  },
+  {
+   "name": "Select_this_reward",
+   "value": "このリワードを選ぶ"
+  },
+  {
+   "name": "Select_this_reward_instead",
+   "value": "このリワードを選択"
+  },
+  {
+   "name": "Select_up_to_five",
+   "value": "以下のオプションから最大5つをお選びください。"
+  },
+  {
+   "name": "Select_your_reward",
+   "value": "リワードの選択"
+  },
+  {
+   "name": "Selected",
+   "value": "選択済み"
+  },
+  {
+   "name": "Selected_card",
+   "value": "選択済みのカード"
+  },
+  {
+   "name": "Selected_reward",
+   "value": "選択したリワード"
+  },
+  {
+   "name": "Send",
+   "value": "送信"
+  },
+  {
+   "name": "Send_a_message",
+   "value": "メッセージを送る"
+  },
+  {
+   "name": "Send_verfication_email",
+   "value": "認証メールを送信する"
+  },
+  {
+   "name": "Set_new_password",
+   "value": "新しいパスワードを設定"
+  },
+  {
+   "name": "Set_your_password",
+   "value": "パスワードを設定"
+  },
+  {
+   "name": "Share",
+   "value": "シェア"
+  },
+  {
+   "name": "Share_an_update_about_your_project",
+   "value": "アップデートをシェアしよう"
+  },
+  {
+   "name": "Share_this_live_stream",
+   "value": "ライブ配信をシェアする"
+  },
+  {
+   "name": "Share_this_project",
+   "value": "このプロジェクトをシェア"
+  },
+  {
+   "name": "Share_this_project_on_Facebook",
+   "value": "プロジェクトをフェースブックでシェアしましょう。"
+  },
+  {
+   "name": "Share_this_project_on_Twitter",
+   "value": "プロジェクトをツイッターでシェアしましょう。"
+  },
+  {
+   "name": "Share_update",
+   "value": "アップデートをシェアしましょう"
+  },
+  {
+   "name": "Shipping",
+   "value": "配送"
+  },
+  {
+   "name": "Shipping_address",
+   "value": "配送先住所"
+  },
+  {
+   "name": "Shipping_addresses",
+   "value": "配送先住所"
+  },
+  {
+   "name": "Shipping_destination",
+   "value": "配送地域"
+  },
+  {
+   "name": "Shipping_to_country",
+   "value": "送料：%{country}"
+  },
+  {
+   "name": "Ships_to",
+   "value": "配送先："
+  },
+  {
+   "name": "Ships_to_shipping_summary",
+   "value": "配送先: %{shipping_summary}"
+  },
+  {
+   "name": "Ships_worldwide",
+   "value": "世界各地へ配送"
+  },
+  {
+   "name": "Show_comment",
+   "value": "コメントを表示"
+  },
+  {
+   "name": "Show_me_projects",
+   "value": "プロジェクトを表示"
+  },
+  {
+   "name": "Show_only",
+   "value": "以下のみ表示"
+  },
+  {
+   "name": "Show_only_following",
+   "value": "フォロー"
+  },
+  {
+   "name": "Show_only_projects_we_love",
+   "value": "Project We Love"
+  },
+  {
+   "name": "Show_only_recommended_for_you",
+   "value": "あなたにおすすめ"
+  },
+  {
+   "name": "Show_only_saved_pill_title",
+   "value": "お気に入り"
+  },
+  {
+   "name": "Show_only_saved_projects",
+   "value": "保存済みプロジェクト"
+  },
+  {
+   "name": "Show_password",
+   "value": "パスワードを表示する"
+  },
+  {
+   "name": "Show_up_for_the_spaces_you_love",
+   "value": "お気に入りの場所や団体のためにできること"
+  },
+  {
+   "name": "Shows_list_of_subcategories",
+   "value": "サブカテゴリーリストを見せる。"
+  },
+  {
+   "name": "Sign_up",
+   "value": "サインアップ。"
+  },
+  {
+   "name": "Sign_up_newsletter",
+   "value": "Projects We Love に登録して、私たち Kickstarter チームが選別した注目プロジェクトに関する情報を週に1度受け取りましょう。"
+  },
+  {
+   "name": "Sign_up_or_log_in",
+   "value": "サインアップまたはログイン"
+  },
+  {
+   "name": "Signs_up_with_Email",
+   "value": "Eメールでサインアップする。"
+  },
+  {
+   "name": "Similar_projects",
+   "value": "よく似たプロジェクト"
+  },
+  {
+   "name": "Skip_add_ons",
+   "value": "アドオンをスキップする"
+  },
+  {
+   "name": "Social_friend_is_backer_few",
+   "value": "%{friend_name} さんと他%{remaining_count} 人"
+  },
+  {
+   "name": "Social_friend_is_backer_many",
+   "value": "%{friend_name} さんと他%{remaining_count} 人"
+  },
+  {
+   "name": "Social_friend_is_backer_one",
+   "value": "%{friend_name} さんと他%{remaining_count} 人"
+  },
+  {
+   "name": "Social_friend_is_backer_other",
+   "value": "%{friend_name} さんと他%{remaining_count} 人"
+  },
+  {
+   "name": "Social_friend_is_backer_two",
+   "value": "%{friend_name} さんと他%{remaining_count} 人"
+  },
+  {
+   "name": "Social_friend_is_backer_zero",
+   "value": "%{friend_name}さんがバッカーです"
+  },
+  {
+   "name": "Something_catch_your_eye",
+   "value": "何か目にとまるものはありましたか？"
+  },
+  {
+   "name": "Something_else",
+   "value": "その他"
+  },
+  {
+   "name": "Something_went_wrong_and_we_were_unable_to_remove_your_payme",
+   "value": "何らかのエラーにより、お支払い方法を削除できませんでした。もう一度お試しください。"
+  },
+  {
+   "name": "Something_went_wrong_please_try_again",
+   "value": "なにかが間違っています。もう一度お試しください。"
+  },
+  {
+   "name": "Something_went_wrong_pull_to_refresh",
+   "value": "何らかのエラーが発生しました。リフレッシュするにはプルダウンしてください。"
+  },
+  {
+   "name": "Something_went_wrong_pull_to_refresh_no_period",
+   "value": "何らかのエラーが発生しました。プルダウンして画面を更新してください。"
+  },
+  {
+   "name": "Sort_by",
+   "value": "並べ替える"
+  },
+  {
+   "name": "Sorting_and_filtering",
+   "value": "並べ替えとフィルタリング"
+  },
+  {
+   "name": "Spam",
+   "value": "迷惑メール"
+  },
+  {
+   "name": "Start_the_request",
+   "value": "データの収集を開始する"
+  },
+  {
+   "name": "Starting_soon",
+   "value": "もう少しで始まります。"
+  },
+  {
+   "name": "Status",
+   "value": "ステータス"
+  },
+  {
+   "name": "Stay_up_to_date",
+   "value": "最新情報を常に把握したい？"
+  },
+  {
+   "name": "Stay_up_to_date_newsletter",
+   "value": "Kickstarter チームお気に入りのプロジェクトや、当社が選んだ注目ニュースやイベントについての最新情報を受信しましょう。"
+  },
+  {
+   "name": "Stay_updated_on_the_projects_youve_backed_and_learn_about_ho",
+   "value": "バックしたプロジェクトの最新情報を把握し、これらクリエイティブ作品がどのように製作されているかを確認しましょう。"
+  },
+  {
+   "name": "Stay_updated_on_this_project",
+   "value": "このプロジェクトの最新情報を受け取りたい？"
+  },
+  {
+   "name": "Step_number",
+   "value": "ステップ%{current_step} (合計%{total_steps}ステップ中)"
+  },
+  {
+   "name": "Stories",
+   "value": "ストーリー"
+  },
+  {
+   "name": "Subscribe",
+   "value": "購読する"
+  },
+  {
+   "name": "Subscribed",
+   "value": "購読済"
+  },
+  {
+   "name": "Subscribes_to_upcoming_lives_streams",
+   "value": "ライブ配信を購読"
+  },
+  {
+   "name": "Successful_projects_have_been_created_on_kickstarter",
+   "value": "のプロジェクトが Kickstarter で作成されました。"
+  },
+  {
+   "name": "Successfully_funded_backings",
+   "value": "ファンディング成立済みの支援"
+  },
+  {
+   "name": "Superbacker",
+   "value": "Superbacker"
+  },
+  {
+   "name": "Support_creative_independence",
+   "value": "クリエイティブな独立プロジェクトをサポートしよう"
+  },
+  {
+   "name": "Support_creative_spaces_and_businesses_affected_by",
+   "value": "新型コロナウイルス危機によって影響を受けた文化スペースやクリエイティブなビジネスをサポートしましょう。"
+  },
+  {
+   "name": "Survey",
+   "value": "サーベイ"
+  },
+  {
+   "name": "Suspicious_creator_behavior",
+   "value": "不審なクリエイターの言動、または不審なプレッジ行為"
+  },
+  {
+   "name": "Sustainable_distribution",
+   "value": "持続可能な流通"
+  },
+  {
+   "name": "Sustainable_materials",
+   "value": "持続可能な材料"
+  },
+  {
+   "name": "Take_survey",
+   "value": "サーベイに回答する"
+  },
+  {
+   "name": "Tap_the_heart_on_a_project_to_get_notified",
+   "value": "終了48時間前に知らせるにはハートのアイコンをタップ！"
+  },
+  {
+   "name": "Tap_the_heart_on_each_project_page_to_save_it",
+   "value": "ハートのアイコンを押して保存しましょう。終了48時間前に通知が届きます。"
+  },
+  {
+   "name": "Tap_the_star_on_a_project_to_get_notified",
+   "value": "星のマークを押すと、終了48時間前に通知が届きます。"
+  },
+  {
+   "name": "Tap_the_star_on_each_project_page_to_save_it",
+   "value": "プロジェクトにスターを押して保存しましょう。プロジェクト終了４８時間前にリマインドします。"
+  },
+  {
+   "name": "Tell_us_more_details",
+   "value": "詳しい説明を記入してください"
+  },
+  {
+   "name": "Tell_us_why_optional",
+   "value": "理由を教えてください (任意)"
+  },
+  {
+   "name": "Ten_is_just_the_beginning",
+   "value": "「10年」とはいえ、まだ始まったばかり。"
+  },
+  {
+   "name": "Thank_you_exclamation",
+   "value": "ありがとうございます！"
+  },
+  {
+   "name": "Thank_you_for_supporting_this_project",
+   "value": "サポートいただきありがとうございます。"
+  },
+  {
+   "name": "Thanks_for_being_part_of_all_the_joy",
+   "value": "これらプロジェクトに注がれた努力、希望、喜びにご貢献いただきありがとうございます。ぜひ今後もさらなるプロジェクトを共に成功へと導きましょう。"
+  },
+  {
+   "name": "Thanks_for_bringing_this_project_one_step_closer_to_becoming",
+   "value": "ありがとうございます！プロジェクトの実現に一歩近づきました。"
+  },
+  {
+   "name": "Thanks_youve_successfully_verified_your_email_address",
+   "value": "ありがとうございます。メールアドレスの認証が完了しました。"
+  },
+  {
+   "name": "The_backer_canceled_their_pledge_for_this_project",
+   "value": "バッカーがこのプロジェクトのプレッジをキャンセルしました。"
+  },
+  {
+   "name": "The_creator_canceled_this_project_so_your_payment_method_was",
+   "value": "クリエイターがこのプロジェクトをキャンセルしたため、お支払い方法への請求は行われませんでした。"
+  },
+  {
+   "name": "The_creator_has_not_collected_your_address_please_contact_th",
+   "value": "クリエイターがまだあなたの住所を収集していません。クリエイターに連絡して、この問題を解決してください。"
+  },
+  {
+   "name": "The_email_associated_with_this_Facebook_account_is_already_r",
+   "value": "このFacebookのメールアドレスは他のKickstarterユーザーが使用中"
+  },
+  {
+   "name": "The_first_charge_will_occur_when_the_project_ends_successful",
+   "value": "最初の請求はプロジェクトが成功裏に終わった時点で行われます。その後は全額が支払われるまで、2週間おきに請求が行われます。このオプションを選択すると、その後はプレッジを編集することはできなくなります。"
+  },
+  {
+   "name": "The_live_stream_failed_to_connect",
+   "value": "ライブ配信に接続できませんでした"
+  },
+  {
+   "name": "The_live_stream_was_interrupted",
+   "value": "ライブ配信が中断されました"
+  },
+  {
+   "name": "The_live_stream_will_start_soon",
+   "value": "ライブ配信が開始します"
+  },
+  {
+   "name": "The_live_stream_will_start_time",
+   "value": "%{time} にライブ配信が開始されます。"
+  },
+  {
+   "name": "The_maximum_pledge_is_max_pledge",
+   "value": "最高プレッジ額は %{max_pledge} です。"
+  },
+  {
+   "name": "The_minimum_pledge_is_min_pledge",
+   "value": "最低プレッジ額は %{min_pledge} です。"
+  },
+  {
+   "name": "The_owners_of_those_works",
+   "value": "これら作品の所有者はクレジット表記されます（またはその予定です）。"
+  },
+  {
+   "name": "The_replay_will_start_soon",
+   "value": "リプレイが始まります"
+  },
+  {
+   "name": "The_zeitgeist_delivered_to_your_inbox_via_new",
+   "value": "気になる話題や最新プロジェクトなど、この時代を特徴づける思想「ツァイトガイスト」をいち早くお届けします。"
+  },
+  {
+   "name": "There_is_or_will_be_an_opt",
+   "value": "これら所有者はオプトインまたはオプトアウトのいずれかを選べます。"
+  },
+  {
+   "name": "There_was_a_problem_with_this_payment",
+   "value": "支払いに問題があります。"
+  },
+  {
+   "name": "These_projects_could_use_your_support",
+   "value": "こちらのプロジェクト達があなたのサポートを待っています！"
+  },
+  {
+   "name": "This_allows_you_to_see_project_goal_and_pledge_amounts_in_yo",
+   "value": "これにより、プロジェクトのファンディングゴールとプレッジ金額をご希望の通貨で表示することができます。"
+  },
+  {
+   "name": "This_comment_has_been_removed_by_Kickstarter",
+   "value": "このコメントは Kickstarter によって削除されました。"
+  },
+  {
+   "name": "This_comment_has_been_removed_for_violating_kickstarters_com",
+   "value": "このコメントは <a href=\"%{community_guidelines}\">Kickstarter のコミュニティガイドライン</a>に違反しているため削除されました。"
+  },
+  {
+   "name": "This_comment_is_under_review",
+   "value": "このコメントは現在審査中です。"
+  },
+  {
+   "name": "This_comment_is_under_review_for_potentially_violating_kicks",
+   "value": "このコメントは <a href=\"%{community_guidelines}\">Kickstarter のコミュニティガイドライン</a>に違反している可能性があるとして現在審査中です。"
+  },
+  {
+   "name": "This_facebook_account_is_already_linked_to_another_Kickstart",
+   "value": "このFacebookアカウントはすでに他のKickstarterユーザーとつながっています"
+  },
+  {
+   "name": "This_holiday_season_support_a_project_for_no_reward",
+   "value": "このホリデーシーズンはぜひ、リワード無しでも「支援したい！」と思わせてくれるような、あなたの心に訴えかけるプロジェクトをサポートしてみませんか？"
+  },
+  {
+   "name": "This_is_meant_to_give_you",
+   "value": "この合計額は送料のおおよその金額を見積もったものです。クリエイター側でリワードの配送準備が整った際に、こちらに戻り送料と適用される税金をお支払いいただきます。"
+  },
+  {
+   "name": "This_may_involve_submitting_a_delivery_address",
+   "value": "これには、配送先の入力、アイテムの選択、サーベイへの回答、そして送料や税金の支払いが含まれる場合があります。"
+  },
+  {
+   "name": "This_person_canceled_their_pledge",
+   "value": "このユーザーはプレッジをキャンセルしました。"
+  },
+  {
+   "name": "This_pledge_was_dropped_because_of_payment_errors",
+   "value": "支払関連のエラーにより、このプレッジは取り消されました。"
+  },
+  {
+   "name": "This_post_is_for_backers_only",
+   "value": "この投稿はバッカー向けです"
+  },
+  {
+   "name": "This_project_breaks",
+   "value": "このプロジェクトは Kickstarter のルールの 1 つに違反しています。"
+  },
+  {
+   "name": "This_project_didnt_reach_its_funding_goal_so_your_payment_me",
+   "value": "このプロジェクトはファンディングゴールに到達しなかったため、お支払い方法への請求は行われませんでした。"
+  },
+  {
+   "name": "This_project_has_a_set_currency_that_cant_process_this_optio",
+   "value": "このプロジェクトには、このオプションを処理できない通貨が設定されています。"
+  },
+  {
+   "name": "This_project_will_only_be_funded_on_if_at_least_amount_is_pl",
+   "value": "%{date} までに %{amount} 以上のプレッジが集まれば、このプロジェクトは資金を得ることができます。"
+  },
+  {
+   "name": "This_user_has_been_blocked",
+   "value": "このユーザーはブロックされました"
+  },
+  {
+   "name": "Time_left_left",
+   "value": "あと%{time_left}"
+  },
+  {
+   "name": "To_access_all_your_favorite_categories_tap_the_explore_dropd",
+   "value": "上部の「さがす」をタップし、お気に入りカテゴリにアクセス。"
+  },
+  {
+   "name": "To_learn_how_Kickstarter_encourages_sustainable_practices",
+   "value": "して、Kickstarter がどのようにして持続可能なプロジェクトを促進しているか、その様子をチェックしてみてください。"
+  },
+  {
+   "name": "To_read_this_project_update_you_must_be_a_backer",
+   "value": "このアップデートはバッカー専用です。 続行するにはログインまたはサインアップしてください。"
+  },
+  {
+   "name": "To_see_all_rewards_view_your_project",
+   "value": "すべてのリワードを確認するには、プロジェクトをご覧ください。"
+  },
+  {
+   "name": "Toggle_saving_this_project",
+   "value": "プロジェクトを保存"
+  },
+  {
+   "name": "Top_pledge_sources",
+   "value": "プレッジソースのトップ"
+  },
+  {
+   "name": "Top_ten_pledge_sources",
+   "value": "プレッジソースのトップ10"
+  },
+  {
+   "name": "Top_ten_rewards",
+   "value": "リワードのトップ10"
+  },
+  {
+   "name": "Total",
+   "value": "合計"
+  },
+  {
+   "name": "Total_amount",
+   "value": "合計金額"
+  },
+  {
+   "name": "Total_amount_backers_have_pledged_to_projects",
+   "value": "バッカーの皆さまがプロジェクトにプレッジした合計金額 (米ドル)。"
+  },
+  {
+   "name": "Total_amount_billion_plus",
+   "value": "%{total_amount},000,000,000 以上"
+  },
+  {
+   "name": "Total_pledged",
+   "value": "プレッジ総計"
+  },
+  {
+   "name": "Total_plus",
+   "value": "%{total}以上"
+  },
+  {
+   "name": "Track_shipment",
+   "value": "配送状況を追跡"
+  },
+  {
+   "name": "Track_your_backings",
+   "value": "支援したプロジェクトを追跡"
+  },
+  {
+   "name": "Tracking_number",
+   "value": "追跡番号：%{number}"
+  },
+  {
+   "name": "Trending",
+   "value": "急上昇"
+  },
+  {
+   "name": "Try_adjusting_the_filters",
+   "value": "フィルターを調整してみてください"
+  },
+  {
+   "name": "Try_rephrasing_your_search",
+   "value": "検索キーワードを変更してみてください"
+  },
+  {
+   "name": "Try_rephrasing_your_search_or_adjusting_the_filters",
+   "value": "検索キーワードを変更するか、フィルターを調整してみてください"
+  },
+  {
+   "name": "Twice_a_day_summary",
+   "value": "1日2回の概要"
+  },
+  {
+   "name": "Unable_to_request",
+   "value": "データをリクエストできません。"
+  },
+  {
+   "name": "Unfollow_friend_name",
+   "value": "%{friend_name} のフォロー解除"
+  },
+  {
+   "name": "Unfollows_friend_name",
+   "value": "%{friend_name} のフォロー解除"
+  },
+  {
+   "name": "Unsaved",
+   "value": "未保存"
+  },
+  {
+   "name": "Unsaves_project",
+   "value": "保存されていないプロジェクト。"
+  },
+  {
+   "name": "Unsubscribe",
+   "value": "購読キャンセル済み"
+  },
+  {
+   "name": "Unsubscribes_from_upcoming_lives_streams",
+   "value": "ライブ配信の購読を停止"
+  },
+  {
+   "name": "Unsuccessful_and_canceled_backings",
+   "value": "資金調達が成功せずキャンセルされた支援"
+  },
+  {
+   "name": "Unsuccessfully_Funded",
+   "value": "資金調達失敗"
+  },
+  {
+   "name": "Unsupported_card_type",
+   "value": "残念ながらこのタイプのカードには対応しておりません。別のカードにてもう一度お試しください。"
+  },
+  {
+   "name": "Upcoming_live_stream",
+   "value": "ライブ配信が開始します"
+  },
+  {
+   "name": "Upcoming_live_streams",
+   "value": "ライブ配信が開始します"
+  },
+  {
+   "name": "Upcoming_with_creator_name",
+   "value": "<br/><b>%{creator_name}</b>が近日配信"
+  },
+  {
+   "name": "Update_pledge",
+   "value": "プレッジを更新する"
+  },
+  {
+   "name": "Use_of_ai",
+   "value": "AI の使用"
+  },
+  {
+   "name": "Use_personalization",
+   "value": "パーソナライズ機能を使う"
+  },
+  {
+   "name": "Use_the_hashtag_hashtag_backeditbecause_to_share_what_projec",
+   "value": "ハッシュタグ #backeditbecause を使って、あなたがサポートするプロジェクトをシェアし、そのプロジェクトがなぜあなたにとって重要なのか、その理由を伝えましょう。 "
+  },
+  {
+   "name": "Use_this_to_keep_track_of_which_rewards_youve_received",
+   "value": "受け取ったリワードを確認するにはこちらをご利用ください。"
+  },
+  {
+   "name": "Verification_email_sent",
+   "value": "認証メールを送信しました。メール内のリンクをクリックすればメールアドレスが認証済みとなります。"
+  },
+  {
+   "name": "Verify_your_email_address",
+   "value": "メールアドレスを認証してください"
+  },
+  {
+   "name": "Video_disabled_until_the_internet_connection_improves",
+   "value": "インターネット通信状態が向上するまでビデオはご利用いいただけません。"
+  },
+  {
+   "name": "View",
+   "value": "みる"
+  },
+  {
+   "name": "View_and_manage_your_backings_from_our_new_backings_dashboar",
+   "value": "新しい「支援」ダッシュボードから、支援内容を確認し管理できます！ベータ版の進展に伴い、さらに多くの機能が追加される予定です。"
+  },
+  {
+   "name": "View_dashboard",
+   "value": "ダッシュボードを表示"
+  },
+  {
+   "name": "View_more_replies",
+   "value": "他の返信を表示"
+  },
+  {
+   "name": "View_profile",
+   "value": "プロフィールを表示"
+  },
+  {
+   "name": "View_progress",
+   "value": "進捗状況を表示"
+  },
+  {
+   "name": "View_project",
+   "value": "プロジェクトを見る"
+  },
+  {
+   "name": "View_replies",
+   "value": "返信を表示"
+  },
+  {
+   "name": "View_rewards",
+   "value": "リワードを見る"
+  },
+  {
+   "name": "View_the_rewards",
+   "value": "リワードを表示"
+  },
+  {
+   "name": "View_your_pledge",
+   "value": "プレッジをみる"
+  },
+  {
+   "name": "View_your_reward",
+   "value": "リワードをみる"
+  },
+  {
+   "name": "View_your_rewards",
+   "value": "リワードを見る"
+  },
+  {
+   "name": "Visit_our_Environmental_Resources_Center",
+   "value": "Kickstarter の環境リソースセンターにアクセス"
+  },
+  {
+   "name": "Visit_our_Environmental_Resources_Center_Alternative",
+   "value": "<a href=\"%{environment_link}\">Kickstarter の環境リソースセンターにアクセス</a>"
+  },
+  {
+   "name": "Watch_live",
+   "value": "ライブをみる"
+  },
+  {
+   "name": "We_are_unable_to_authenticate_your_payment_method_please_pul",
+   "value": "お支払い方法を認証できませんでした。プルダウンしてページを更新し、別のお支払い方法をお選びください。"
+  },
+  {
+   "name": "We_can_no_longer_log_you_in_through_Facebook",
+   "value": "Facebook を介したログインはできなくなりました。Kickstarter のパスワードを使ってログインするか、Facebook のメールアドレスを使って新しいパスワードを設定してください。"
+  },
+  {
+   "name": "We_cant_process_this_pledge_because_of_a_problem_with_the_ba",
+   "value": "バッカーのお支払い方法で問題があったためこのプレッジを処理することができません。"
+  },
+  {
+   "name": "We_cant_process_your_Pledge_Over_Time_payment",
+   "value": "分割プレッジのお支払いを処理できませんでした。ウェブブラウザから<a href=\"%{view_your_pledge_link}\">プレッジを確認</a>し、ログインしてお支払い方法を修正してください。"
+  },
+  {
+   "name": "We_cant_process_your_pledge",
+   "value": "プレッジを処理することができません。"
+  },
+  {
+   "name": "We_cant_process_your_pledge_Please_update_your_payment_metho",
+   "value": "プレッジを処理できません。お支払い方法を更新してください。"
+  },
+  {
+   "name": "We_cant_process_your_pledge_for",
+   "value": "以下のプレッジを処理することが出来ません:"
+  },
+  {
+   "name": "We_cant_process_your_pledge_visit_the_project_alerts_dashboa",
+   "value": "プレッジを処理できません。プロジェクト通知のダッシュボードにアクセスしてカードを認証してください。"
+  },
+  {
+   "name": "We_collected_the_backers_pledge_for_this_project",
+   "value": "このプロジェクトへのこのバッカーからのプレッジを請求しました。"
+  },
+  {
+   "name": "We_collected_your_pledge_for_this_project",
+   "value": "このプロジェクトへのあなたのプレッジを請求しました。"
+  },
+  {
+   "name": "We_couldnt_find_anything_for_search_term",
+   "value": "「%{search_term}」に一致するものがありませんでした。"
+  },
+  {
+   "name": "We_couldnt_process_your_pledge",
+   "value": "プレッジを処理できませんでした。"
+  },
+  {
+   "name": "We_dont_allow_cancelations_that_will_cause_a_project_to_fall",
+   "value": "キャンペーンの最後の24時間において、プレッジを取り消すことよってプロジェクトがファンディングゴールに到達できなくなる場合においては、そのようなプレッジの取り消しは許可されません。"
+  },
+  {
+   "name": "We_re_processing_this_pledge_pull_to_refresh",
+   "value": "このプレッジを処理中です。リフレッシュするにはプルしてください。"
+  },
+  {
+   "name": "We_re_processing_your_pledge_pull_to_refresh",
+   "value": "プレッジを処理中です。リフレッシュするにはプルしてください。"
+  },
+  {
+   "name": "We_re_simplifying_our_login_process_To_log_in",
+   "value": "Kickstarter ではログインの手続きが簡素化されます。Kickstarter アカウントにアクセスするには、Facebook アカウントに登録されているメールアドレスを入力してください。パスワードを設定するためのリンクをお送りします。"
+  },
+  {
+   "name": "We_think_youll_like_these_too",
+   "value": "その他おすすめプロジェクト"
+  },
+  {
+   "name": "We_use_personal_data_to_provide_a_good_experience_on_Kicksta",
+   "value": "Kickstarter ではより良いユーザー体験を提供し気に入っていただけそうなプロジェクトにおつなげするために個人データを使用しています。"
+  },
+  {
+   "name": "We_use_your_activity_internally_to_make_recommendations_for_",
+   "value": "あなたのアクティビティをもとにおすすめの提供を行っています。オプトアウトするにはおすすめ機能をオフにしてください。"
+  },
+  {
+   "name": "We_ve_been_unable_to_send_email",
+   "value": "このアドレスにメールを送信できませんでした。メールアドレスが正確に入力されていることをご確認ください。"
+  },
+  {
+   "name": "We_were_unable_to_connect_to_the_live_stream_chat",
+   "value": "ライブ配信への接続に失敗。"
+  },
+  {
+   "name": "We_were_unable_to_load_the_shipping_destinations",
+   "value": "配送先の読込に失敗。\n再度お試しください。"
+  },
+  {
+   "name": "We_will_be_discontinuing_the_ability_to_log_in_via_FB",
+   "value": "Facebook 経由でのログイン機能の提供がまもなく終了します。メールアドレス %{email} を使ってアカウントにログインするには、6 文字以上のパスワードを設定してください。"
+  },
+  {
+   "name": "We_will_email_you",
+   "value": "あなたが一番乗りでバッカーになれるよう、このプロジェクトがローンチした際にはメールでお知らせします。"
+  },
+  {
+   "name": "We_wont_share_this_with_the_creator",
+   "value": "これはクリエイターには共有されません。"
+  },
+  {
+   "name": "Websites",
+   "value": "ウェブサイト"
+  },
+  {
+   "name": "Welcome_to_our_library_Peruse_the_stacks_with_us",
+   "value": "Kickstarter ライブラリーへようこそ。色んなストーリーを一緒に読み漁ろう！"
+  },
+  {
+   "name": "Well_ask_you_to_sign_back_into_the_Kickstarter_app_once_youv",
+   "value": "パスワードを変更したら、Kickstarter アプリにもう一度サインインし直すように促されます。"
+  },
+  {
+   "name": "Well_help_you_find_a_project_to_back",
+   "value": "ぜひあなたがバックしたいと思えるプロジェクトを見つけましょう。"
+  },
+  {
+   "name": "Well_import_your_name_and_profile_photo_and_access_your_frie",
+   "value": "Kickstarter はあなたの名前とプロフィール写真をインポートし、友達リストにアクセスできるようになります。Kickstarter があなたの許可なしに Facebook に投稿することは決してありません。"
+  },
+  {
+   "name": "Well_remind_you_forty_eight_hours_before_this_project_ends",
+   "value": "終了48時間前に通知が届きます。保存アイテムをみるにはプロフィールをご覧ください。"
+  },
+  {
+   "name": "What_parts_of_your_project_will_use_AI_generated_content",
+   "value": "プロジェクトのどの部分で AI 生成のコンテンツを使用しますか？できるだけ詳しく説明してください。"
+  },
+  {
+   "name": "Whatsapp",
+   "value": "Whatsapp"
+  },
+  {
+   "name": "When_following_is_on_you_can_follow_the_acticity_of_others",
+   "value": "フォローがオンになっていると、他の人のアクティビティをフォローすることができ、また、他の人もあなたのアクティビティをフォローすることができます。このようなデータを永久に削除するためにはフォローをオフにしてください。"
+  },
+  {
+   "name": "When_projects_youve_backed_have_successfully_funded_youll_se",
+   "value": "バックしたプロジェクトのファンディングが成功すると、こちらに表示されます。"
+  },
+  {
+   "name": "When_projects_youve_backed_need_your_attention_youll_see_the",
+   "value": "バックしたプロジェクトに関してお知らせやアラートがある場合はこちらに表示されます。"
+  },
+  {
+   "name": "When_you_save_a_project_we_ll_send_you_a_reminder",
+   "value": "プロジェクトを保存し、終了の48時間前にリマインドする。"
+  },
+  {
+   "name": "When_youve_backed_a_project_itll_show_up_here",
+   "value": "プロジェクトをバック(支援)するとここに表示されます。"
+  },
+  {
+   "name": "Which_categories_interest_you",
+   "value": "興味のあるカテゴリーは？"
+  },
+  {
+   "name": "Working_on_it",
+   "value": "Working on it"
+  },
+  {
+   "name": "Write_a_bio",
+   "value": "簡単な自己紹介を書いてください。ほんの１～２文で構いません。"
+  },
+  {
+   "name": "Write_a_comment",
+   "value": "コメントを残す..."
+  },
+  {
+   "name": "X",
+   "value": "X"
+  },
+  {
+   "name": "Yes",
+   "value": "はい"
+  },
+  {
+   "name": "Yes_cancel_it",
+   "value": "はい、取り消します"
+  },
+  {
+   "name": "Yes_cancel_my_pledge",
+   "value": "はい、プレッジをキャンセルします"
+  },
+  {
+   "name": "Yes_change_currency",
+   "value": "はい、通貨を変更します"
+  },
+  {
+   "name": "Yes_continue",
+   "value": "はい、続行します"
+  },
+  {
+   "name": "Yes_remove",
+   "value": "はい、削除します"
+  },
+  {
+   "name": "Yes_turn_off",
+   "value": "はい、オフにします"
+  },
+  {
+   "name": "You",
+   "value": "あなた"
+  },
+  {
+   "name": "You_Launched",
+   "value": "発表されました！"
+  },
+  {
+   "name": "You_backed",
+   "value": "あなたがバックしたプロジェクト"
+  },
+  {
+   "name": "You_backed_this_project",
+   "value": "バック済"
+  },
+  {
+   "name": "You_canceled_this_project_so_the_backers_payment_method_was_",
+   "value": "このプロジェクトはあなたによってキャンセルされたため、お支払い方法への請求は行われませんでした。"
+  },
+  {
+   "name": "You_canceled_your_pledge_for_this_project",
+   "value": "このプロジェクトのプレッジはキャンセルされました。"
+  },
+  {
+   "name": "You_cant_use_this_credit_card_to_back_a_project_from_project",
+   "value": "%{project_country} のプロジェクトをバックするのにこのクレジットカードを利用することはできません。"
+  },
+  {
+   "name": "You_have_selected_pledge_over_time",
+   "value": "分割プレッジを選択しました。プロジェクトがファンディングゴールに達すると、%{date} に最初のお支払い額 %{amount} が請求されます。"
+  },
+  {
+   "name": "You_have_successfully_backed_project_html",
+   "value": "<b>%{project_name}</b>へのバックが完了しました。このプロジェクトは、成功に一歩近づきました！ありがとうございます。"
+  },
+  {
+   "name": "You_have_successfully_pledged_to_project_post_campaign_html",
+   "value": "<p><b>%{project_name}</b>にプレッジしました。これに伴い、<b>%{pledge_total}</b>のプレッジが収集されました。</p>\n<p>リワード配送の準備が整い次第、%{user_email} 宛てに確認メールが届き、配送料と税金の最終確認とお支払いを行うことができます。</p>\n<p>あなたのプレッジのおかげで、このプロジェクトが実現へと一歩近づきました。ありがとうございます。ぜひこのプロジェクトを沢山の人に知ってもらいましょう！</p>"
+  },
+  {
+   "name": "You_have_successfully_pledged_to_project_post_campaign_html_",
+   "value": "あなたの <b>%{pledge_total}</b> のプレッジがこのプロジェクトの実現をサポートします。詳しくはメールをご確認ください。"
+  },
+  {
+   "name": "You_launched_this_project_on_launch_date",
+   "value": "%{launch_date} にこのプロジェクトをローンチしました。クリエイター向けツールにアクセスするには、Kickstarter ウェブサイトにアクセスしてください！"
+  },
+  {
+   "name": "You_need_to_pledge_at_least_reward_minimum_for_this_reward",
+   "value": "このリワードには、最低%{reward_minimum}のプレッジが必要です。"
+  },
+  {
+   "name": "You_pledged_on_date",
+   "value": "%{pledge_date} に<b>プレッジ</b>"
+  },
+  {
+   "name": "You_pledged_without_a_reward",
+   "value": "リワードなしでプレッジしました"
+  },
+  {
+   "name": "You_saved_this_project",
+   "value": "保存済みです"
+  },
+  {
+   "name": "You_will_be_charged_for_your_pledge_over_four_payments_colla",
+   "value": "プレッジの請求が4回に分けて行われます。追加の手数料はかかりません。"
+  },
+  {
+   "name": "You_will_be_charged_for_your_pledge_over_four_payments_expan",
+   "value": "最初の請求はプロジェクトが成功に終わってから24時間後に行われます。その後は全額が支払われるまで、2週間おきに請求が行われます。このオプションを選択すると、その後はプレッジを編集することはできなくなります。"
+  },
+  {
+   "name": "You_will_lose_the_comment_if_you_leave_this_page",
+   "value": "このページから移動するとコメントは破棄されます。"
+  },
+  {
+   "name": "You_wont_be_charged_for_backing_a_project",
+   "value": "プロジェクトをバックした場合、プロジェクトがファンディングゴールに到達しない限り、課金されることはありません。"
+  },
+  {
+   "name": "Youll_be_the_first_to_receive_project_launch",
+   "value": "プロジェクトのローンチやクリエイターからの最新情報に関するメールがまっさきに届きます。"
+  },
+  {
+   "name": "Youll_receive_an_email_at_email_when_your_download_is_ready",
+   "value": "ダウンロードの準備が整い次第、%{email} にメールが届きます。"
+  },
+  {
+   "name": "Your_chat_message_wasnt_sent_successfully",
+   "value": "メッセージの送信に失敗。"
+  },
+  {
+   "name": "Your_comment_wasnt_posted",
+   "value": "コメントは投稿されませんでした"
+  },
+  {
+   "name": "Your_friends_havent_backed_any_projects_yet",
+   "value": "バックした友達はまだいませんが、今後こちらに表示されます。"
+  },
+  {
+   "name": "Your_message_has_been_sent",
+   "value": "メッセージが送信されました！"
+  },
+  {
+   "name": "Your_name_displayed",
+   "value": "あなたの名前はプロフィールに常に表示されます。"
+  },
+  {
+   "name": "Your_payment_method_was_successfully_charged",
+   "value": "支払方法の登録完了。"
+  },
+  {
+   "name": "Your_payment_method_will_be_charged",
+   "value": "お支払い方法にはプレッジ後<b>すぐに請求が行われます</b>。プレッジを<b>キャンセルまたは変更することはできません</b>。"
+  },
+  {
+   "name": "Your_payment_method_will_be_charged_immediately",
+   "value": "お支払い方法にはプレッジ時にただちに請求が行われ、その確認メールが %{user_email} 宛てに送られます。プレッジをキャンセルまたは変更することはできません。"
+  },
+  {
+   "name": "Your_pledge",
+   "value": "プレッジ"
+  },
+  {
+   "name": "Your_pledge_amount",
+   "value": "プレッジ額："
+  },
+  {
+   "name": "Your_pledge_details",
+   "value": "プレッジの詳細"
+  },
+  {
+   "name": "Your_pledge_was_canceled_or_the_creator_canceled",
+   "value": "プレッジが取消されたか、クリエイターが締切前にプロジェクトを取消しました。"
+  },
+  {
+   "name": "Your_pledge_was_dropped",
+   "value": "プレッジの取消済。"
+  },
+  {
+   "name": "Your_pledge_was_dropped_because_of_payment_errors",
+   "value": "支払関連のエラーにより、あなたのプレッジは取り消されました。"
+  },
+  {
+   "name": "Your_project_didnt_reach_its_funding_goal_so_the_backers_pay",
+   "value": "あなたのプロジェクトはファンディングゴールに到達しなかったため、お支払い方法への請求は行われませんでした。"
+  },
+  {
+   "name": "Your_reward",
+   "value": "リワード"
+  },
+  {
+   "name": "Your_reward_estimated_for_delivery_in_date",
+   "value": "<b>リワード</b>の配送予定日は%{delivery_date}"
+  },
+  {
+   "name": "Your_reward_has_shipped",
+   "value": "リワードが発送されました！"
+  },
+  {
+   "name": "Your_selection",
+   "value": "選択内容"
+  },
+  {
+   "name": "Your_shipping_destination",
+   "value": "配送地域"
+  },
+  {
+   "name": "Your_shipping_location",
+   "value": "配送地域"
+  },
+  {
+   "name": "Youre_a_backer",
+   "value": "バッカーになりました！"
+  },
+  {
+   "name": "Youre_a_backer_no_punctuation",
+   "value": "バック中"
+  },
+  {
+   "name": "Youre_all_caught_up",
+   "value": "アラートは以上です！"
+  },
+  {
+   "name": "Youre_all_set",
+   "value": "完了です"
+  },
+  {
+   "name": "Youre_connected_via_Facebook_email_Create_a_password_for_thi",
+   "value": "Facebook (%{email}) を通して接続されています。Kickstarter の認識情報を編集するには、このアカウント用にパスワードを作成してください。"
+  },
+  {
+   "name": "Youre_offline",
+   "value": "現在オフライン中です。デバイスが再接続し次第、アプリをリフレッシュしてください。"
+  },
+  {
+   "name": "Youve_been_authenticated_successfully_pull_to_refresh",
+   "value": "認証が成功しました！画面をプルダウンして更新してください。"
+  },
+  {
+   "name": "Youve_canceled_your_pledge",
+   "value": "プレッジをキャンセルしました。"
+  },
+  {
+   "name": "Youve_canceled_your_pledge_of_pledge_amount_for_project_name",
+   "value": "<b>%{project_name}</b> への <b>%{pledge_amount}</b> のプレッジを取り消しました。"
+  },
+  {
+   "name": "Youve_pledged_to_support_this_project",
+   "value": "このプレッジ済のプロジェクトは、現在もファンド中"
+  },
+  {
+   "name": "Youve_successfully_updated_your_pledge_to_amount_for_project",
+   "value": "%{project_name} へのプレッジを %{amount} に更新しました。プロジェクトがファンディングゴールに達成した場合には、%{project_deadline} 付けでご登録いただいたクレジットカードに請求されます。"
+  },
+  {
+   "name": "Zip_code",
+   "value": "郵便番号"
+  },
+  {
+   "name": "accessibility_dashboard_buttons_activity",
+   "value": "アクティビティ"
+  },
+  {
+   "name": "accessibility_dashboard_buttons_activity_hint",
+   "value": "アクティビティをみる"
+  },
+  {
+   "name": "accessibility_dashboard_buttons_messages",
+   "value": "メッセージ"
+  },
+  {
+   "name": "accessibility_dashboard_buttons_messages_hint",
+   "value": "メッセージを開く"
+  },
+  {
+   "name": "accessibility_dashboard_buttons_post_update_hint",
+   "value": "編集する"
+  },
+  {
+   "name": "accessibility_discovery_buttons_activity",
+   "value": "アクティビティ"
+  },
+  {
+   "name": "accessibility_discovery_buttons_close",
+   "value": "閉じる"
+  },
+  {
+   "name": "accessibility_discovery_buttons_creator_dashboard",
+   "value": "クリエイターダッシュボード"
+  },
+  {
+   "name": "accessibility_discovery_buttons_discovery",
+   "value": "さがす"
+  },
+  {
+   "name": "accessibility_discovery_buttons_discovery_hint_opens_project",
+   "value": "リストを表示"
+  },
+  {
+   "name": "accessibility_discovery_buttons_log_in",
+   "value": "ログイン"
+  },
+  {
+   "name": "accessibility_discovery_buttons_search",
+   "value": "検索"
+  },
+  {
+   "name": "accessibility_discovery_buttons_user_profile",
+   "value": "プロフィール"
+  },
+  {
+   "name": "accessibility_payment_types_apple_pay",
+   "value": "Apple Pay"
+  },
+  {
+   "name": "accessibility_payment_types_bank_account",
+   "value": "銀行口座"
+  },
+  {
+   "name": "accessibility_payment_types_google_pay",
+   "value": "Google Pay"
+  },
+  {
+   "name": "accessibility_projects_buttons_close",
+   "value": "閉じる"
+  },
+  {
+   "name": "accessibility_projects_buttons_close_video_player",
+   "value": "閉じる"
+  },
+  {
+   "name": "accessibility_projects_buttons_pause_video",
+   "value": "一時停止"
+  },
+  {
+   "name": "accessibility_projects_buttons_play_video",
+   "value": "再生"
+  },
+  {
+   "name": "accessibility_projects_buttons_star",
+   "value": "お気に入り"
+  },
+  {
+   "name": "accessibility_projects_buttons_star_hint_favorites_this_proj",
+   "value": "このプロジェクトをお気に入り"
+  },
+  {
+   "name": "accessibility_projects_buttons_star_hint_reminds_you",
+   "value": "プロジェクトが終了する48時間前に知らせる"
+  },
+  {
+   "name": "activities_badge_value_plus",
+   "value": "%{activities_badge_value}+"
+  },
+  {
+   "name": "activity_by_creator",
+   "value": "by %{creator_name}"
+  },
+  {
+   "name": "activity_creator_actions_user_name_adjusted_their_pledge",
+   "value": "%{user_name} はプレッジを変更済："
+  },
+  {
+   "name": "activity_creator_actions_user_name_canceled_their_pledge",
+   "value": "%{user_name} がプレッジをキャンセル："
+  },
+  {
+   "name": "activity_creator_actions_user_name_changed_their_reward",
+   "value": "%{user_name} がプレッジの変更をしました："
+  },
+  {
+   "name": "activity_creator_actions_user_name_commented_on_update_numbe",
+   "value": "%{user_name} がアップデート＃%{update_number} にコメントしました："
+  },
+  {
+   "name": "activity_creator_actions_user_name_commented_on_your_project",
+   "value": "%{user_name} があなたのプロジェクトにコメントしました："
+  },
+  {
+   "name": "activity_creator_actions_user_name_pledged",
+   "value": "%{user_name} のプレッジ："
+  },
+  {
+   "name": "activity_creator_actions_user_name_posted_update_number",
+   "value": "%{user_name} がアップデート＃%{update_number} を投稿しました："
+  },
+  {
+   "name": "activity_creator_actions_you_adjusted_your_pledge",
+   "value": "プレッジを変更しました："
+  },
+  {
+   "name": "activity_creator_actions_you_canceled_your_pledge",
+   "value": "プレッジをキャンセルしました："
+  },
+  {
+   "name": "activity_creator_actions_you_changed_your_reward",
+   "value": "リワードを変更："
+  },
+  {
+   "name": "activity_creator_actions_you_commented_on_update_number",
+   "value": "＃%{update_number} にコメント済み："
+  },
+  {
+   "name": "activity_creator_actions_you_commented_on_update_number_pron",
+   "value": "あなた"
+  },
+  {
+   "name": "activity_creator_actions_you_commented_on_your_project",
+   "value": "プロジェクトにコメントしました："
+  },
+  {
+   "name": "activity_creator_actions_you_commented_on_your_project_prono",
+   "value": "あなたは"
+  },
+  {
+   "name": "activity_creator_actions_you_pledged",
+   "value": "プレッジ："
+  },
+  {
+   "name": "activity_creator_actions_you_posted_update_number",
+   "value": "アップデート＃%{update_number} ："
+  },
+  {
+   "name": "activity_creator_actions_you_posted_update_number_pronoun",
+   "value": "あなた"
+  },
+  {
+   "name": "activity_creator_buttons_backing_info",
+   "value": "バック（支援）情報"
+  },
+  {
+   "name": "activity_creator_buttons_comment",
+   "value": "コメント"
+  },
+  {
+   "name": "activity_creator_buttons_send_message",
+   "value": "メッセージを送る"
+  },
+  {
+   "name": "activity_creator_error_could_not_load_activity",
+   "value": "アクティビティの読込失敗"
+  },
+  {
+   "name": "activity_creator_navigation_header_activity",
+   "value": "アクティビティ"
+  },
+  {
+   "name": "activity_creator_reward",
+   "value": "リワード"
+  },
+  {
+   "name": "activity_creator_you",
+   "value": "あなた"
+  },
+  {
+   "name": "activity_empty_state_logged_in_button",
+   "value": "プロジェクトを探す"
+  },
+  {
+   "name": "activity_empty_state_logged_in_message",
+   "value": "バックしたり友人をフォローした際は、ここに表示されます。"
+  },
+  {
+   "name": "activity_empty_state_logged_in_title",
+   "value": "アクティビティ無"
+  },
+  {
+   "name": "activity_empty_state_logged_out_button",
+   "value": "プロジェクトを探す"
+  },
+  {
+   "name": "activity_empty_state_logged_out_message",
+   "value": "バックしたり友人をフォローした際、こちらに表示されます。"
+  },
+  {
+   "name": "activity_empty_state_logged_out_title",
+   "value": "アクティビティ無"
+  },
+  {
+   "name": "activity_follow_back",
+   "value": "フォローバックしますか？"
+  },
+  {
+   "name": "activity_followers",
+   "value": "%{number_of_followers} 人のフォロワー"
+  },
+  {
+   "name": "activity_friend_backed_art_project",
+   "value": "%{friend_name} はアートプロジェクトにバック。"
+  },
+  {
+   "name": "activity_friend_backed_comics_project",
+   "value": "%{friend_name} がコミックプロジェクトにバック"
+  },
+  {
+   "name": "activity_friend_backed_crafts_project",
+   "value": "%{friend_name} がクラフトプロジェクトにバック"
+  },
+  {
+   "name": "activity_friend_backed_dance_project",
+   "value": "%{friend_name} がダンスプロジェクトにバック"
+  },
+  {
+   "name": "activity_friend_backed_design_project",
+   "value": "%{friend_name} さんがデザインプロジェクトにバック"
+  },
+  {
+   "name": "activity_friend_backed_fashion_project",
+   "value": "%{friend_name} がファッションプロジェクトにバック"
+  },
+  {
+   "name": "activity_friend_backed_film_project",
+   "value": "%{friend_name} はフィルム＆ビデオプロジェクトにバック"
+  },
+  {
+   "name": "activity_friend_backed_food_project",
+   "value": "%{friend_name} がフードプロジェクトにバック"
+  },
+  {
+   "name": "activity_friend_backed_games_project",
+   "value": "%{friend_name} がゲームプロジェクトにバック"
+  },
+  {
+   "name": "activity_friend_backed_journalism_project",
+   "value": "%{friend_name} がジャーナリズムプロジェクトにバック"
+  },
+  {
+   "name": "activity_friend_backed_music_project",
+   "value": "%{friend_name} がミュージックプロジェクトにバック"
+  },
+  {
+   "name": "activity_friend_backed_photography_project",
+   "value": "%{friend_name} がフォトグラフィープロジェクトにバック"
+  },
+  {
+   "name": "activity_friend_backed_project_name_by_creator_name",
+   "value": "<b>%{friend_name}</b> は%{project_name} by %{creator_name} をバック中"
+  },
+  {
+   "name": "activity_friend_backed_publishing_project",
+   "value": "%{friend_name} が出版プロジェクトをバックしました"
+  },
+  {
+   "name": "activity_friend_backed_tech_project",
+   "value": "%{friend_name} がテクノロジープロジェクトにバック"
+  },
+  {
+   "name": "activity_friend_backed_theater_project",
+   "value": "%{friend_name} さんがシアタープロジェクトにバック"
+  },
+  {
+   "name": "activity_friend_follow_buttons_follow",
+   "value": "フォロー"
+  },
+  {
+   "name": "activity_friend_follow_buttons_following",
+   "value": "フォロー中"
+  },
+  {
+   "name": "activity_friend_follow_is_following_you",
+   "value": "はあなたをフォロー中！"
+  },
+  {
+   "name": "activity_funding_canceled",
+   "value": "募集キャンセル"
+  },
+  {
+   "name": "activity_navigation_title_activity",
+   "value": "アクティビティ"
+  },
+  {
+   "name": "activity_posted_update_number_title",
+   "value": "アップデート投稿済＃%{update_number}：%{update_title}"
+  },
+  {
+   "name": "activity_project_name_by_creator_name",
+   "value": "%{project_name} by %{creator_name}"
+  },
+  {
+   "name": "activity_project_state_change_creator_launched_a_project",
+   "value": "%{creator_name} さんは%{project_name} を発表しました"
+  },
+  {
+   "name": "activity_project_state_change_funded",
+   "value": "達成"
+  },
+  {
+   "name": "activity_project_state_change_goal",
+   "value": "目標金額"
+  },
+  {
+   "name": "activity_project_state_change_launched",
+   "value": "発表済み"
+  },
+  {
+   "name": "activity_project_state_change_pledged_of_goal",
+   "value": "の達成額 (%{goal} 中)"
+  },
+  {
+   "name": "activity_project_state_change_project_was_cancelled_by_creat",
+   "value": "%{project_name} はクリエーターによりキャンセルされました。"
+  },
+  {
+   "name": "activity_project_state_change_project_was_not_successfully_f",
+   "value": "%{project_name} はファンドを達成できませんでした。"
+  },
+  {
+   "name": "activity_project_state_change_project_was_successfully_funde",
+   "value": "%{project_name} はファンドを達成しました"
+  },
+  {
+   "name": "activity_project_state_change_project_was_suspended",
+   "value": "%{project_name} は停止されました。"
+  },
+  {
+   "name": "activity_project_state_change_you_launched_a_project",
+   "value": "あなたは%{project_name} を発表しました"
+  },
+  {
+   "name": "activity_project_update_update_count",
+   "value": "アップデート #%{update_count}"
+  },
+  {
+   "name": "activity_project_update_update_count_backer_only",
+   "value": "#%{update_count} - バッカーのみ"
+  },
+  {
+   "name": "activity_project_was_not_successfully_funded",
+   "value": "ファンディング失敗"
+  },
+  {
+   "name": "activity_successfully_funded",
+   "value": "資金調達に成功"
+  },
+  {
+   "name": "activity_user_name_is_now_following_you",
+   "value": "%{user_name} はあなたをフォロー中！"
+  },
+  {
+   "name": "activity_user_name_launched_project",
+   "value": "%{user_name} がプロジェクトをローンチ！"
+  },
+  {
+   "name": "backer_modal_backer_number",
+   "value": "バッカーナンバー %{backer_number}"
+  },
+  {
+   "name": "backer_modal_domestic",
+   "value": "国内"
+  },
+  {
+   "name": "backer_modal_international",
+   "value": "全世界"
+  },
+  {
+   "name": "backer_modal_missing_location_name",
+   "value": "N/A"
+  },
+  {
+   "name": "backer_modal_not_available",
+   "value": "N/A"
+  },
+  {
+   "name": "backer_modal_pledge_amount_on_pledge_date",
+   "value": "%{pledge_date} に%{pledge_amount}"
+  },
+  {
+   "name": "backer_modal_pledged_title",
+   "value": "プレッジ"
+  },
+  {
+   "name": "backer_modal_reward_amount_reward_description",
+   "value": "%{reward_amount} - %{reward_description}"
+  },
+  {
+   "name": "backer_modal_reward_title",
+   "value": "リワード"
+  },
+  {
+   "name": "backer_modal_send_backer_message_button",
+   "value": "メッセージを送る"
+  },
+  {
+   "name": "backer_modal_send_creator_message_button",
+   "value": "クリエイターに連絡"
+  },
+  {
+   "name": "backer_modal_shipping_title",
+   "value": "配送"
+  },
+  {
+   "name": "backer_modal_status_backing_status",
+   "value": "ステータス：%{backing_status}"
+  },
+  {
+   "name": "backer_modal_view_messages",
+   "value": "メッセージをみる"
+  },
+  {
+   "name": "backing_info_estimated_delivery_date",
+   "value": "配達予定日%{delivery_date}"
+  },
+  {
+   "name": "backing_info_info_button",
+   "value": "バッカー情報"
+  },
+  {
+   "name": "backing_info_pledged_backing_amount",
+   "value": "プレッジ：%{backing_amount}"
+  },
+  {
+   "name": "category_name_saved",
+   "value": "%{category_name} を保存"
+  },
+  {
+   "name": "category_promo_explore_category",
+   "value": "%{category_name} をさがす"
+  },
+  {
+   "name": "category_promo_project_count_live_projects",
+   "value": "%{project_count} 件の公開中プロジェクト"
+  },
+  {
+   "name": "comments_count_comments_few",
+   "value": "%{comments_count} のコメント"
+  },
+  {
+   "name": "comments_count_comments_many",
+   "value": "%{comments_count} のコメント"
+  },
+  {
+   "name": "comments_count_comments_one",
+   "value": "%{comments_count} のコメント"
+  },
+  {
+   "name": "comments_count_comments_other",
+   "value": "%{comments_count} のコメント"
+  },
+  {
+   "name": "comments_count_comments_two",
+   "value": "%{comments_count} のコメント"
+  },
+  {
+   "name": "comments_count_comments_zero",
+   "value": "%{comments_count} のコメント"
+  },
+  {
+   "name": "creator_project_preview_subtitle_days_to_go_percent_funded",
+   "value": "%{days_to_go} 日で締切、%{percent_funded} 達成"
+  },
+  {
+   "name": "creator_project_preview_subtitle_funded_on_deadline",
+   "value": "%{deadline} に達成　"
+  },
+  {
+   "name": "creator_project_preview_subtitle_funding_canceled",
+   "value": "募集をキャンセル"
+  },
+  {
+   "name": "creator_project_preview_subtitle_funding_unsuccessful_on_dea",
+   "value": "%{deadline} までに失敗"
+  },
+  {
+   "name": "creator_project_preview_subtitle_project_suspended",
+   "value": "プロジェクト停止済み"
+  },
+  {
+   "name": "dashboard_accessibility_label_share_project",
+   "value": "プロジェクトをシェア"
+  },
+  {
+   "name": "dashboard_activity_backing_info",
+   "value": "バック情報"
+  },
+  {
+   "name": "dashboard_activity_no_reward_selected",
+   "value": "選択中のリワードはありません"
+  },
+  {
+   "name": "dashboard_activity_pledge_info",
+   "value": "プレッジ情報"
+  },
+  {
+   "name": "dashboard_activity_project_name_launched",
+   "value": "%{launch_date} に<b>%{project_name}</b> が<b>%{goal}</b> を目標として発表されました。"
+  },
+  {
+   "name": "dashboard_activity_project_name_was_canceled",
+   "value": "%{cancellation_date} に<b>%{project_name}</b> はキャンセルされました"
+  },
+  {
+   "name": "dashboard_activity_project_name_was_suspended",
+   "value": "%{suspension_date} に<b>%{project_name}</b> は停止されました"
+  },
+  {
+   "name": "dashboard_activity_project_name_was_unsuccessful",
+   "value": "%{unsuccessful_date} に<b>%{project_name}</b> は失敗しました"
+  },
+  {
+   "name": "dashboard_activity_reply",
+   "value": "返信"
+  },
+  {
+   "name": "dashboard_activity_reward_name",
+   "value": "<b>リワード</b>%{reward_name}"
+  },
+  {
+   "name": "dashboard_activity_send_message",
+   "value": "メッセージを送る"
+  },
+  {
+   "name": "dashboard_activity_successfully_raised_pledged",
+   "value": "%{deadline} までに<b>%{backers}</b>から<b>%{pledged}</b>のプレッジ達成"
+  },
+  {
+   "name": "dashboard_activity_update_number_posted_time_count_days_ago",
+   "value": "<b>アップデート%{space}#%{update_number} </b>%{time_count_days_ago} 投稿"
+  },
+  {
+   "name": "dashboard_activity_user_name_adjusted_their_pledge",
+   "value": "<b>%{user_name}</b> はプレッジの調整をしました"
+  },
+  {
+   "name": "dashboard_activity_user_name_canceled_their_pledge",
+   "value": "<b>%{user_name}</b> はプレッジのキャンセルをしました"
+  },
+  {
+   "name": "dashboard_activity_user_name_changed_their_reward",
+   "value": "<b>%{user_name}</b> はプレッジの変更をしました"
+  },
+  {
+   "name": "dashboard_activity_user_name_commented_on_update_number",
+   "value": "<b>%{user_name}</b>が<b>アップデート%{space}#%{update_number}</b>にコメントしました"
+  },
+  {
+   "name": "dashboard_activity_user_name_commented_on_your_project",
+   "value": "<b>%{user_name}</b> があなたのプロジェクトにコメントしました"
+  },
+  {
+   "name": "dashboard_activity_user_name_pledged",
+   "value": "<b>%{user_name}</b> がプレッジしました"
+  },
+  {
+   "name": "dashboard_activity_you_adjusted_your_pledge",
+   "value": "<b>あなたは</b>プレッジの調整をしました"
+  },
+  {
+   "name": "dashboard_activity_you_canceled_your_pledge",
+   "value": "<b>あなたは</b>プレッジのキャンセルをしました"
+  },
+  {
+   "name": "dashboard_activity_you_changed_your_reward",
+   "value": "<b>リワード</b>の変更をしました"
+  },
+  {
+   "name": "dashboard_activity_you_commented_on_update_number",
+   "value": "<b>アップデート%{space}#%{update_number}</b>にコメント済"
+  },
+  {
+   "name": "dashboard_activity_you_commented_on_your_project",
+   "value": "<b>あなた</b> が自身のプロジェクトにコメントしました"
+  },
+  {
+   "name": "dashboard_activity_you_pledged",
+   "value": "<b>あなたが</b>プレッジしました"
+  },
+  {
+   "name": "dashboard_buttons_activity",
+   "value": "アクティビティ"
+  },
+  {
+   "name": "dashboard_buttons_messages",
+   "value": "メッセージ"
+  },
+  {
+   "name": "dashboard_buttons_post_update",
+   "value": "アップデートを投稿"
+  },
+  {
+   "name": "dashboard_buttons_project",
+   "value": "プロジェクト"
+  },
+  {
+   "name": "dashboard_buttons_share",
+   "value": "シェア"
+  },
+  {
+   "name": "dashboard_creator_project_currently_live",
+   "value": "現在のライブ"
+  },
+  {
+   "name": "dashboard_creator_project_funded_on_deadline",
+   "value": "%{deadline} に達成"
+  },
+  {
+   "name": "dashboard_creator_project_funding_canceled",
+   "value": "キャンセル"
+  },
+  {
+   "name": "dashboard_creator_project_funding_suspended",
+   "value": "ファンディング停止済み"
+  },
+  {
+   "name": "dashboard_creator_project_funding_unsuccessful",
+   "value": "失敗"
+  },
+  {
+   "name": "dashboard_error_could_not_load_projects",
+   "value": "プロジェクトを読み込めません"
+  },
+  {
+   "name": "dashboard_graphs_funding_accessibility_live_stat_value_few",
+   "value": "%{goal} のゴール中%{pledged} 、%{backers_count} 人のバッカー、 %{time_left} 日に締切"
+  },
+  {
+   "name": "dashboard_graphs_funding_accessibility_live_stat_value_many",
+   "value": "%{goal} のゴール中%{pledged} 、%{backers_count} 人のバッカー、 %{time_left} 日に締切"
+  },
+  {
+   "name": "dashboard_graphs_funding_accessibility_live_stat_value_one",
+   "value": "%{goal} のゴール中%{pledged} 、1人のバッカー、 %{time_left} 日締切"
+  },
+  {
+   "name": "dashboard_graphs_funding_accessibility_live_stat_value_other",
+   "value": "%{goal} のゴール中%{pledged} 、%{backers_count} 人のバッカー、 %{time_left} 日に締切"
+  },
+  {
+   "name": "dashboard_graphs_funding_accessibility_live_stat_value_two",
+   "value": "%{goal} のゴール中%{pledged} 、3人のバッカー、 %{time_left} 日に締切"
+  },
+  {
+   "name": "dashboard_graphs_funding_accessibility_live_stat_value_zero",
+   "value": "%{goal} のゴール中%{pledged} 、0人のバッカー、 %{time_left} 日に締切"
+  },
+  {
+   "name": "dashboard_graphs_funding_accessibility_non_live_stat_value_f",
+   "value": "%{goal} のゴール中%{pledged} 、%{backers_count} 人のバッカー、 %{time_left} 日に締切"
+  },
+  {
+   "name": "dashboard_graphs_funding_accessibility_non_live_stat_value_m",
+   "value": "%{goal} のゴール中%{pledged} 、%{backers_count} 人のバッカー、 %{time_left} 日に締切"
+  },
+  {
+   "name": "dashboard_graphs_funding_accessibility_non_live_stat_value_o",
+   "value": "%{goal} のゴール中%{pledged} 、1人のバッカー、 %{time_left} 日締切"
+  },
+  {
+   "name": "dashboard_graphs_funding_accessibility_non_live_stat_value_o_2",
+   "value": "%{goal} のゴール中%{pledged} 、%{backers_count} 人のバッカー、 %{time_left} 日に締切"
+  },
+  {
+   "name": "dashboard_graphs_funding_accessibility_non_live_stat_value_t",
+   "value": "%{goal} のゴール中%{pledged} 、2人のバッカー、 %{time_left} 日に締切"
+  },
+  {
+   "name": "dashboard_graphs_funding_accessibility_non_live_stat_value_z",
+   "value": "%{goal} のゴール中%{pledged} 、0人のバッカー、 %{time_left} 日に締切"
+  },
+  {
+   "name": "dashboard_graphs_funding_backers",
+   "value": "バッカー"
+  },
+  {
+   "name": "dashboard_graphs_funding_goal",
+   "value": "目標"
+  },
+  {
+   "name": "dashboard_graphs_funding_one_hundred_percent",
+   "value": "100%"
+  },
+  {
+   "name": "dashboard_graphs_funding_pledged",
+   "value": "プレッジ"
+  },
+  {
+   "name": "dashboard_graphs_funding_title",
+   "value": "動向"
+  },
+  {
+   "name": "dashboard_graphs_funding_title_funding_progress",
+   "value": "ファンディングの進捗"
+  },
+  {
+   "name": "dashboard_graphs_funding_today",
+   "value": "今日"
+  },
+  {
+   "name": "dashboard_graphs_funding_total",
+   "value": "合計"
+  },
+  {
+   "name": "dashboard_graphs_funding_yesterday",
+   "value": "昨日"
+  },
+  {
+   "name": "dashboard_graphs_referrers_average_pledge_amount",
+   "value": "平均プレッジ額"
+  },
+  {
+   "name": "dashboard_graphs_referrers_backers",
+   "value": "バッカー"
+  },
+  {
+   "name": "dashboard_graphs_referrers_percent",
+   "value": "％"
+  },
+  {
+   "name": "dashboard_graphs_referrers_percent_external",
+   "value": "外部の%{percent_external}%人"
+  },
+  {
+   "name": "dashboard_graphs_referrers_percent_kickstarter",
+   "value": "%{percent_kickstarter}％はKickstarter"
+  },
+  {
+   "name": "dashboard_graphs_referrers_pledged",
+   "value": "プレッジされた金額"
+  },
+  {
+   "name": "dashboard_graphs_referrers_pledged_via_custom",
+   "value": "カスタム経由"
+  },
+  {
+   "name": "dashboard_graphs_referrers_pledged_via_external",
+   "value": "外部経由"
+  },
+  {
+   "name": "dashboard_graphs_referrers_pledged_via_kickstarter",
+   "value": "Kickstarterでプレッジされた金額"
+  },
+  {
+   "name": "dashboard_graphs_referrers_show_more",
+   "value": "参照元を表示"
+  },
+  {
+   "name": "dashboard_graphs_referrers_source",
+   "value": "ソース"
+  },
+  {
+   "name": "dashboard_graphs_referrers_title",
+   "value": "リファラー"
+  },
+  {
+   "name": "dashboard_graphs_referrers_title_referrers",
+   "value": "リファラー"
+  },
+  {
+   "name": "dashboard_graphs_referrers_view_more_referrer_stats",
+   "value": "リファラーログをもっとみる"
+  },
+  {
+   "name": "dashboard_graphs_rewards_backers",
+   "value": "バッカー"
+  },
+  {
+   "name": "dashboard_graphs_rewards_no_reward",
+   "value": "リワード無"
+  },
+  {
+   "name": "dashboard_graphs_rewards_percent",
+   "value": "パーセント"
+  },
+  {
+   "name": "dashboard_graphs_rewards_pledged",
+   "value": "プレッジ"
+  },
+  {
+   "name": "dashboard_graphs_rewards_see_all",
+   "value": "全てみる"
+  },
+  {
+   "name": "dashboard_graphs_rewards_title",
+   "value": "リワード"
+  },
+  {
+   "name": "dashboard_graphs_rewards_title_rewards",
+   "value": "リワード"
+  },
+  {
+   "name": "dashboard_graphs_rewards_top_rewards",
+   "value": "トップリワード"
+  },
+  {
+   "name": "dashboard_graphs_rewards_view_more_reward_stats",
+   "value": "詳細をみる"
+  },
+  {
+   "name": "dashboard_graphs_video_stats_external_start_count_off_site",
+   "value": "外部の%{external_start_count} 人"
+  },
+  {
+   "name": "dashboard_graphs_video_stats_internal_start_count_on_kicksta",
+   "value": "Kickstarterの%{internal_start_count} 人"
+  },
+  {
+   "name": "dashboard_graphs_video_stats_off_site",
+   "value": "オフサイト"
+  },
+  {
+   "name": "dashboard_graphs_video_stats_on_kickstarter",
+   "value": "kickstarter上"
+  },
+  {
+   "name": "dashboard_graphs_video_stats_percent_plays_completed",
+   "value": "%{percent_plays_completed}％完遂"
+  },
+  {
+   "name": "dashboard_graphs_video_stats_total_plays",
+   "value": "%{total_start_count} 人がプレイ"
+  },
+  {
+   "name": "dashboard_graphs_video_stats_total_plays_count_few",
+   "value": "<b>%{total_start_count}</b>人がプレイ"
+  },
+  {
+   "name": "dashboard_graphs_video_stats_total_plays_count_many",
+   "value": "<b>%{total_start_count}</b>人がプレイ"
+  },
+  {
+   "name": "dashboard_graphs_video_stats_total_plays_count_one",
+   "value": "<b>1</b>人がプレイ"
+  },
+  {
+   "name": "dashboard_graphs_video_stats_total_plays_count_other",
+   "value": "<b>%{total_start_count}</b>人がプレイ"
+  },
+  {
+   "name": "dashboard_graphs_video_stats_total_plays_count_two",
+   "value": "<b>2</b>人がプレイ"
+  },
+  {
+   "name": "dashboard_graphs_video_stats_total_plays_count_zero",
+   "value": "<b>O</b>人がプレイ"
+  },
+  {
+   "name": "dashboard_graphs_video_title",
+   "value": "ビデオ再生"
+  },
+  {
+   "name": "dashboard_graphs_video_title_video_plays",
+   "value": "ビデオ再生"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_actionsheets_image_",
+   "value": "キャンセル"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_actionsheets_image__2",
+   "value": "削除"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_actionsheets_image__3",
+   "value": "画像を削除"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_actionsheets_video_",
+   "value": "キャンセル"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_actionsheets_video__2",
+   "value": "削除"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_actionsheets_video__3",
+   "value": "ビデオを削除"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_alerts_image_are_yo",
+   "value": "本当に画像を削除しますか？"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_alerts_image_button",
+   "value": "キャンセル"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_alerts_image_button_2",
+   "value": "削除"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_alerts_image_remove",
+   "value": "画像の削除"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_buttons_add_attachm",
+   "value": "添付ファイルを追加"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_buttons_cancel",
+   "value": "キャンセル"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_buttons_choose_from",
+   "value": "カメラロールから選択"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachment_buttons_new_photo",
+   "value": "新しい写真"
+  },
+  {
+   "name": "dashboard_post_update_compose_attachments_button",
+   "value": "添付"
+  },
+  {
+   "name": "dashboard_post_update_compose_choose_media_button",
+   "value": "カメラロールから選択"
+  },
+  {
+   "name": "dashboard_post_update_compose_error_could_not_save_update",
+   "value": "更新失敗"
+  },
+  {
+   "name": "dashboard_post_update_compose_loading",
+   "value": "読み込み中..."
+  },
+  {
+   "name": "dashboard_post_update_compose_new_media_button",
+   "value": "写真/ビデオを撮る"
+  },
+  {
+   "name": "dashboard_post_update_compose_no_attachments_placeholder",
+   "value": "添付なし"
+  },
+  {
+   "name": "dashboard_post_update_compose_placeholder_title",
+   "value": "タイトル"
+  },
+  {
+   "name": "dashboard_post_update_compose_private_label",
+   "value": "バッカーのみ"
+  },
+  {
+   "name": "dashboard_post_update_compose_public_label",
+   "value": "公開"
+  },
+  {
+   "name": "dashboard_post_update_compose_update_number",
+   "value": "%{update_count} アップデート"
+  },
+  {
+   "name": "dashboard_post_update_preview_confirmation_alert_cancel_butt",
+   "value": "キャンセル"
+  },
+  {
+   "name": "dashboard_post_update_preview_confirmation_alert_confirm_but",
+   "value": "挑戦！"
+  },
+  {
+   "name": "dashboard_post_update_preview_confirmation_alert_error_somet",
+   "value": "問題が発生しました。"
+  },
+  {
+   "name": "dashboard_post_update_preview_confirmation_alert_this_will_n",
+   "value": "最新情報を%{backer_count} 人のバッカーに通知します。投稿しますか？"
+  },
+  {
+   "name": "dashboard_post_update_preview_confirmation_alert_this_will_n_2",
+   "value": "最新情報を%{backer_count} 人のバッカーに通知します。投稿しますか？"
+  },
+  {
+   "name": "dashboard_post_update_preview_confirmation_alert_this_will_n_3",
+   "value": "最新情報を1人のバッカーに通知します。投稿しますか？"
+  },
+  {
+   "name": "dashboard_post_update_preview_confirmation_alert_this_will_n_4",
+   "value": "最新情報を%{backer_count} 人のバッカーに通知します。投稿しますか？"
+  },
+  {
+   "name": "dashboard_post_update_preview_confirmation_alert_this_will_n_5",
+   "value": "最新情報を%{backer_count} 人のバッカーに通知します。投稿しますか？"
+  },
+  {
+   "name": "dashboard_post_update_preview_confirmation_alert_this_will_n_6",
+   "value": "最新情報を0人のバッカーに通知します。投稿しますか？"
+  },
+  {
+   "name": "dashboard_post_update_preview_confirmation_alert_title",
+   "value": "準備OK?"
+  },
+  {
+   "name": "dashboard_post_update_privacy_backers_only",
+   "value": "バッカーのみ"
+  },
+  {
+   "name": "dashboard_post_update_privacy_public",
+   "value": "公開"
+  },
+  {
+   "name": "dashboard_post_update_button_subtitle_last_updated_on_date",
+   "value": "最終更新：%{date}"
+  },
+  {
+   "name": "dashboard_post_update_button_subtitle_last_updated_on_date_r",
+   "value": "最終更新：%{date}（%{relative_date}）"
+  },
+  {
+   "name": "dashboard_post_update_button_subtitle_you_have_not_posted_an",
+   "value": "アップデート未投稿"
+  },
+  {
+   "name": "dashboard_switcher_accessibility_label_closes_list_of_projec",
+   "value": "リストを閉じる"
+  },
+  {
+   "name": "dashboard_switcher_accessibility_label_opens_list_of_project",
+   "value": "リストを開く"
+  },
+  {
+   "name": "dashboard_switcher_project_number",
+   "value": "プロジェクト #%{current_project_index}"
+  },
+  {
+   "name": "dashboard_tout_accessibility_hint_opens_project",
+   "value": "プロジェクトをみる"
+  },
+  {
+   "name": "dashboard_tout_backers",
+   "value": "バッカー"
+  },
+  {
+   "name": "dashboard_tout_pledged",
+   "value": "プレッジ"
+  },
+  {
+   "name": "dashboard_tout_remaining",
+   "value": "で締切"
+  },
+  {
+   "name": "dates_just_now",
+   "value": "今すぐ"
+  },
+  {
+   "name": "dates_right_now",
+   "value": "たった今"
+  },
+  {
+   "name": "dates_time_days_few",
+   "value": "%{time_count} 日"
+  },
+  {
+   "name": "dates_time_days_many",
+   "value": "%{time_count} 日"
+  },
+  {
+   "name": "dates_time_days_one",
+   "value": "1日"
+  },
+  {
+   "name": "dates_time_days_other",
+   "value": "%{time_count} 日"
+  },
+  {
+   "name": "dates_time_days_two",
+   "value": "2日"
+  },
+  {
+   "name": "dates_time_days_zero",
+   "value": "0日"
+  },
+  {
+   "name": "dates_time_days_abbreviated_few",
+   "value": "%{time_count} 日"
+  },
+  {
+   "name": "dates_time_days_abbreviated_many",
+   "value": "%{time_count} 日"
+  },
+  {
+   "name": "dates_time_days_abbreviated_one",
+   "value": "1日"
+  },
+  {
+   "name": "dates_time_days_abbreviated_other",
+   "value": "%{time_count} 日"
+  },
+  {
+   "name": "dates_time_days_abbreviated_two",
+   "value": "2日"
+  },
+  {
+   "name": "dates_time_days_abbreviated_zero",
+   "value": "0日"
+  },
+  {
+   "name": "dates_time_days_ago_few",
+   "value": "%{time_count} 日前"
+  },
+  {
+   "name": "dates_time_days_ago_many",
+   "value": "%{time_count} 日前"
+  },
+  {
+   "name": "dates_time_days_ago_one",
+   "value": "1日前"
+  },
+  {
+   "name": "dates_time_days_ago_other",
+   "value": "%{time_count} 日前"
+  },
+  {
+   "name": "dates_time_days_ago_two",
+   "value": "2日前"
+  },
+  {
+   "name": "dates_time_days_ago_zero",
+   "value": "0日前"
+  },
+  {
+   "name": "dates_time_days_ago_abbreviated_few",
+   "value": "%{time_count} 日前"
+  },
+  {
+   "name": "dates_time_days_ago_abbreviated_many",
+   "value": "%{time_count} 日前"
+  },
+  {
+   "name": "dates_time_days_ago_abbreviated_one",
+   "value": "1日前"
+  },
+  {
+   "name": "dates_time_days_ago_abbreviated_other",
+   "value": "%{time_count} 日前"
+  },
+  {
+   "name": "dates_time_days_ago_abbreviated_two",
+   "value": "2日前"
+  },
+  {
+   "name": "dates_time_days_ago_abbreviated_zero",
+   "value": "0日前"
+  },
+  {
+   "name": "dates_time_hours_few",
+   "value": "%{time_count} 時間"
+  },
+  {
+   "name": "dates_time_hours_many",
+   "value": "%{time_count} 時間"
+  },
+  {
+   "name": "dates_time_hours_one",
+   "value": "1時間"
+  },
+  {
+   "name": "dates_time_hours_other",
+   "value": "%{time_count} 時間"
+  },
+  {
+   "name": "dates_time_hours_two",
+   "value": "2時間"
+  },
+  {
+   "name": "dates_time_hours_zero",
+   "value": "0 時間"
+  },
+  {
+   "name": "dates_time_hours_abbreviated_few",
+   "value": "%{time_count} 時間"
+  },
+  {
+   "name": "dates_time_hours_abbreviated_many",
+   "value": "%{time_count} 時間"
+  },
+  {
+   "name": "dates_time_hours_abbreviated_one",
+   "value": "1時間"
+  },
+  {
+   "name": "dates_time_hours_abbreviated_other",
+   "value": "%{time_count} 時間"
+  },
+  {
+   "name": "dates_time_hours_abbreviated_two",
+   "value": "2時間"
+  },
+  {
+   "name": "dates_time_hours_abbreviated_zero",
+   "value": "0 時間"
+  },
+  {
+   "name": "dates_time_hours_ago_few",
+   "value": "%{time_count} 時間前"
+  },
+  {
+   "name": "dates_time_hours_ago_many",
+   "value": "%{time_count} 時間前"
+  },
+  {
+   "name": "dates_time_hours_ago_one",
+   "value": "1時間前"
+  },
+  {
+   "name": "dates_time_hours_ago_other",
+   "value": "%{time_count} 時間前"
+  },
+  {
+   "name": "dates_time_hours_ago_two",
+   "value": "2時間前"
+  },
+  {
+   "name": "dates_time_hours_ago_zero",
+   "value": "0時間前"
+  },
+  {
+   "name": "dates_time_hours_ago_abbreviated_few",
+   "value": "%{time_count} 時間前"
+  },
+  {
+   "name": "dates_time_hours_ago_abbreviated_many",
+   "value": "%{time_count} 時間前"
+  },
+  {
+   "name": "dates_time_hours_ago_abbreviated_one",
+   "value": "1時間前"
+  },
+  {
+   "name": "dates_time_hours_ago_abbreviated_other",
+   "value": "%{time_count} 時間前"
+  },
+  {
+   "name": "dates_time_hours_ago_abbreviated_two",
+   "value": "2時間前"
+  },
+  {
+   "name": "dates_time_hours_ago_abbreviated_zero",
+   "value": "0時間前"
+  },
+  {
+   "name": "dates_time_in_days_few",
+   "value": "あと%{time_count} 日"
+  },
+  {
+   "name": "dates_time_in_days_many",
+   "value": "あと%{time_count} 日"
+  },
+  {
+   "name": "dates_time_in_days_one",
+   "value": "あと1日"
+  },
+  {
+   "name": "dates_time_in_days_other",
+   "value": "あと%{time_count} 日"
+  },
+  {
+   "name": "dates_time_in_days_two",
+   "value": "あと2日"
+  },
+  {
+   "name": "dates_time_in_days_zero",
+   "value": "あと0日"
+  },
+  {
+   "name": "dates_time_in_days_abbreviated_few",
+   "value": "あと%{time_count} 日"
+  },
+  {
+   "name": "dates_time_in_days_abbreviated_many",
+   "value": "あと%{time_count} 日"
+  },
+  {
+   "name": "dates_time_in_days_abbreviated_one",
+   "value": "あと1日"
+  },
+  {
+   "name": "dates_time_in_days_abbreviated_other",
+   "value": "あと%{time_count} 日"
+  },
+  {
+   "name": "dates_time_in_days_abbreviated_two",
+   "value": "あと2日"
+  },
+  {
+   "name": "dates_time_in_days_abbreviated_zero",
+   "value": "あと0日"
+  },
+  {
+   "name": "dates_time_in_hours_few",
+   "value": "あと%{time_count} 時間"
+  },
+  {
+   "name": "dates_time_in_hours_many",
+   "value": "あと%{time_count} 時間"
+  },
+  {
+   "name": "dates_time_in_hours_one",
+   "value": "あと1時間"
+  },
+  {
+   "name": "dates_time_in_hours_other",
+   "value": "あと%{time_count} 時間"
+  },
+  {
+   "name": "dates_time_in_hours_two",
+   "value": "あと2時間"
+  },
+  {
+   "name": "dates_time_in_hours_zero",
+   "value": "あと0時間"
+  },
+  {
+   "name": "dates_time_in_hours_abbreviated_few",
+   "value": "あと%{time_count} 時間"
+  },
+  {
+   "name": "dates_time_in_hours_abbreviated_many",
+   "value": "あと%{time_count} 時間"
+  },
+  {
+   "name": "dates_time_in_hours_abbreviated_one",
+   "value": "あと1時間"
+  },
+  {
+   "name": "dates_time_in_hours_abbreviated_other",
+   "value": "あと%{time_count} 時間"
+  },
+  {
+   "name": "dates_time_in_hours_abbreviated_two",
+   "value": "あと2時間"
+  },
+  {
+   "name": "dates_time_in_hours_abbreviated_zero",
+   "value": "あと0時間"
+  },
+  {
+   "name": "dates_time_in_minutes_few",
+   "value": "あと%{time_count} 分"
+  },
+  {
+   "name": "dates_time_in_minutes_many",
+   "value": "あと%{time_count} 分"
+  },
+  {
+   "name": "dates_time_in_minutes_one",
+   "value": "あと1分"
+  },
+  {
+   "name": "dates_time_in_minutes_other",
+   "value": "あと%{time_count} 分"
+  },
+  {
+   "name": "dates_time_in_minutes_two",
+   "value": "あと2分"
+  },
+  {
+   "name": "dates_time_in_minutes_zero",
+   "value": "あと0分"
+  },
+  {
+   "name": "dates_time_in_minutes_abbreviated_few",
+   "value": "あと%{time_count} 分"
+  },
+  {
+   "name": "dates_time_in_minutes_abbreviated_many",
+   "value": "あと%{time_count} 分"
+  },
+  {
+   "name": "dates_time_in_minutes_abbreviated_one",
+   "value": "あと1分"
+  },
+  {
+   "name": "dates_time_in_minutes_abbreviated_other",
+   "value": "あと%{time_count} 分"
+  },
+  {
+   "name": "dates_time_in_minutes_abbreviated_two",
+   "value": "あと2分"
+  },
+  {
+   "name": "dates_time_in_minutes_abbreviated_zero",
+   "value": "あと0分"
+  },
+  {
+   "name": "dates_time_in_seconds_few",
+   "value": "あと \"%{time_count} 秒\""
+  },
+  {
+   "name": "dates_time_in_seconds_many",
+   "value": "あと \"%{time_count} 秒\""
+  },
+  {
+   "name": "dates_time_in_seconds_one",
+   "value": "あと1秒"
+  },
+  {
+   "name": "dates_time_in_seconds_other",
+   "value": "あと \"%{time_count} 秒\""
+  },
+  {
+   "name": "dates_time_in_seconds_two",
+   "value": "あと2秒"
+  },
+  {
+   "name": "dates_time_in_seconds_zero",
+   "value": "あと0秒"
+  },
+  {
+   "name": "dates_time_in_seconds_abbreviated_few",
+   "value": "あと \"%{time_count} 秒\""
+  },
+  {
+   "name": "dates_time_in_seconds_abbreviated_many",
+   "value": "あと \"%{time_count} 秒\""
+  },
+  {
+   "name": "dates_time_in_seconds_abbreviated_one",
+   "value": "あと1秒"
+  },
+  {
+   "name": "dates_time_in_seconds_abbreviated_other",
+   "value": "あと \"%{time_count} 秒\""
+  },
+  {
+   "name": "dates_time_in_seconds_abbreviated_two",
+   "value": "あと2秒"
+  },
+  {
+   "name": "dates_time_in_seconds_abbreviated_zero",
+   "value": "あと0秒"
+  },
+  {
+   "name": "dates_time_minutes_few",
+   "value": "%{time_count} 分"
+  },
+  {
+   "name": "dates_time_minutes_many",
+   "value": "%{time_count} 分"
+  },
+  {
+   "name": "dates_time_minutes_one",
+   "value": "1分"
+  },
+  {
+   "name": "dates_time_minutes_other",
+   "value": "%{time_count} 分"
+  },
+  {
+   "name": "dates_time_minutes_two",
+   "value": "2分"
+  },
+  {
+   "name": "dates_time_minutes_zero",
+   "value": "0分"
+  },
+  {
+   "name": "dates_time_minutes_abbreviated_few",
+   "value": "%{time_count} 分"
+  },
+  {
+   "name": "dates_time_minutes_abbreviated_many",
+   "value": "%{time_count} 分"
+  },
+  {
+   "name": "dates_time_minutes_abbreviated_one",
+   "value": "1分"
+  },
+  {
+   "name": "dates_time_minutes_abbreviated_other",
+   "value": "%{time_count}"
+  },
+  {
+   "name": "dates_time_minutes_abbreviated_two",
+   "value": "2分"
+  },
+  {
+   "name": "dates_time_minutes_abbreviated_zero",
+   "value": "0分"
+  },
+  {
+   "name": "dates_time_minutes_ago_few",
+   "value": "%{time_count} 分前"
+  },
+  {
+   "name": "dates_time_minutes_ago_many",
+   "value": "%{time_count} 分前"
+  },
+  {
+   "name": "dates_time_minutes_ago_one",
+   "value": "1分前"
+  },
+  {
+   "name": "dates_time_minutes_ago_other",
+   "value": "%{time_count} 分前"
+  },
+  {
+   "name": "dates_time_minutes_ago_two",
+   "value": "2分前"
+  },
+  {
+   "name": "dates_time_minutes_ago_zero",
+   "value": "0分前"
+  },
+  {
+   "name": "dates_time_minutes_ago_abbreviated_few",
+   "value": "%{time_count} 分前"
+  },
+  {
+   "name": "dates_time_minutes_ago_abbreviated_many",
+   "value": "%{time_count} 分前"
+  },
+  {
+   "name": "dates_time_minutes_ago_abbreviated_one",
+   "value": "1分前"
+  },
+  {
+   "name": "dates_time_minutes_ago_abbreviated_other",
+   "value": "分前"
+  },
+  {
+   "name": "dates_time_minutes_ago_abbreviated_two",
+   "value": "2分前"
+  },
+  {
+   "name": "dates_time_minutes_ago_abbreviated_zero",
+   "value": "0分前"
+  },
+  {
+   "name": "dates_time_seconds_few",
+   "value": "%{time_count} 秒"
+  },
+  {
+   "name": "dates_time_seconds_many",
+   "value": "%{time_count} 秒"
+  },
+  {
+   "name": "dates_time_seconds_one",
+   "value": "1秒"
+  },
+  {
+   "name": "dates_time_seconds_other",
+   "value": "%{time_count} 秒"
+  },
+  {
+   "name": "dates_time_seconds_two",
+   "value": "2秒"
+  },
+  {
+   "name": "dates_time_seconds_zero",
+   "value": "0秒"
+  },
+  {
+   "name": "dates_time_seconds_abbreviated_few",
+   "value": "%{time_count} 秒"
+  },
+  {
+   "name": "dates_time_seconds_abbreviated_many",
+   "value": "%{time_count} 秒"
+  },
+  {
+   "name": "dates_time_seconds_abbreviated_one",
+   "value": "1秒"
+  },
+  {
+   "name": "dates_time_seconds_abbreviated_other",
+   "value": "%{time_count} 秒"
+  },
+  {
+   "name": "dates_time_seconds_abbreviated_two",
+   "value": "2秒"
+  },
+  {
+   "name": "dates_time_seconds_abbreviated_zero",
+   "value": "0秒"
+  },
+  {
+   "name": "dates_time_seconds_ago_few",
+   "value": "%{time_count} 秒前"
+  },
+  {
+   "name": "dates_time_seconds_ago_many",
+   "value": "%{time_count} 秒前"
+  },
+  {
+   "name": "dates_time_seconds_ago_one",
+   "value": "1秒前"
+  },
+  {
+   "name": "dates_time_seconds_ago_other",
+   "value": "%{time_count} 秒前"
+  },
+  {
+   "name": "dates_time_seconds_ago_two",
+   "value": "2秒前"
+  },
+  {
+   "name": "dates_time_seconds_ago_zero",
+   "value": "0秒前"
+  },
+  {
+   "name": "dates_time_seconds_ago_abbreviated_few",
+   "value": "%{time_count} 秒前"
+  },
+  {
+   "name": "dates_time_seconds_ago_abbreviated_many",
+   "value": "%{time_count} 秒前"
+  },
+  {
+   "name": "dates_time_seconds_ago_abbreviated_one",
+   "value": "1秒前"
+  },
+  {
+   "name": "dates_time_seconds_ago_abbreviated_other",
+   "value": "%{time_count} 秒前"
+  },
+  {
+   "name": "dates_time_seconds_ago_abbreviated_two",
+   "value": "2秒前"
+  },
+  {
+   "name": "dates_time_seconds_ago_abbreviated_zero",
+   "value": "0秒前"
+  },
+  {
+   "name": "dates_yesterday",
+   "value": "昨日"
+  },
+  {
+   "name": "days_few",
+   "value": "日"
+  },
+  {
+   "name": "days_many",
+   "value": "日"
+  },
+  {
+   "name": "days_one",
+   "value": "日"
+  },
+  {
+   "name": "days_other",
+   "value": "日"
+  },
+  {
+   "name": "days_two",
+   "value": "日"
+  },
+  {
+   "name": "days_zero",
+   "value": "日"
+  },
+  {
+   "name": "days_plural",
+   "value": "日"
+  },
+  {
+   "name": "discovery_accessibility_buttons_sort_hint",
+   "value": "並び変え"
+  },
+  {
+   "name": "discovery_accessibility_buttons_sort_label",
+   "value": "%{sort} で表示"
+  },
+  {
+   "name": "discovery_accessibility_live_project_count",
+   "value": "進行中プロジェクト"
+  },
+  {
+   "name": "discovery_accessibility_toolbar_buttons_activity_label",
+   "value": "アクティビティ"
+  },
+  {
+   "name": "discovery_accessibility_toolbar_buttons_filter_label",
+   "value": "カテゴリーで表示"
+  },
+  {
+   "name": "discovery_accessibility_toolbar_buttons_user_menu",
+   "value": "メニュー"
+  },
+  {
+   "name": "discovery_activity_sample_alert_buttons_cancel",
+   "value": "キャンセル"
+  },
+  {
+   "name": "discovery_activity_sample_alert_buttons_follow",
+   "value": "フォロー"
+  },
+  {
+   "name": "discovery_activity_sample_alert_follow_friend_name",
+   "value": "%{friend_name} をフォローしますか？"
+  },
+  {
+   "name": "discovery_activity_sample_button_see_all_activity",
+   "value": "アクティビティをみる"
+  },
+  {
+   "name": "discovery_activity_sample_title_Since_your_last_visit",
+   "value": "最終アクセス"
+  },
+  {
+   "name": "discovery_activity_sample_title_since_youve_been_gone",
+   "value": "最後のアクセスから"
+  },
+  {
+   "name": "discovery_all_of_scope",
+   "value": "%{scope} の全て"
+  },
+  {
+   "name": "discovery_backing",
+   "value": "バック"
+  },
+  {
+   "name": "discovery_baseball_card_accessibility_category_label",
+   "value": "カテゴリー"
+  },
+  {
+   "name": "discovery_baseball_card_accessibility_location_label",
+   "value": "地域"
+  },
+  {
+   "name": "discovery_baseball_card_blurb_read_more",
+   "value": "%{blurb}%{space}<u>さらに%{space}読む</u>%{space}"
+  },
+  {
+   "name": "discovery_baseball_card_button_share",
+   "value": "シェア"
+  },
+  {
+   "name": "discovery_baseball_card_deadline_units_days",
+   "value": "日"
+  },
+  {
+   "name": "discovery_baseball_card_deadline_units_hours",
+   "value": "時間"
+  },
+  {
+   "name": "discovery_baseball_card_deadline_units_mins",
+   "value": "分"
+  },
+  {
+   "name": "discovery_baseball_card_deadline_units_secs",
+   "value": "秒"
+  },
+  {
+   "name": "discovery_baseball_card_metadata_backer",
+   "value": "バッカーになりました！"
+  },
+  {
+   "name": "discovery_baseball_card_metadata_featured_project",
+   "value": "%{category_name} を強調する"
+  },
+  {
+   "name": "discovery_baseball_card_metadata_potd",
+   "value": "今日のプロジェクト"
+  },
+  {
+   "name": "discovery_baseball_card_metadata_project_of_the_Day",
+   "value": "今日のプロジェクト"
+  },
+  {
+   "name": "discovery_baseball_card_metadata_starred",
+   "value": "お気に入り済"
+  },
+  {
+   "name": "discovery_baseball_card_read_more",
+   "value": "%{space}さらに%{space}読む"
+  },
+  {
+   "name": "discovery_baseball_card_social_friends_are_backers_few",
+   "value": "%{friend_name} 、%{second_friend_name} 、他%{remaining_count} 人がバッカー"
+  },
+  {
+   "name": "discovery_baseball_card_social_friends_are_backers_many",
+   "value": "%{friend_name} 、%{second_friend_name} 、他%{remaining_count} 人がバッカー"
+  },
+  {
+   "name": "discovery_baseball_card_social_friends_are_backers_one",
+   "value": "%{friend_name} がバッカー"
+  },
+  {
+   "name": "discovery_baseball_card_social_friends_are_backers_other",
+   "value": "%{friend_name} 、%{second_friend_name} 、他%{remaining_count} 人がバッカー"
+  },
+  {
+   "name": "discovery_baseball_card_social_friends_are_backers_two",
+   "value": "%{friend_name} と%{second_friend_name} がバッカー"
+  },
+  {
+   "name": "discovery_baseball_card_social_friends_are_backers_zero",
+   "value": "友達にバッカーはいません。"
+  },
+  {
+   "name": "discovery_baseball_card_stats_accessibility_live_stat_value_",
+   "value": "現在バッカー%{backers_count} 人。%{percent_funded} 達成、%{time_left} で締切"
+  },
+  {
+   "name": "discovery_baseball_card_stats_accessibility_live_stat_value__2",
+   "value": "現在バッカー%{backers_count} 人。%{percent_funded} 達成、%{time_left} で締切"
+  },
+  {
+   "name": "discovery_baseball_card_stats_accessibility_live_stat_value__3",
+   "value": "現在バッカー1人です。%{percent_funded} 達成、%{time_left} で締切"
+  },
+  {
+   "name": "discovery_baseball_card_stats_accessibility_live_stat_value__4",
+   "value": "現在バッカー%{backers_count} 人。%{percent_funded} 達成、%{time_left} で締切"
+  },
+  {
+   "name": "discovery_baseball_card_stats_accessibility_live_stat_value__5",
+   "value": "現在バッカー2人。%{percent_funded} 達成、%{time_left} で締切"
+  },
+  {
+   "name": "discovery_baseball_card_stats_accessibility_live_stat_value__6",
+   "value": "現在バッカー0人。%{percent_funded} 達成、%{time_left} で締切"
+  },
+  {
+   "name": "discovery_baseball_card_stats_accessibility_non_live_stat_va",
+   "value": "バッカー%{backers_count} 人。%{percent_funded} 達成、%{time_left} で締切"
+  },
+  {
+   "name": "discovery_baseball_card_stats_accessibility_non_live_stat_va_2",
+   "value": "バッカー%{backers_count} 人、%{percent_funded} 達成、%{time_left} で締切"
+  },
+  {
+   "name": "discovery_baseball_card_stats_accessibility_non_live_stat_va_3",
+   "value": "バッカー1人。%{percent_funded} 達成、%{time_left} で締切"
+  },
+  {
+   "name": "discovery_baseball_card_stats_accessibility_non_live_stat_va_4",
+   "value": "バッカー%{backers_count} 人、%{percent_funded} 達成、%{time_left} で締切"
+  },
+  {
+   "name": "discovery_baseball_card_stats_accessibility_non_live_stat_va_5",
+   "value": "バッカーは2人です。%{percent_funded} 達成し、%{time_left} で締切"
+  },
+  {
+   "name": "discovery_baseball_card_stats_accessibility_non_live_stat_va_6",
+   "value": "バッカー0人。%{percent_funded} 達成、%{time_left} で締切"
+  },
+  {
+   "name": "discovery_baseball_card_stats_backers",
+   "value": "バッカー"
+  },
+  {
+   "name": "discovery_baseball_card_stats_convert_from_pledged_of_goal",
+   "value": "%{goal}のゴールに対し%{pledged}達成"
+  },
+  {
+   "name": "discovery_baseball_card_stats_funded",
+   "value": "達成"
+  },
+  {
+   "name": "discovery_baseball_card_stats_pledged_of_goal",
+   "value": "%{goal} 達成"
+  },
+  {
+   "name": "discovery_baseball_card_stats_pledged_of_goal_short",
+   "value": "%{goal} 達成"
+  },
+  {
+   "name": "discovery_baseball_card_status_banner_canceled",
+   "value": "募集停止"
+  },
+  {
+   "name": "discovery_baseball_card_status_banner_canceled_date",
+   "value": "%{date} に募集キャンセル"
+  },
+  {
+   "name": "discovery_baseball_card_status_banner_funding_unsuccessful_d",
+   "value": "%{date} にファンディング失敗"
+  },
+  {
+   "name": "discovery_baseball_card_status_banner_successful",
+   "value": "資金調達に成功"
+  },
+  {
+   "name": "discovery_baseball_card_status_banner_successful_date",
+   "value": "%{date} に目標達成"
+  },
+  {
+   "name": "discovery_baseball_card_status_banner_suspended",
+   "value": "%{date} にファンディング停止済み"
+  },
+  {
+   "name": "discovery_baseball_card_status_banner_suspended_date",
+   "value": "%{date} にファンディング停止済み"
+  },
+  {
+   "name": "discovery_baseball_card_time_left_to_go",
+   "value": "%{time_left} で締切"
+  },
+  {
+   "name": "discovery_category",
+   "value": "カテゴリー"
+  },
+  {
+   "name": "discovery_empty_states_saved_logged_in_button",
+   "value": "さがす"
+  },
+  {
+   "name": "discovery_empty_states_saved_logged_in_message",
+   "value": "お気に入り登録で、終了４８時間前に通知が届きます。"
+  },
+  {
+   "name": "discovery_empty_states_saved_logged_in_title",
+   "value": "お気に入り"
+  },
+  {
+   "name": "discovery_empty_states_saved_logged_out_button",
+   "value": "ログイン"
+  },
+  {
+   "name": "discovery_empty_states_saved_logged_out_message",
+   "value": "お気に入り登録で、終了４８時間前に通知が届きます。"
+  },
+  {
+   "name": "discovery_empty_states_saved_logged_out_title",
+   "value": "お気に入り"
+  },
+  {
+   "name": "discovery_everything",
+   "value": "すべて"
+  },
+  {
+   "name": "discovery_facebook_connect_hero_accessibility_button_close_f",
+   "value": "閉じる"
+  },
+  {
+   "name": "discovery_facebook_connect_hero_get_social_to_discover_more_",
+   "value": "さらにさがす"
+  },
+  {
+   "name": "discovery_facebook_connect_hero_if_you_connect_with_facebook",
+   "value": "Facebookと繋げ、友達がプロジェクトを作成したりバックしたりした時に通知する"
+  },
+  {
+   "name": "discovery_facebook_connect_hero_we_will_never_post_anything_",
+   "value": "Facebook上に許可なく投稿することはありません。"
+  },
+  {
+   "name": "discovery_favorite_categories_alert_buttons_got_it",
+   "value": "受取済"
+  },
+  {
+   "name": "discovery_favorite_categories_alert_message",
+   "value": "お気に入りのカテゴリーに登録されました。"
+  },
+  {
+   "name": "discovery_favorite_categories_buttons_done",
+   "value": "完了"
+  },
+  {
+   "name": "discovery_favorite_categories_buttons_edit",
+   "value": "編集"
+  },
+  {
+   "name": "discovery_favorite_categories_buttons_favorite_a11y_label",
+   "value": "お気に入りカテゴリーを追加"
+  },
+  {
+   "name": "discovery_favorite_categories_buttons_unfavorite_a11y_label",
+   "value": "お気に入りカテゴリーを削除"
+  },
+  {
+   "name": "discovery_filters_all_of_category",
+   "value": "%{category_name} の全て"
+  },
+  {
+   "name": "discovery_filters_categories_title",
+   "value": "カテゴリー"
+  },
+  {
+   "name": "discovery_filters_favorites_title",
+   "value": "お気に入り"
+  },
+  {
+   "name": "discovery_find_friends_hero_accessibility_button_close_find_",
+   "value": "ヒーローを見つける"
+  },
+  {
+   "name": "discovery_find_friends_hero_button_find_your_friends",
+   "value": "友達をさがす"
+  },
+  {
+   "name": "discovery_find_friends_hero_follow_your_friends_and_we_will_",
+   "value": "Facebookの友達をフォローしよう！"
+  },
+  {
+   "name": "discovery_find_friends_hero_your_friends_are_here",
+   "value": "さらにさがす"
+  },
+  {
+   "name": "discovery_friends",
+   "value": "友達"
+  },
+  {
+   "name": "discovery_friends_backed",
+   "value": "友人がバックしたもの"
+  },
+  {
+   "name": "discovery_location_disabled_state_message",
+   "value": "この機能を使用するには、iPhoneの設定を開き、Kickstarterの位置情報サービスをオンにします"
+  },
+  {
+   "name": "discovery_location_disabled_state_title",
+   "value": "位置情報サービスをオン"
+  },
+  {
+   "name": "discovery_nearby",
+   "value": "近くにいる人"
+  },
+  {
+   "name": "discovery_onboarding_buttons_learn_more",
+   "value": "さらにみる"
+  },
+  {
+   "name": "discovery_onboarding_buttons_login",
+   "value": "ログイン"
+  },
+  {
+   "name": "discovery_onboarding_buttons_signup_or_login",
+   "value": "サインアップまたはログイン"
+  },
+  {
+   "name": "discovery_onboarding_learn_login_conjunction_or",
+   "value": "か"
+  },
+  {
+   "name": "discovery_onboarding_title_bring_creative_projects_to_life",
+   "value": "クリエイティブなプロジェクトに生命を。"
+  },
+  {
+   "name": "discovery_popular",
+   "value": "人気"
+  },
+  {
+   "name": "discovery_recommended",
+   "value": "スタッフ一押し"
+  },
+  {
+   "name": "discovery_recommended_for_you",
+   "value": "おすすめ"
+  },
+  {
+   "name": "discovery_saved",
+   "value": "スター"
+  },
+  {
+   "name": "discovery_search_cancel",
+   "value": "キャンセル"
+  },
+  {
+   "name": "discovery_sort_types_end_date",
+   "value": "終了日"
+  },
+  {
+   "name": "discovery_sort_types_magic",
+   "value": "マジック"
+  },
+  {
+   "name": "discovery_sort_types_most_backed",
+   "value": "バッカー最多数"
+  },
+  {
+   "name": "discovery_sort_types_most_funded",
+   "value": "達成額順"
+  },
+  {
+   "name": "discovery_sort_types_newest",
+   "value": "最新"
+  },
+  {
+   "name": "discovery_sort_types_popularity",
+   "value": "人気"
+  },
+  {
+   "name": "discovery_sorted_by",
+   "value": "並び順"
+  },
+  {
+   "name": "discovery_survey_button_respond_now",
+   "value": "返信"
+  },
+  {
+   "name": "discovery_survey_creator_needs_some_info_to_deliver_reward_f",
+   "value": "%{creator_name} は%{project_name} のリワードの情報が必要です。"
+  },
+  {
+   "name": "discovery_survey_reward_survey",
+   "value": "リワードサーベイ"
+  },
+  {
+   "name": "discovery_banner_image_content_description",
+   "value": "Discovery Mode プレビュー"
+  },
+  {
+   "name": "ellipsis_more",
+   "value": "さらに表示"
+  },
+  {
+   "name": "facebook_confirmation_button",
+   "value": "Newアカウント作成"
+  },
+  {
+   "name": "facebook_confirmation_could_not_log_in",
+   "value": "Facebookでのログインに失敗"
+  },
+  {
+   "name": "facebook_confirmation_detail",
+   "value": "Newアカウント作成の前に、Facebookに登録済みのメールアドレスが使用可能か確認してください。"
+  },
+  {
+   "name": "facebook_confirmation_navbar_title",
+   "value": "サインアップ"
+  },
+  {
+   "name": "facebook_confirmation_newsletter_bold",
+   "value": "プロジェクトをさがす"
+  },
+  {
+   "name": "facebook_confirmation_newsletter_normal",
+   "value": " 週報とともに"
+  },
+  {
+   "name": "facebook_confirmation_title",
+   "value": "Kickstarterへようこそ"
+  },
+  {
+   "name": "facebook_confirmation_wrong_account_button",
+   "value": "メールアドレスでログイン"
+  },
+  {
+   "name": "facebook_confirmation_wrong_account_title",
+   "value": "すでにアカウントをお持ちですか？"
+  },
+  {
+   "name": "forgot_password_buttons_ok",
+   "value": "OK"
+  },
+  {
+   "name": "forgot_password_buttons_reset_my_password",
+   "value": "パスワードをリセット"
+  },
+  {
+   "name": "forgot_password_detail",
+   "value": "メールアドレスを入力してください。"
+  },
+  {
+   "name": "forgot_password_error",
+   "value": "登録されていないメールアドレスです。再度ご確認ください。"
+  },
+  {
+   "name": "forgot_password_placeholder_email",
+   "value": "メールアドレス"
+  },
+  {
+   "name": "forgot_password_title",
+   "value": "パスワードを忘れましたか？"
+  },
+  {
+   "name": "forgot_password_we_sent_an_email_to_email_address_with_instr",
+   "value": "%{email} にメールを送信しました。パスワードのリセット法が書かれています。"
+  },
+  {
+   "name": "forgot_password_we_sent_an_email_to_email_address_with_instr_2",
+   "value": "パスワードの設定方法が記載されたメールを %{email} に送信しました。"
+  },
+  {
+   "name": "general_accessibility_kickstarter",
+   "value": "Kickstarter"
+  },
+  {
+   "name": "general_alert_buttons_ok",
+   "value": "OK"
+  },
+  {
+   "name": "general_backer_count_backers_few",
+   "value": "%{backer_count} バッカー"
+  },
+  {
+   "name": "general_backer_count_backers_many",
+   "value": "%{backer_count} バッカー"
+  },
+  {
+   "name": "general_backer_count_backers_one",
+   "value": "1バッカー"
+  },
+  {
+   "name": "general_backer_count_backers_other",
+   "value": "%{backer_count} バッカー"
+  },
+  {
+   "name": "general_backer_count_backers_two",
+   "value": "2バッカー"
+  },
+  {
+   "name": "general_backer_count_backers_zero",
+   "value": "0バッカー"
+  },
+  {
+   "name": "general_error_oops",
+   "value": "おっと！"
+  },
+  {
+   "name": "general_error_something_wrong",
+   "value": "問題が発生しました。"
+  },
+  {
+   "name": "general_loading",
+   "value": "読み込み中"
+  },
+  {
+   "name": "general_navigation_accessibility_button_close_label",
+   "value": "閉じる"
+  },
+  {
+   "name": "general_navigation_accessibility_button_help_menu_label",
+   "value": "ヘルプ"
+  },
+  {
+   "name": "general_navigation_accessibility_button_navigate_back_label",
+   "value": "戻る"
+  },
+  {
+   "name": "general_navigation_accessibility_button_overflow_menu_label",
+   "value": "詳細メニュー"
+  },
+  {
+   "name": "general_navigation_buttons_cancel",
+   "value": "キャンセル"
+  },
+  {
+   "name": "general_navigation_buttons_close",
+   "value": "閉じる"
+  },
+  {
+   "name": "general_navigation_buttons_comment",
+   "value": "コメント"
+  },
+  {
+   "name": "general_navigation_buttons_done",
+   "value": "完了"
+  },
+  {
+   "name": "general_navigation_buttons_help",
+   "value": "ヘルプ"
+  },
+  {
+   "name": "general_navigation_buttons_ok",
+   "value": "OK"
+  },
+  {
+   "name": "general_navigation_buttons_preview",
+   "value": "プレビュー"
+  },
+  {
+   "name": "general_navigation_buttons_publish",
+   "value": "公開！"
+  },
+  {
+   "name": "general_navigation_buttons_reply",
+   "value": "返信"
+  },
+  {
+   "name": "general_navigation_buttons_skip",
+   "value": "スキップ"
+  },
+  {
+   "name": "general_social_buttons_connect_with_facebook",
+   "value": "Facebookと繋げる"
+  },
+  {
+   "name": "general_social_buttons_connect_with_twitter",
+   "value": "Twitterと繋げる"
+  },
+  {
+   "name": "general_switch_toggle_off",
+   "value": "OFF"
+  },
+  {
+   "name": "general_switch_toggle_on",
+   "value": "ON"
+  },
+  {
+   "name": "hours_few",
+   "value": "時間"
+  },
+  {
+   "name": "hours_many",
+   "value": "時間"
+  },
+  {
+   "name": "hours_one",
+   "value": "時間"
+  },
+  {
+   "name": "hours_other",
+   "value": "時間"
+  },
+  {
+   "name": "hours_two",
+   "value": "時間"
+  },
+  {
+   "name": "hours_zero",
+   "value": "時間"
+  },
+  {
+   "name": "hours_plural",
+   "value": "時間"
+  },
+  {
+   "name": "invalid_api_client_alert_cancel",
+   "value": "キャンセル"
+  },
+  {
+   "name": "invalid_api_client_alert_message",
+   "value": "引き続き利用するにはApp Storeからアプリのバージョンを更新してください。"
+  },
+  {
+   "name": "invalid_api_client_alert_title",
+   "value": "アップグレードしてください"
+  },
+  {
+   "name": "invalid_api_client_alert_upgrade",
+   "value": "アップグレード"
+  },
+  {
+   "name": "likes_count_likes_few",
+   "value": "いいね！%{likes_count}件"
+  },
+  {
+   "name": "likes_count_likes_many",
+   "value": "いいね！%{likes_count}件"
+  },
+  {
+   "name": "likes_count_likes_one",
+   "value": "いいね！%{likes_count}件"
+  },
+  {
+   "name": "likes_count_likes_other",
+   "value": "いいね！%{likes_count}件"
+  },
+  {
+   "name": "likes_count_likes_two",
+   "value": "いいね！%{likes_count}件"
+  },
+  {
+   "name": "likes_count_likes_zero",
+   "value": "いいね！%{likes_count}件"
+  },
+  {
+   "name": "limit_limit_per_backer",
+   "value": "1人限定%{limit_per_backer}個"
+  },
+  {
+   "name": "location_name_only",
+   "value": "%{location_name} のみ"
+  },
+  {
+   "name": "login_buttons_forgot_password",
+   "value": "パスワードを忘れましたか？"
+  },
+  {
+   "name": "login_buttons_forgot_password_html",
+   "value": "<u>パスワードを忘れましたか？</u>"
+  },
+  {
+   "name": "login_buttons_log_in",
+   "value": "ログイン"
+  },
+  {
+   "name": "login_buttons_log_in_email",
+   "value": "メールアドレスでログイン"
+  },
+  {
+   "name": "login_buttons_one_password",
+   "value": "１パスワード"
+  },
+  {
+   "name": "login_detail",
+   "value": "それらの新しい靴ですか？ 彼らが新しいものでなければ、彼らは本当に光沢があり、美しく見えます。"
+  },
+  {
+   "name": "login_errors_button_ok",
+   "value": "OK"
+  },
+  {
+   "name": "login_errors_does_not_match",
+   "value": "ログインが記録と一致しません。"
+  },
+  {
+   "name": "login_errors_title",
+   "value": "ログインエラー"
+  },
+  {
+   "name": "login_errors_unable_to_log_in",
+   "value": "ログインに失敗"
+  },
+  {
+   "name": "login_navbar_title",
+   "value": "ログイン"
+  },
+  {
+   "name": "login_placeholder_email",
+   "value": "メールアドレス"
+  },
+  {
+   "name": "login_placeholder_password",
+   "value": "パスワード"
+  },
+  {
+   "name": "login_title",
+   "value": "また会えましたね！"
+  },
+  {
+   "name": "login_tout_back_intent_title",
+   "value": "続けるにはKickstarterアカウントが必要です"
+  },
+  {
+   "name": "login_tout_back_intent_traditional_login_button",
+   "value": "ログイン"
+  },
+  {
+   "name": "login_tout_back_intent_traditional_signup_button",
+   "value": "サインアップ"
+  },
+  {
+   "name": "login_tout_back_intent_traditional_title",
+   "value": "メールアドレスを使用："
+  },
+  {
+   "name": "login_tout_buttons_log_in_with_facebook",
+   "value": "Facebookログイン"
+  },
+  {
+   "name": "login_tout_default_intent_title",
+   "value": "Facebookのアカウントかメールアドレスでサインアップまたはログインしてください。"
+  },
+  {
+   "name": "login_tout_default_intent_traditional_login_button",
+   "value": "ログイン"
+  },
+  {
+   "name": "login_tout_default_intent_traditional_signup_button",
+   "value": "サインアップ"
+  },
+  {
+   "name": "login_tout_default_intent_traditional_title",
+   "value": "メールアドレスを使用："
+  },
+  {
+   "name": "login_tout_disclaimer_agree_to_terms",
+   "value": "アカウントを作成することで、Kickstarter の利用規約、プライバシーポリシー、Cookie ポリシーに同意するものとみなされます。プライバシーポリシーと Cookie ポリシーでは、Kickstarter のサービスとサイトを配信、改善、促進するために、同社がお客様のデータをどのように使用しているか、そしてそのようなデータ使用を管理するためのお客様の権利について説明しています。"
+  },
+  {
+   "name": "login_tout_disclaimer_agree_to_terms_html",
+   "value": "アカウントを作成することで、Kickstarter の<u>利用規約</u>、<u>プライバシーポリシー</u>、<u>Cookie ポリシー</u>に同意するものとみなされます。プライバシーポリシーと Cookie ポリシーでは、Kickstarter のサービスとサイトを配信、改善、促進するために、同社がお客様のデータをどのように使用しているか、そしてそのようなデータ使用を管理するためのお客様の権利について説明しています。"
+  },
+  {
+   "name": "login_tout_disclaimer_read_more",
+   "value": "さらに読む"
+  },
+  {
+   "name": "login_tout_errors_button_ok",
+   "value": "OK"
+  },
+  {
+   "name": "login_tout_errors_facebook_authorization_exception_button",
+   "value": "もう一度お試しください"
+  },
+  {
+   "name": "login_tout_errors_facebook_authorization_exception_message",
+   "value": "ログイン時に問題が発生"
+  },
+  {
+   "name": "login_tout_errors_facebook_generic_error_message",
+   "value": "Facebookアカウントでのログインに失敗"
+  },
+  {
+   "name": "login_tout_errors_facebook_generic_error_title",
+   "value": "Facebookログイン"
+  },
+  {
+   "name": "login_tout_errors_facebook_invalid_token_message",
+   "value": "Facebookログインで問題が発生しました。\n\niOSの場合、設定からFacebookのアクセスを許可してください。"
+  },
+  {
+   "name": "login_tout_errors_facebook_invalid_token_title",
+   "value": "Facebookログイン"
+  },
+  {
+   "name": "login_tout_errors_facebook_settings_disabled_message",
+   "value": "Facebookアカウントへのアクセスを拒否されました。Facebookの設定をご確認ください。"
+  },
+  {
+   "name": "login_tout_errors_facebook_settings_disabled_title",
+   "value": "アクセス拒否"
+  },
+  {
+   "name": "login_tout_favorite_category_intent_title",
+   "value": "ログインして、このカテゴリーをお気に入り登録しましょう"
+  },
+  {
+   "name": "login_tout_favorite_category_intent_traditional_login_button",
+   "value": "ログイン"
+  },
+  {
+   "name": "login_tout_favorite_category_intent_traditional_signup_butto",
+   "value": "サインアップ"
+  },
+  {
+   "name": "login_tout_favorite_category_intent_traditional_title",
+   "value": "メールアドレスを使用："
+  },
+  {
+   "name": "login_tout_generic_intent_title",
+   "value": "続行するにはアカウントにログインが必要です。 メールアドレス、Facebookアカウントで登録するか、ログインしてください。"
+  },
+  {
+   "name": "login_tout_generic_intent_traditional_login_button",
+   "value": "ログイン"
+  },
+  {
+   "name": "login_tout_generic_intent_traditional_signup_button",
+   "value": "サインアップ"
+  },
+  {
+   "name": "login_tout_generic_intent_traditional_signup_or_login_button",
+   "value": "サインアップまたはログイン"
+  },
+  {
+   "name": "login_tout_generic_intent_traditional_title",
+   "value": "メールアドレスを使用："
+  },
+  {
+   "name": "login_tout_help_sheet_cancel",
+   "value": "キャンセル"
+  },
+  {
+   "name": "login_tout_help_sheet_contact",
+   "value": "お問い合わせ"
+  },
+  {
+   "name": "login_tout_help_sheet_cookie",
+   "value": "Cookieポリシー"
+  },
+  {
+   "name": "login_tout_help_sheet_how_it_works",
+   "value": "Kickstarterの仕組み"
+  },
+  {
+   "name": "login_tout_help_sheet_privacy",
+   "value": "プライバシーポリシー"
+  },
+  {
+   "name": "login_tout_help_sheet_terms",
+   "value": "利用規約"
+  },
+  {
+   "name": "login_tout_message_creator_intent_title",
+   "value": "クリエイターにメッセージを送るには、ログインが必要です。"
+  },
+  {
+   "name": "login_tout_message_creator_intent_traditional_login_button",
+   "value": "ログイン"
+  },
+  {
+   "name": "login_tout_message_creator_intent_traditional_signup_button",
+   "value": "サインアップ"
+  },
+  {
+   "name": "login_tout_message_creator_intent_traditional_title",
+   "value": "メールアドレスを使用："
+  },
+  {
+   "name": "login_tout_navbar_title",
+   "value": "ログインかサインアップ"
+  },
+  {
+   "name": "login_tout_save_intent_title",
+   "value": "ログインしてお気に入り登録すると、終了期限を通知します"
+  },
+  {
+   "name": "login_tout_save_intent_traditional_login_button",
+   "value": "ログイン"
+  },
+  {
+   "name": "login_tout_save_intent_traditional_signup_button",
+   "value": "サインアップ"
+  },
+  {
+   "name": "login_tout_save_intent_traditional_title",
+   "value": "メールアドレスを使用："
+  },
+  {
+   "name": "messages_could_not_load_messages",
+   "value": "メッセージの読み込み失敗"
+  },
+  {
+   "name": "messages_dialog_generic_error",
+   "value": "申し訳ありません。メッセージを配信できませんでした。"
+  },
+  {
+   "name": "messages_empty_state_message_backer",
+   "value": "クリエーターにメッセージを送っていません。"
+  },
+  {
+   "name": "messages_empty_state_message_creator",
+   "value": "このバッカーにメッセージを送っていません"
+  },
+  {
+   "name": "messages_empty_state_title",
+   "value": "メッセージがありません。"
+  },
+  {
+   "name": "messages_loading_more_messages",
+   "value": "メッセージをロード"
+  },
+  {
+   "name": "messages_me",
+   "value": "Me"
+  },
+  {
+   "name": "messages_navigation_inbox",
+   "value": "メッセージボックス"
+  },
+  {
+   "name": "messages_navigation_search",
+   "value": "探す"
+  },
+  {
+   "name": "messages_navigation_sent",
+   "value": "送信済み"
+  },
+  {
+   "name": "messages_search_placeholder_search_messages",
+   "value": "メッセージをさがす"
+  },
+  {
+   "name": "messages_sent_date",
+   "value": "%{sent_date} に送信"
+  },
+  {
+   "name": "minutes_few",
+   "value": "分"
+  },
+  {
+   "name": "minutes_many",
+   "value": "分"
+  },
+  {
+   "name": "minutes_one",
+   "value": "分"
+  },
+  {
+   "name": "minutes_other",
+   "value": "分"
+  },
+  {
+   "name": "minutes_two",
+   "value": "分"
+  },
+  {
+   "name": "minutes_zero",
+   "value": "分"
+  },
+  {
+   "name": "minutes_plural",
+   "value": "分"
+  },
+  {
+   "name": "number_of_items_items",
+   "value": "%{number_of_items} 件のアイテム"
+  },
+  {
+   "name": "onboarding_join_the_community_subtitle",
+   "value": "プロジェクトのバック（支援）や、お気に入りの保存、クリエイティブなプロジェクトのフォローを行うには、ログインするかアカウントを作成してください。"
+  },
+  {
+   "name": "onboarding_join_the_community_title",
+   "value": "コミュニティに参加する"
+  },
+  {
+   "name": "onboarding_personalize_your_experience_subtitle",
+   "value": "アプリ内エクスペリエンスを改善できるよう追跡機能を許可してください。"
+  },
+  {
+   "name": "onboarding_personalize_your_experience_subtitle_settings",
+   "value": "追跡の設定はデバイス設定からいつでも変更できます。"
+  },
+  {
+   "name": "onboarding_personalize_your_experience_title",
+   "value": "自分に合ったエクスペリエンスを作成"
+  },
+  {
+   "name": "onboarding_save_projects_for_later_subtitle",
+   "value": "気になるプロジェクトが見つかったら、ハートをタップすれば保存でき、［保存済み］タブからいつでもそのプロジェクトに戻ることができます。"
+  },
+  {
+   "name": "onboarding_save_projects_for_later_title",
+   "value": "プロジェクトを保存して後でチェック"
+  },
+  {
+   "name": "onboarding_stay_in_the_know_subtitle",
+   "value": "バックしたプロジェクトの進捗状況をチェックしたり他にももっとたくさん気に入ったプロジェクトを見つけられるように、通知をオンにしましょう。通知は設定内でいつでもカスタマイズできます。"
+  },
+  {
+   "name": "onboarding_stay_in_the_know_title",
+   "value": "通知を受け取る"
+  },
+  {
+   "name": "onboarding_welcome_to_kickstarter_subtitle",
+   "value": "Kickstarter アプリを使ってクリエイティブなプロジェクトを発見しサポートしましょう。カテゴリー別にさまざまなプロジェクトを閲覧したり、近場のプロジェクトを見つけたり、「Projects We Love」で Kickstarter チーム厳選のプロジェクトをチェックしたりできます。"
+  },
+  {
+   "name": "onboarding_welcome_to_kickstarter_title",
+   "value": "Kickstarter へようこそ"
+  },
+  {
+   "name": "percentage_funded",
+   "value": "%{percentage} 達成"
+  },
+  {
+   "name": "pledge_amount_pledged_on_pledge_date",
+   "value": "%{pledge_date} に<b>%{pledge_amount}</b>のプレッジをしました"
+  },
+  {
+   "name": "plus_shipping_cost",
+   "value": "+%{shipping_cost}"
+  },
+  {
+   "name": "profile_buttons_messages",
+   "value": "メッセージ"
+  },
+  {
+   "name": "profile_buttons_settings",
+   "value": "設定"
+  },
+  {
+   "name": "profile_category_count_categories_backed_few",
+   "value": "%{category_count} カテゴリーへバック"
+  },
+  {
+   "name": "profile_category_count_categories_backed_many",
+   "value": "%{category_count} カテゴリーへバック"
+  },
+  {
+   "name": "profile_category_count_categories_backed_one",
+   "value": "1カテゴリーへバック"
+  },
+  {
+   "name": "profile_category_count_categories_backed_other",
+   "value": "%{category_count} カテゴリーへバック"
+  },
+  {
+   "name": "profile_category_count_categories_backed_two",
+   "value": "2カテゴリーへバック"
+  },
+  {
+   "name": "profile_category_count_categories_backed_zero",
+   "value": "0 カテゴリーへバック"
+  },
+  {
+   "name": "profile_pie_slice_category_name_backed_projects_count",
+   "value": "%{category_name}（%{backed_projects_count}）"
+  },
+  {
+   "name": "profile_projects_backed_project_count_projects_few",
+   "value": "%{project_count} プロジェクトへバック済"
+  },
+  {
+   "name": "profile_projects_backed_project_count_projects_many",
+   "value": "%{project_count} プロジェクトへバック済"
+  },
+  {
+   "name": "profile_projects_backed_project_count_projects_one",
+   "value": "1プロジェクトへバック"
+  },
+  {
+   "name": "profile_projects_backed_project_count_projects_other",
+   "value": "%{project_count} プロジェクトへバック済"
+  },
+  {
+   "name": "profile_projects_backed_project_count_projects_two",
+   "value": "2プロジェクトへバック"
+  },
+  {
+   "name": "profile_projects_backed_project_count_projects_zero",
+   "value": "0プロジェクトへバック"
+  },
+  {
+   "name": "profile_projects_backed_projects",
+   "value": "バック済プロジェクト"
+  },
+  {
+   "name": "profile_projects_created_projects",
+   "value": "作成したプロジェクト"
+  },
+  {
+   "name": "profile_projects_empty_state_button",
+   "value": "プロジェクトを探す"
+  },
+  {
+   "name": "profile_projects_empty_state_button_explore_new_projects",
+   "value": "新プロジェクトをさがす"
+  },
+  {
+   "name": "profile_projects_empty_state_message",
+   "value": "まだバックしてません。\nバックしてみよう！"
+  },
+  {
+   "name": "profile_projects_empty_state_message_no_backed_projects_yet",
+   "value": "まだバックしていません"
+  },
+  {
+   "name": "profile_projects_status_canceled",
+   "value": "キャンセル済"
+  },
+  {
+   "name": "profile_projects_status_successful",
+   "value": "成功"
+  },
+  {
+   "name": "profile_projects_status_suspended",
+   "value": "停止済み"
+  },
+  {
+   "name": "profile_projects_status_unsuccessful",
+   "value": "失敗"
+  },
+  {
+   "name": "profile_projects_time_left_to_go",
+   "value": "%{time_left} で締切"
+  },
+  {
+   "name": "profile_settings_about_contact",
+   "value": "お問い合わせ"
+  },
+  {
+   "name": "profile_settings_about_cookie",
+   "value": "クッキーポリシー"
+  },
+  {
+   "name": "profile_settings_about_faq",
+   "value": "FAQ"
+  },
+  {
+   "name": "profile_settings_about_faq_short",
+   "value": "FAQ"
+  },
+  {
+   "name": "profile_settings_about_how_it_works",
+   "value": "Kickstarterの仕組"
+  },
+  {
+   "name": "profile_settings_about_privacy",
+   "value": "プライバシーポリシー"
+  },
+  {
+   "name": "profile_settings_about_terms",
+   "value": "利用規約"
+  },
+  {
+   "name": "profile_settings_about_title",
+   "value": "ヘルプ"
+  },
+  {
+   "name": "profile_settings_accessibility_subscribe_mobile_notification",
+   "value": "購読する"
+  },
+  {
+   "name": "profile_settings_accessibility_subscribe_notifications",
+   "value": "購読"
+  },
+  {
+   "name": "profile_settings_accessibility_unsubscribe_mobile_notificati",
+   "value": "購読解除"
+  },
+  {
+   "name": "profile_settings_accessibility_unsubscribe_notifications",
+   "value": "購読解除"
+  },
+  {
+   "name": "profile_settings_backer_notifications",
+   "value": "プロジェクト通知"
+  },
+  {
+   "name": "profile_settings_backer_project_updates",
+   "value": "プロジェクトのアップデート"
+  },
+  {
+   "name": "profile_settings_backer_title",
+   "value": "バック済みプロジェクト"
+  },
+  {
+   "name": "profile_settings_creator_comments",
+   "value": "Newコメント"
+  },
+  {
+   "name": "profile_settings_creator_likes",
+   "value": "Newいいね"
+  },
+  {
+   "name": "profile_settings_creator_pledges",
+   "value": "Newプレッジ"
+  },
+  {
+   "name": "profile_settings_creator_title",
+   "value": "クリエーター通知"
+  },
+  {
+   "name": "profile_settings_error",
+   "value": "保存不可"
+  },
+  {
+   "name": "profile_settings_log_out_button",
+   "value": "ログアウト"
+  },
+  {
+   "name": "profile_settings_logout_alert_cancel_button",
+   "value": "キャンセル"
+  },
+  {
+   "name": "profile_settings_logout_alert_confirm_button",
+   "value": "ログアウト"
+  },
+  {
+   "name": "profile_settings_logout_alert_message",
+   "value": "ログアウトしますか？"
+  },
+  {
+   "name": "profile_settings_logout_alert_title",
+   "value": "ログアウト"
+  },
+  {
+   "name": "profile_settings_navbar_title",
+   "value": "設定"
+  },
+  {
+   "name": "profile_settings_navbar_title_notifications",
+   "value": "通知"
+  },
+  {
+   "name": "profile_settings_newsletter_alumni",
+   "value": "Kickstarter Alumni"
+  },
+  {
+   "name": "profile_settings_newsletter_alumni_newsletter",
+   "value": "クリエイティブなプロジェクトに取り組むうえで役立つヒントやリソース、Kickstarter クリエイターとのインタビュー、イベントへの招待など、色んな情報が盛り沢山の月刊ニュースレターにぜひサインアップしましょう。"
+  },
+  {
+   "name": "profile_settings_newsletter_arts",
+   "value": "アート＆カルチャー"
+  },
+  {
+   "name": "profile_settings_newsletter_arts_news",
+   "value": "Arts News"
+  },
+  {
+   "name": "profile_settings_newsletter_arts_news_newsletter",
+   "value": "Kickstarter の「アート」チーム選りすぐりの新進アーティストや著名アーティストによる新プロジェクトやアイデアをご紹介。"
+  },
+  {
+   "name": "profile_settings_newsletter_film",
+   "value": "Kickstarter Films"
+  },
+  {
+   "name": "profile_settings_newsletter_films_newsletter",
+   "value": "Kickstarter のフィルムチームおすすめの新しいプロジェクトやクリエイターストーリー、イベントなどをお知らせする月刊ニュースレターにぜひサインアップしましょう。"
+  },
+  {
+   "name": "profile_settings_newsletter_games",
+   "value": "ゲーム大好き♡Kickstarter"
+  },
+  {
+   "name": "profile_settings_newsletter_happening",
+   "value": "出来事"
+  },
+  {
+   "name": "profile_settings_newsletter_happening_now",
+   "value": "Happening Now"
+  },
+  {
+   "name": "profile_settings_newsletter_invent",
+   "value": "インベント"
+  },
+  {
+   "name": "profile_settings_newsletter_music",
+   "value": "Kickstarter Music"
+  },
+  {
+   "name": "profile_settings_newsletter_music_newsletter",
+   "value": "モンゴルの木管楽器を使ったオーケストラから、存在しないホラー映画のサウンドトラック、昆虫についてのオペラなど、その他にも Kickstarter Music でしか見つからないユニークな内容を隔週でお届けします。ぜひご登録ください！"
+  },
+  {
+   "name": "profile_settings_newsletter_news_event",
+   "value": "ニュース＆イベント"
+  },
+  {
+   "name": "profile_settings_newsletter_opt_in_message",
+   "value": "登録されているアドレス宛に認証メールを送信しました！%{newsletter} を購読するには、メールを確認してください。"
+  },
+  {
+   "name": "profile_settings_newsletter_opt_in_title",
+   "value": "あと少し！"
+  },
+  {
+   "name": "profile_settings_newsletter_promo",
+   "value": "Kickstarterのニュースとイベント"
+  },
+  {
+   "name": "profile_settings_newsletter_publishing",
+   "value": "Kickstarter Reads"
+  },
+  {
+   "name": "profile_settings_newsletter_publishing_newsletter",
+   "value": "Kickstarter の出版チームおすすめの新しいプロジェクトやクリエイターストーリー、文学関連イベントなどをお知らせする月刊ニュースレターにぜひサインアップしましょう。"
+  },
+  {
+   "name": "profile_settings_newsletter_subscribe_all",
+   "value": "すべてのニュースレターを購読する"
+  },
+  {
+   "name": "profile_settings_newsletter_title",
+   "value": "ニュースレター"
+  },
+  {
+   "name": "profile_settings_newsletter_weekly",
+   "value": "Projects We Love"
+  },
+  {
+   "name": "profile_settings_rating_message",
+   "value": "Kickstarterアプリの使い心地はいかがですか？\nぜひ評価をお聞かせください！"
+  },
+  {
+   "name": "profile_settings_rating_option_message_if_you_enjoy_using_Ki",
+   "value": "Play storeでぜひ評価してください！"
+  },
+  {
+   "name": "profile_settings_rating_option_no_thanks",
+   "value": "評価しない"
+  },
+  {
+   "name": "profile_settings_rating_option_rate_now",
+   "value": "評価する"
+  },
+  {
+   "name": "profile_settings_rating_option_remind_later",
+   "value": "あとでする"
+  },
+  {
+   "name": "profile_settings_rating_option_title_show_us_some_love",
+   "value": "愛を見せて"
+  },
+  {
+   "name": "profile_settings_rating_rate_us",
+   "value": "App Storeで評価してください！"
+  },
+  {
+   "name": "profile_settings_rating_rate_us_play_store",
+   "value": "Play Storeで評価してください！"
+  },
+  {
+   "name": "profile_settings_rating_title",
+   "value": "ありがとうございます！"
+  },
+  {
+   "name": "profile_settings_social_find_friends",
+   "value": "Facebook の友達をさがす"
+  },
+  {
+   "name": "profile_settings_social_followers",
+   "value": "Newフォロワー"
+  },
+  {
+   "name": "profile_settings_social_friend_backs",
+   "value": "友人がバックしています"
+  },
+  {
+   "name": "profile_settings_social_title",
+   "value": "ソーシャル通知"
+  },
+  {
+   "name": "profile_settings_version_number",
+   "value": "Ver.%{version_number}"
+  },
+  {
+   "name": "project_accessibility_button_share_label",
+   "value": "このプロジェクトをシェア"
+  },
+  {
+   "name": "project_accessibility_button_star_label",
+   "value": "お気に入り登録"
+  },
+  {
+   "name": "project_back_button",
+   "value": "バッカーになる"
+  },
+  {
+   "name": "project_backer_title",
+   "value": "バッカーになりました！"
+  },
+  {
+   "name": "project_checkout_android_pay_backer_101",
+   "value": "<b>質問がありますか？</b><u>backer 101</u>をお読みください。"
+  },
+  {
+   "name": "project_checkout_android_pay_change",
+   "value": "変更"
+  },
+  {
+   "name": "project_checkout_android_pay_confirm",
+   "value": "確定する"
+  },
+  {
+   "name": "project_checkout_android_pay_error_message",
+   "value": "申し訳ございませんが、Android Payでの処理ができませんでした。もう一度お試しください。"
+  },
+  {
+   "name": "project_checkout_android_pay_error_title",
+   "value": "Androidpayエラー"
+  },
+  {
+   "name": "project_checkout_android_pay_payment_method",
+   "value": "支払方法"
+  },
+  {
+   "name": "project_checkout_android_pay_pledge_disclaimer",
+   "value": "現時点で請求が発生することはありません。このプロジェクトが達成した場合のみ、カードに %{charge_amount} が請求されます。"
+  },
+  {
+   "name": "project_checkout_android_pay_pledged_disclaimer",
+   "value": "現時点で請求が発生することはありません。目標額を達成した場合のみ、カードに %{charge_amount} が請求されます。"
+  },
+  {
+   "name": "project_checkout_android_pay_terms_and_privacy",
+   "value": "プレッジはKickstarterの<u>terms of use</u>と<u>プライバシーポリシー</u>に同意したことになります。"
+  },
+  {
+   "name": "project_checkout_apple_pay_alert_button_ok",
+   "value": "OK"
+  },
+  {
+   "name": "project_checkout_apple_pay_alert_error",
+   "value": "エラー"
+  },
+  {
+   "name": "project_checkout_backing_navbar_title",
+   "value": "バックする"
+  },
+  {
+   "name": "project_checkout_finalizing_failed_button",
+   "value": "プロジェクトに戻る"
+  },
+  {
+   "name": "project_checkout_finalizing_timeout_button",
+   "value": "OK"
+  },
+  {
+   "name": "project_checkout_finalizing_timeout_message",
+   "value": "申し訳ございまません。通常より処理に時間がかかっています。プレッジが確定しましたら、メールを送信します。"
+  },
+  {
+   "name": "project_checkout_finalizing_title",
+   "value": "処理中"
+  },
+  {
+   "name": "project_checkout_finalizing_we_are_finalizing_your_pledge_to",
+   "value": "%{project_name} へのプレッジを処理中です。"
+  },
+  {
+   "name": "project_checkout_games_alert_no_thanks",
+   "value": "いいえ"
+  },
+  {
+   "name": "project_checkout_games_alert_want_the_coolest_games_delivere",
+   "value": "ゲームチームのニュースレターを購読し、最新でクールな情報を手に入れましょう！"
+  },
+  {
+   "name": "project_checkout_games_alert_yes_please",
+   "value": "はい、お願いします！"
+  },
+  {
+   "name": "project_checkout_looking_for_more_projects_check_these_out",
+   "value": "まだお探しですか？ こちらもチェックしよう。"
+  },
+  {
+   "name": "project_checkout_manage_navbar_title",
+   "value": "プレッジ管理"
+  },
+  {
+   "name": "project_checkout_navigation_next",
+   "value": "次へ"
+  },
+  {
+   "name": "project_checkout_share_alert_button_ok",
+   "value": "OK"
+  },
+  {
+   "name": "project_checkout_share_alert_this_device_not_capable_of_send",
+   "value": "お使いの端末ではメールを送信できません。"
+  },
+  {
+   "name": "project_checkout_share_buttons_more",
+   "value": "More"
+  },
+  {
+   "name": "project_checkout_share_buttons_more_share_options",
+   "value": "他のシェアを選択"
+  },
+  {
+   "name": "project_checkout_share_buttons_share",
+   "value": "シェア"
+  },
+  {
+   "name": "project_checkout_share_buttons_tweet",
+   "value": "ツイート"
+  },
+  {
+   "name": "project_checkout_share_exclamation",
+   "value": "ありがとうございます。"
+  },
+  {
+   "name": "project_checkout_share_link_OK",
+   "value": "OK"
+  },
+  {
+   "name": "project_checkout_share_link_the_project_url_has_been_copied_",
+   "value": "プロジェクトのURLをコピーしました：\n\n%{project_url}"
+  },
+  {
+   "name": "project_checkout_share_link_the_update_url_has_been_copied_t",
+   "value": "更新したURLをコピーしました：\n\n%{update_url}"
+  },
+  {
+   "name": "project_checkout_share_title_via_kickstarter",
+   "value": "Kickstarterの%{project_or_update_title}"
+  },
+  {
+   "name": "project_checkout_share_twitter_I_just_backed_project_on_kick",
+   "value": "%{project_name} を @Kickstarter_JP でバックしました"
+  },
+  {
+   "name": "project_checkout_share_twitter_via_kickstarter",
+   "value": "Kickstarterの%{project_or_update_title}"
+  },
+  {
+   "name": "project_checkout_share_you_just_backed_project_share_this_pr",
+   "value": "%{project_name} をバックしました。プロジェクトをシェアして友達に伝えよう！"
+  },
+  {
+   "name": "project_checkout_share_you_just_backed_project_share_this_pr_2",
+   "value": "<b>%{project_name}</b>にバックしました。プロジェクトをシェアして友達に伝えよう！"
+  },
+  {
+   "name": "project_comments_accessibility_button_write",
+   "value": "コメントを残す"
+  },
+  {
+   "name": "project_comments_empty_state_backer_button",
+   "value": "コメントする"
+  },
+  {
+   "name": "project_comments_empty_state_backer_message",
+   "value": "初めてのコメントを残しましょう。"
+  },
+  {
+   "name": "project_comments_empty_state_backer_title",
+   "value": "コメント無し"
+  },
+  {
+   "name": "project_comments_empty_state_logged_out_message",
+   "value": "コメントするためにバッカーになる。"
+  },
+  {
+   "name": "project_comments_empty_state_logged_out_message_log_in",
+   "value": "バックまたはコメントするためにはログインしてください。"
+  },
+  {
+   "name": "project_comments_empty_state_logged_out_title",
+   "value": "コメントなし"
+  },
+  {
+   "name": "project_comments_empty_state_non_backer_message",
+   "value": "コメントするためにバッカーになる。"
+  },
+  {
+   "name": "project_comments_empty_state_non_backer_title",
+   "value": "コメントなし"
+  },
+  {
+   "name": "project_comments_error_posting",
+   "value": "申し訳ございません。コメントできませんでした。"
+  },
+  {
+   "name": "project_comments_posted",
+   "value": "コメント投稿完了!"
+  },
+  {
+   "name": "project_creator_by_creator",
+   "value": "by %{creator_name}"
+  },
+  {
+   "name": "project_creator_by_creator_html",
+   "value": "by <u>%{creator_name}</u>"
+  },
+  {
+   "name": "project_creator_youre_a_backer",
+   "value": " • あなたはバッカーです"
+  },
+  {
+   "name": "project_disclaimer_goal_not_reached",
+   "value": "%{deadline} までに %{goal_currency} 以上のプレッジが集まれば、このプロジェクトは資金を得ることができます。"
+  },
+  {
+   "name": "project_disclaimer_goal_reached",
+   "value": "%{deadline} までにファンド達成できるでしょう。"
+  },
+  {
+   "name": "project_friends_backing_title_friends",
+   "value": "友達"
+  },
+  {
+   "name": "project_manage_button",
+   "value": "プレッジを管理"
+  },
+  {
+   "name": "project_menu_buttons_campaign",
+   "value": "キャンペーン"
+  },
+  {
+   "name": "project_menu_buttons_comments",
+   "value": "コメント"
+  },
+  {
+   "name": "project_menu_buttons_updates",
+   "value": "アップデート"
+  },
+  {
+   "name": "project_menu_created_by",
+   "value": "製作者"
+  },
+  {
+   "name": "project_menu_explore_this_project",
+   "value": "このプロジェクトをさらに知る"
+  },
+  {
+   "name": "project_project_notices_header",
+   "value": "このクリエイターは Kickstarter によってアクセス制限されています"
+  },
+  {
+   "name": "project_project_notices_notice_cta",
+   "value": "もっとくわしく"
+  },
+  {
+   "name": "project_project_notices_notice_intro",
+   "value": "Kickstarter の「トラスト＆セーフティ」チームが、このプロジェクトおよび/またはそのクリエイターに関するユーザーからの報告を調査しました。"
+  },
+  {
+   "name": "project_project_notices_notice_sheet_cta",
+   "value": "クリエイターのアカウンタビリティ（説明責任）について詳しく見る"
+  },
+  {
+   "name": "project_share_twitter_message",
+   "value": "%{project_title} (@Kickstarter_JP より)"
+  },
+  {
+   "name": "project_social_friend_and_friend_are_backers",
+   "value": "%{friend_name} と%{second_friend_name} がバッカー"
+  },
+  {
+   "name": "project_social_friend_is_backer",
+   "value": "%{friend_name} がバッカー"
+  },
+  {
+   "name": "project_social_friends_are_backers_and_more_bold_few",
+   "value": "%{backer_count} 人以上"
+  },
+  {
+   "name": "project_social_friends_are_backers_and_more_bold_many",
+   "value": "%{backer_count} 人以上"
+  },
+  {
+   "name": "project_social_friends_are_backers_and_more_bold_one",
+   "value": "１人以上"
+  },
+  {
+   "name": "project_social_friends_are_backers_and_more_bold_other",
+   "value": "%{backer_count} 人以上"
+  },
+  {
+   "name": "project_social_friends_are_backers_and_more_bold_two",
+   "value": "２人以上"
+  },
+  {
+   "name": "project_social_friends_are_backers_and_more_count_few",
+   "value": "%{friends} と他%{backer_count} 人がバッカー"
+  },
+  {
+   "name": "project_social_friends_are_backers_and_more_count_many",
+   "value": "%{friends} と他%{backer_count} 人がバッカー"
+  },
+  {
+   "name": "project_social_friends_are_backers_and_more_count_one",
+   "value": "%{friends} と他１人がバッカーになっています。"
+  },
+  {
+   "name": "project_social_friends_are_backers_and_more_count_other",
+   "value": "%{friends} と他%{backer_count} 人がバッカー"
+  },
+  {
+   "name": "project_social_friends_are_backers_and_more_count_two",
+   "value": "%{friends} と他２人がバッカーになっています。"
+  },
+  {
+   "name": "project_social_friends_are_backers_and_more_count_zero",
+   "value": "%{friends} と%{friend_name} がバッカー"
+  },
+  {
+   "name": "project_social_friends_separator",
+   "value": "、 "
+  },
+  {
+   "name": "project_star_confirmation",
+   "value": "プロジェクト終了48時間前に通知します！"
+  },
+  {
+   "name": "project_star_ok",
+   "value": "OK"
+  },
+  {
+   "name": "project_status_funded",
+   "value": "達成"
+  },
+  {
+   "name": "project_status_funding_canceled",
+   "value": "ファンディングキャンセル済"
+  },
+  {
+   "name": "project_status_funding_project_canceled_by_creator",
+   "value": "このファンドはキャンセルされました"
+  },
+  {
+   "name": "project_status_funding_project_suspended",
+   "value": "このプロジェクトは停止されました。"
+  },
+  {
+   "name": "project_status_funding_suspended",
+   "value": "ファンディング停止済み"
+  },
+  {
+   "name": "project_status_funding_unsuccessful",
+   "value": "ファンディング失敗"
+  },
+  {
+   "name": "project_status_project_funding_goal_not_reached",
+   "value": "%{deadline} までにプロジェクトのファンド目標に達しませんでした。"
+  },
+  {
+   "name": "project_status_project_purged_only_visible_to_staff",
+   "value": "このプロジェクトは削除され、非公開になりました"
+  },
+  {
+   "name": "project_status_project_was_successfully_funded_on_deadline",
+   "value": "%{deadline} にファンドに成功"
+  },
+  {
+   "name": "project_subpages_menu_buttons_campaign",
+   "value": "キャンペーン"
+  },
+  {
+   "name": "project_subpages_menu_buttons_comments",
+   "value": "コメント"
+  },
+  {
+   "name": "project_subpages_menu_buttons_creator",
+   "value": "クリエイター"
+  },
+  {
+   "name": "project_subpages_menu_buttons_rewards",
+   "value": "リワード設定"
+  },
+  {
+   "name": "project_subpages_menu_buttons_updates",
+   "value": "アップデート"
+  },
+  {
+   "name": "project_updates_empty_state_backer_message",
+   "value": "プロジェクトが更新されると、バッカーに通知されます。"
+  },
+  {
+   "name": "project_updates_empty_state_backer_title",
+   "value": "更新なし"
+  },
+  {
+   "name": "project_updates_empty_state_logged_out_message",
+   "value": "プロジェクトの更新がバッカーに通知されます。"
+  },
+  {
+   "name": "project_updates_empty_state_logged_out_title",
+   "value": "更新なし"
+  },
+  {
+   "name": "project_updates_empty_state_non_backer_message",
+   "value": "プロジェクトの更新がバッカーに通知されます。"
+  },
+  {
+   "name": "project_updates_empty_state_non_backer_title",
+   "value": "更新なし"
+  },
+  {
+   "name": "project_view_button",
+   "value": "プレッジ内容を見る"
+  },
+  {
+   "name": "project_view_pledge_includes",
+   "value": "リワード内容"
+  },
+  {
+   "name": "project_view_pledge_status_canceled",
+   "value": "キャンセル済"
+  },
+  {
+   "name": "project_view_pledge_status_collected",
+   "value": "に目標額に達成しました"
+  },
+  {
+   "name": "project_view_pledge_status_dropped",
+   "value": "取消"
+  },
+  {
+   "name": "project_view_pledge_status_errored",
+   "value": "エラー"
+  },
+  {
+   "name": "project_view_pledge_status_pledged",
+   "value": "プレッジ済"
+  },
+  {
+   "name": "project_count_projects_few",
+   "value": "%{project_count} 件のプロジェクト"
+  },
+  {
+   "name": "project_count_projects_many",
+   "value": "%{project_count} 件のプロジェクト"
+  },
+  {
+   "name": "project_count_projects_one",
+   "value": "%{project_count} 件のプロジェクト"
+  },
+  {
+   "name": "project_count_projects_other",
+   "value": "%{project_count} 件のプロジェクト"
+  },
+  {
+   "name": "project_count_projects_two",
+   "value": "%{project_count} 件のプロジェクト"
+  },
+  {
+   "name": "project_count_projects_zero",
+   "value": "%{project_count} 件のプロジェクト"
+  },
+  {
+   "name": "projects_count_newline_backed_few",
+   "value": "%{projects_count} \n件バック済み"
+  },
+  {
+   "name": "projects_count_newline_backed_many",
+   "value": "%{projects_count}\n件バック済み"
+  },
+  {
+   "name": "projects_count_newline_backed_one",
+   "value": "1\n件バック済み"
+  },
+  {
+   "name": "projects_count_newline_backed_other",
+   "value": "%{projects_count} \n件バック済み"
+  },
+  {
+   "name": "projects_count_newline_backed_two",
+   "value": "2\n件バック済み"
+  },
+  {
+   "name": "projects_count_newline_backed_zero",
+   "value": "0\n件バック済み"
+  },
+  {
+   "name": "projects_count_newline_saved_few",
+   "value": "%{projects_count} \n保存済み"
+  },
+  {
+   "name": "projects_count_newline_saved_many",
+   "value": "%{projects_count} \n保存済み"
+  },
+  {
+   "name": "projects_count_newline_saved_one",
+   "value": "1\n件保存済み"
+  },
+  {
+   "name": "projects_count_newline_saved_other",
+   "value": "%{projects_count} \n保存済み"
+  },
+  {
+   "name": "projects_count_newline_saved_two",
+   "value": "2\n件保存済み"
+  },
+  {
+   "name": "projects_count_newline_saved_zero",
+   "value": "0\n件保存済み"
+  },
+  {
+   "name": "projects_launched_count_created_projects_backed_count_backed",
+   "value": "%{projects_launched_count}件作成済み・%{projects_backed_count}件バック済み"
+  },
+  {
+   "name": "push_notifications_alert_buttons_close",
+   "value": "閉じる"
+  },
+  {
+   "name": "push_notifications_alert_buttons_view",
+   "value": "みる"
+  },
+  {
+   "name": "remaining_count_left_of_limit_count",
+   "value": "%{limit_count} 個中のこり%{remaining_count} 個"
+  },
+  {
+   "name": "reward_amount_plus_shipping_cost_each",
+   "value": "%{reward_amount} + 送料各 %{shipping_cost} "
+  },
+  {
+   "name": "rewards_info_all_gone",
+   "value": "終了"
+  },
+  {
+   "name": "rewards_info_backer_count_backers_few",
+   "value": "%{backer_count} バッカー"
+  },
+  {
+   "name": "rewards_info_backer_count_backers_many",
+   "value": "%{backer_count} バッカー"
+  },
+  {
+   "name": "rewards_info_backer_count_backers_one",
+   "value": "1バッカー"
+  },
+  {
+   "name": "rewards_info_backer_count_backers_other",
+   "value": "%{backer_count} バッカー"
+  },
+  {
+   "name": "rewards_info_backer_count_backers_two",
+   "value": "2バッカー"
+  },
+  {
+   "name": "rewards_info_backer_count_backers_zero",
+   "value": "0バッカー"
+  },
+  {
+   "name": "rewards_info_estimated_delivery",
+   "value": "配達予定"
+  },
+  {
+   "name": "rewards_info_includes",
+   "value": "リワード内容"
+  },
+  {
+   "name": "rewards_info_item_quantity_title_few",
+   "value": "%{title} (x%{quantity})"
+  },
+  {
+   "name": "rewards_info_item_quantity_title_many",
+   "value": "%{title} (x%{quantity})"
+  },
+  {
+   "name": "rewards_info_item_quantity_title_one",
+   "value": "%{title}"
+  },
+  {
+   "name": "rewards_info_item_quantity_title_other",
+   "value": "%{title} (x%{quantity})"
+  },
+  {
+   "name": "rewards_info_item_quantity_title_two",
+   "value": "%{title} (x%{quantity})"
+  },
+  {
+   "name": "rewards_info_item_quantity_title_zero",
+   "value": "%{title} (x%{quantity})"
+  },
+  {
+   "name": "rewards_info_limited_rewards_remaining_left_of_reward_limit",
+   "value": "数量限定 (%{reward_limit} 中残り%{rewards_remaining}）"
+  },
+  {
+   "name": "rewards_info_shipping",
+   "value": "配送"
+  },
+  {
+   "name": "rewards_info_shipping_destinations",
+   "value": "配送地域"
+  },
+  {
+   "name": "rewards_info_ships_to",
+   "value": "配送先："
+  },
+  {
+   "name": "rewards_info_time_left",
+   "value": "あと%{time}"
+  },
+  {
+   "name": "rewards_selected_label_you_selected",
+   "value": "選択した"
+  },
+  {
+   "name": "rewards_shipping_preferences_location_unrestricted",
+   "value": "世界各国に配送"
+  },
+  {
+   "name": "rewards_title_about_amount_usd",
+   "value": "約%{reward_amount} 米ドル"
+  },
+  {
+   "name": "rewards_title_pledge_reward_currency_or_more",
+   "value": "%{reward_currency} 以上のプレッジ"
+  },
+  {
+   "name": "search_by_creator",
+   "value": "by%{creator_name}"
+  },
+  {
+   "name": "search_most_popular",
+   "value": "最も人気"
+  },
+  {
+   "name": "seconds",
+   "value": "秒"
+  },
+  {
+   "name": "signup_button",
+   "value": "サインアップ"
+  },
+  {
+   "name": "signup_button_email",
+   "value": "Eメールでサインアップ"
+  },
+  {
+   "name": "signup_error_something_wrong",
+   "value": "問題が発生しました。"
+  },
+  {
+   "name": "signup_error_title",
+   "value": "サインアップエラー"
+  },
+  {
+   "name": "signup_input_fields_email",
+   "value": "Eメール"
+  },
+  {
+   "name": "signup_input_fields_full_name",
+   "value": "フルネーム"
+  },
+  {
+   "name": "signup_input_fields_password",
+   "value": "パスワード"
+  },
+  {
+   "name": "signup_input_fields_password_min_characters",
+   "value": "パスワード(６文字以上)"
+  },
+  {
+   "name": "signup_navbar_title",
+   "value": "サインアップ"
+  },
+  {
+   "name": "signup_newsletter_full_opt_out",
+   "value": "Kickstarter の週刊ニュースレーターや更新情報をメールでお届けします。このような Kickstarter からのお知らせメールを受け取りたくない場合は、そのメール内に記載されているリンクを使うか、プライバシーポリシーに記載されている方法で、いつでも配信を停止することができます。"
+  },
+  {
+   "name": "social_buttons_cancel",
+   "value": "キャンセル"
+  },
+  {
+   "name": "social_buttons_post",
+   "value": "投稿する"
+  },
+  {
+   "name": "social_buttons_send",
+   "value": "送信"
+  },
+  {
+   "name": "social_error_could_not_post_try_again",
+   "value": "投稿に失敗しました。もう一度お試しください。"
+  },
+  {
+   "name": "social_error_could_not_send_message_backer",
+   "value": "メッセージ送信失敗。もう一度お試しください。"
+  },
+  {
+   "name": "social_error_could_not_send_message_creator",
+   "value": "メッセージ送信失敗。もう一度お試しください。"
+  },
+  {
+   "name": "social_error_no_internet_connection",
+   "value": "接続不可。後ほどお試しください。"
+  },
+  {
+   "name": "social_message_creator",
+   "value": "クリエイターに連絡"
+  },
+  {
+   "name": "social_private_message",
+   "value": "プライベートメッセージ"
+  },
+  {
+   "name": "social_public_comment",
+   "value": "公開コメント"
+  },
+  {
+   "name": "social_update",
+   "value": "アップデート"
+  },
+  {
+   "name": "social_update_number",
+   "value": "アップデート #%{update_number}"
+  },
+  {
+   "name": "social_update_sequence_and_title",
+   "value": "アップデート＃%{update_number}：%{update_title}"
+  },
+  {
+   "name": "social_following_button_check_out_some_projects",
+   "value": "プロジェクトを探す"
+  },
+  {
+   "name": "social_following_friend_buttons_follow",
+   "value": "フォローする"
+  },
+  {
+   "name": "social_following_friend_buttons_following",
+   "value": "フォロー中"
+  },
+  {
+   "name": "social_following_friend_projects_count_backed_few",
+   "value": "%{backed_count} バック済"
+  },
+  {
+   "name": "social_following_friend_projects_count_backed_many",
+   "value": "%{backed_count} バック済"
+  },
+  {
+   "name": "social_following_friend_projects_count_backed_one",
+   "value": "1バック済"
+  },
+  {
+   "name": "social_following_friend_projects_count_backed_other",
+   "value": "%{backed_count} バック済"
+  },
+  {
+   "name": "social_following_friend_projects_count_backed_two",
+   "value": "2バック済"
+  },
+  {
+   "name": "social_following_friend_projects_count_backed_zero",
+   "value": "バッカーがいません"
+  },
+  {
+   "name": "social_following_friend_projects_count_created_few",
+   "value": "%{created_count} プロジェクト"
+  },
+  {
+   "name": "social_following_friend_projects_count_created_many",
+   "value": "%{created_count}プロジェクト"
+  },
+  {
+   "name": "social_following_friend_projects_count_created_one",
+   "value": "1プロジェクト"
+  },
+  {
+   "name": "social_following_friend_projects_count_created_other",
+   "value": "%{created_count}プロジェクト"
+  },
+  {
+   "name": "social_following_friend_projects_count_created_two",
+   "value": "2プロジェクト"
+  },
+  {
+   "name": "social_following_friend_projects_count_created_zero",
+   "value": "0 プロジェクト"
+  },
+  {
+   "name": "social_following_header_accessibility_button_close_facebook_",
+   "value": "閉じる"
+  },
+  {
+   "name": "social_following_header_accessibility_button_close_find_frie",
+   "value": "閉じる"
+  },
+  {
+   "name": "social_following_header_button_find_your_friends",
+   "value": "友達をさがす"
+  },
+  {
+   "name": "social_following_header_connect_with_facebook_to_follow",
+   "value": "Facebookとリンクさせ、Kickstarterでの友達の動向を知りましょう！"
+  },
+  {
+   "name": "social_following_header_connect_with_your_friends_to_find_pr",
+   "value": "Facebookの友達をフォローしよう！"
+  },
+  {
+   "name": "social_following_header_friends_recommend_the_best_projects",
+   "value": "さらにプロジェクトをさがす"
+  },
+  {
+   "name": "social_following_navigation_title_follow_your_friends",
+   "value": "友達をフォロー"
+  },
+  {
+   "name": "social_following_nice_youre_about_to_follow_all_friends",
+   "value": "友達をフォローしましょう！"
+  },
+  {
+   "name": "social_following_stats_backed_projects",
+   "value": "バック済"
+  },
+  {
+   "name": "social_following_stats_button_follow_all_friends_few",
+   "value": "%{remote_friends_count} 人を全員フォロー"
+  },
+  {
+   "name": "social_following_stats_button_follow_all_friends_many",
+   "value": "%{remote_friends_count} 人を全員フォロー"
+  },
+  {
+   "name": "social_following_stats_button_follow_all_friends_one",
+   "value": "友達をフォロー"
+  },
+  {
+   "name": "social_following_stats_button_follow_all_friends_other",
+   "value": "%{remote_friends_count} 人を全員フォロー"
+  },
+  {
+   "name": "social_following_stats_button_follow_all_friends_two",
+   "value": "全員フォロー"
+  },
+  {
+   "name": "social_following_stats_friends",
+   "value": "友達"
+  },
+  {
+   "name": "support_email_body",
+   "value": "どうされましたか？できるだけ詳細をお伝えください。\n"
+  },
+  {
+   "name": "support_email_button_ok",
+   "value": "OK"
+  },
+  {
+   "name": "support_email_chooser",
+   "value": "メールアプリ選択："
+  },
+  {
+   "name": "support_email_noemail_message",
+   "value": "メールアカウントをお持ちですか？ app@kickstarter.comまでご連絡ください。"
+  },
+  {
+   "name": "support_email_noemail_message_android",
+   "value": "メールアカウントをお持ちですか？ app@kickstarter.comまでご連絡ください。"
+  },
+  {
+   "name": "support_email_noemail_title",
+   "value": "サポート"
+  },
+  {
+   "name": "support_email_subject",
+   "value": "ようこそ、Kickstarter App Supportへ"
+  },
+  {
+   "name": "support_email_to",
+   "value": "app@kickstarter.com"
+  },
+  {
+   "name": "support_email_to_android",
+   "value": "android@kickstarter.com"
+  },
+  {
+   "name": "swipe_through_a_video_feed_tuning_your_recommendations_along",
+   "value": "動画フィードをスワイプしながら、おすすめを自分好みに調整できます。"
+  },
+  {
+   "name": "tabbar_activity",
+   "value": "アクティビティ"
+  },
+  {
+   "name": "tabbar_backings",
+   "value": "支援"
+  },
+  {
+   "name": "tabbar_dashboard",
+   "value": "ダッシュボード"
+  },
+  {
+   "name": "tabbar_discover",
+   "value": "さがす"
+  },
+  {
+   "name": "tabbar_login",
+   "value": "ログイン"
+  },
+  {
+   "name": "tabbar_me",
+   "value": "Me"
+  },
+  {
+   "name": "tabbar_profile",
+   "value": "プロフィール"
+  },
+  {
+   "name": "tabbar_search",
+   "value": "さがす"
+  },
+  {
+   "name": "tabbar_search_projects",
+   "value": "プロジェクトを探す"
+  },
+  {
+   "name": "try_it_now",
+   "value": "今すぐ試す"
+  },
+  {
+   "name": "try_our_new_discovery_mode",
+   "value": "新しいディスカバリーモードを試す"
+  },
+  {
+   "name": "two_factor_buttons_resend",
+   "value": "再送する"
+  },
+  {
+   "name": "two_factor_buttons_submit",
+   "value": "提出する"
+  },
+  {
+   "name": "two_factor_code_placeholder",
+   "value": "認証コードを入力"
+  },
+  {
+   "name": "two_factor_error_message",
+   "value": "認証高度が一致しません。"
+  },
+  {
+   "name": "two_factor_message",
+   "value": "認証コードを入力して続けてください。"
+  },
+  {
+   "name": "two_factor_title",
+   "value": "認証"
+  },
+  {
+   "name": "unread_count_unread",
+   "value": "%{unread_count} 件の未読メッセージ"
+  },
+  {
+   "name": "update_comments_creator",
+   "value": "クリエイター"
+  },
+  {
+   "name": "update_comments_empty_state_backer_button",
+   "value": "コメントを残す"
+  },
+  {
+   "name": "update_comments_empty_state_backer_message",
+   "value": "初めてのコメントを残しましょう。"
+  },
+  {
+   "name": "update_comments_empty_state_backer_title",
+   "value": "コメントなし"
+  },
+  {
+   "name": "update_comments_empty_state_logged_out_button",
+   "value": "コメントを残す"
+  },
+  {
+   "name": "update_comments_empty_state_logged_out_message",
+   "value": "バッカーになってコメントする"
+  },
+  {
+   "name": "update_comments_empty_state_logged_out_title",
+   "value": "コメントなし"
+  },
+  {
+   "name": "update_comments_empty_state_non_backer_button",
+   "value": "コメントを残す"
+  },
+  {
+   "name": "update_comments_empty_state_non_backer_message",
+   "value": "バッカーになってコメントする"
+  },
+  {
+   "name": "update_comments_empty_state_non_backer_title",
+   "value": "コメントなし"
+  },
+  {
+   "name": "update_comments_you",
+   "value": "あなた"
+  },
+  {
+   "name": "updates_count_updates_few",
+   "value": "%{updates_count} 件のアップデート"
+  },
+  {
+   "name": "updates_count_updates_many",
+   "value": "%{updates_count} 件のアップデート"
+  },
+  {
+   "name": "updates_count_updates_one",
+   "value": "%{updates_count} 件のアップデート"
+  },
+  {
+   "name": "updates_count_updates_other",
+   "value": "%{updates_count} 件のアップデート"
+  },
+  {
+   "name": "updates_count_updates_two",
+   "value": "%{updates_count} 件のアップデート"
+  },
+  {
+   "name": "updates_count_updates_zero",
+   "value": "%{updates_count} 件のアップデート"
+  },
+  {
+   "name": "via_custom",
+   "value": "リファラー経由"
+  },
+  {
+   "name": "via_external",
+   "value": "外部を経由"
+  },
+  {
+   "name": "via_kickstarter",
+   "value": "kickstarterを経由"
+  },
+  {
+   "name": "video_feed_campaign_subtitle",
+   "value": "プレッジ総額: %{pledged} • 現在のバッカー数: %{backers}"
+  }
+ ]
+}

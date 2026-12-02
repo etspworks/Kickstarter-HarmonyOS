@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "Main module"
+    },
+    {
+      "name": "ability_desc",
+      "value": "Main ability"
+    },
+    {
+      "name": "ability_label",
+      "value": "Kickstarter"
+    },
+    {
+      "name": "tracking_reason",
+      "value": "We use your data to show more relevant ads and to measure campaign performance."
+    }
+  ]
+}

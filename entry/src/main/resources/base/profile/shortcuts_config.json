@@ -1,0 +1,30 @@
+{
+  "shortcuts": [
+    {
+      "shortcutId": "projects_we_love",
+      "label": "$string:Projects_We_Love",
+      "icon": "$media:shortcut_k",
+      "wants": [
+        {
+          "bundleName": "com.dtse.hmosmigrator",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": { "shortcutType": "projects_we_love" }
+        }
+      ]
+    },
+    {
+      "shortcutId": "search",
+      "label": "$string:tabbar_search",
+      "icon": "$media:shortcut_search",
+      "wants": [
+        {
+          "bundleName": "com.dtse.hmosmigrator",
+          "moduleName": "entry",
+          "abilityName": "EntryAbility",
+          "parameters": { "shortcutType": "search" }
+        }
+      ]
+    }
+  ]
+}

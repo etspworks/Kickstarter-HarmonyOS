@@ -1,0 +1,10 @@
+{
+  "app": {
+    "bundleName": "com.etspworks.Kickstarter.hmos",
+    "vendor": "etspworks",
+    "versionCode": 9999,
+    "versionName": "5.38.0",
+    "icon": "$media:app_icon",
+    "label": "$string:app_name"
+  }
+}
